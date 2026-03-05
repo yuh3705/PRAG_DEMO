@@ -1,0 +1,4504 @@
+[
+    {
+        "test_id": 0,
+        "question": "Who is the mother of the director of film Polish-Russian War (Film)?",
+        "answer": [
+            "Ma\u0142gorzata Braunek"
+        ],
+        "text": " Answer is Dorota Mas\u0142owska.",
+        "eval_predict": "Answer is Dorota Mas\u0142owska",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "Which film came out first, Blind Shaft or The Mask Of Fu Manchu?",
+        "answer": [
+            "Mask of Fu Manchu",
+            "The Mask of Fu Manchu"
+        ],
+        "text": "1932 pre-Code adventure film 'The Mask Of Fu Manchu'.",
+        "eval_predict": "1932 pre-Code adventure film 'The Mask Of Fu Manchu'",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 2,
+        "question": "When did John V, Prince Of Anhalt-Zerbst's father die?",
+        "answer": "12 June 1516",
+        "text": "4 February 1551.",
+        "eval_predict": "4 February 1551",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 3,
+        "question": "What is the award that the director of film Wearing Velvet Slippers Under A Golden Umbrella won?",
+        "answer": [
+            "Myanmar Motion Picture Academy Awards"
+        ],
+        "text": "13th Best Director Award at the 45th Golden Horse Film Festival.",
+        "eval_predict": "13th Best Director Award at the 45th Golden Horse Film Festival",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 4,
+        "question": "Where was the director of film Ronnie Rocket born?",
+        "answer": [
+            "Missoula",
+            "Missoula, Montana"
+        ],
+        "text": "1946.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 5,
+        "question": "Who is Charles Bretagne Marie De La Tr\u00e9moille's paternal grandfather?",
+        "answer": [
+            "Charles Armand Rene de La Tremoille",
+            "Charles Armand Ren\u00e9 de La Tr\u00e9moille"
+        ],
+        "text": " Jean Bretagne Charles de La Tr\u00e9moille.",
+        "eval_predict": "Jean Bretagne Charles de La Tr\u00e9moille",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 6,
+        "question": "Where was the father of \u0218tefan I. Neni\u021bescu born?",
+        "answer": [
+            "Galati",
+            "Gala\u0163i",
+            "Galac",
+            "Galatz",
+            "Gala\u021bi"
+        ],
+        "text": "\u0218tefan I. Neni\u021bescu's father, Ioan S. Neni\u021bescu, was born in Gala\u021bi.",
+        "eval_predict": "\u0218tefan I",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 7,
+        "question": "Are North Marion High School (Oregon) and Seoul High School both located in the same country?",
+        "answer": "no",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 8,
+        "question": "Which film has the director who was born later, El Extra\u00f1o Viaje or Love In Pawn?",
+        "answer": [
+            "Extra\u00f1o viaje",
+            "El extra\u00f1o viaje"
+        ],
+        "text": " El Extra\u00f1o Viaje. The answer can be derived from the following information:\n\n1. El Extra\u00f1o Viaje() () is mentioned first among the three films.\n\n2. It was directed by Fernando Fern\u00e1n G\u00f3mez.\n\n3. The question asks which director was born later between Fernando Fern\u00e1n G\u00f3mez and Jess Franco.\n\n4. Fernando Fern\u00e1n G\u00f3mez was born on July 17, 1918.\n\n5. Jess Franco was born on January 16, 1916.\n\nTherefore, Jess Franco, who directed 'El Extra\u00f1o Viaje', was born earlier than Fernando Fern\u00e1n",
+        "eval_predict": "El Extra\u00f1o Viaje",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 9,
+        "question": "Who is the maternal grandfather of Antiochus X Eusebes?",
+        "answer": [
+            "Ptolemy IX Soter II",
+            "Ptolemy IX Soter",
+            "Lathyros",
+            "Ptolemy 09",
+            "Ptolemy IX Lathyros"
+        ],
+        "text": "95 or 92 or 89/88 BC.",
+        "eval_predict": "95 or 92 or 89/88 BC",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 10,
+        "question": "Which film has the director died first, Crimen A Las Tres or The Working Class Goes To Heaven?",
+        "answer": [
+            "The Working Class Goes to Heaven",
+            "Working Class Goes to Heaven",
+            "La classe operaia va in paradiso"
+        ],
+        "text": "1971. Elio Petri directed both \"Crimen A Las Tres\" (released in the United States as \"The Bridge on the River Kwai\") in 1971 and \"The Working Class Goes to Heaven\" (also released as \"Lulu the Tool\" in the United States). Therefore, \"The Working Class Goes to Heaven\" came out earlier than \"Crimen A Las Tres.\"",
+        "eval_predict": "1971",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 11,
+        "question": "Which film has the director born first, Once A Gentleman or The Girl In White?",
+        "answer": [
+            "Once a Gentleman"
+        ],
+        "text": "1948.",
+        "eval_predict": "1948",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 12,
+        "question": "Which film has the director who died earlier, Il Seduttore or The Trial Of Joan Of Arc?",
+        "answer": [
+            "Trial of Joan of Arc",
+            "The Trial of Joan of Arc",
+            "Proc\u00e8s de Jeanne d'Arc"
+        ],
+        "text": "1962.",
+        "eval_predict": "1962",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 13,
+        "question": "Where was the director of film Thomas Jefferson (Film) born?",
+        "answer": [
+            "Brooklyn",
+            "Brooklyn, New York"
+        ],
+        "text": "1953.",
+        "eval_predict": "1953",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 14,
+        "question": "Why did Grand Duke Kirill Vladimirovich Of Russia's wife die?",
+        "answer": [
+            "CVI",
+            "cerebrovascular accident",
+            "cerebrovascular insult",
+            "CVA",
+            "Stroke",
+            "cerebrovascular disorder",
+            "stroke",
+            "brain attack",
+            "embolic stroke"
+        ],
+        "text": "1967.",
+        "eval_predict": "1967",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 15,
+        "question": "Where was the place of death of the director of film Beat Girl?",
+        "answer": [
+            "Nice, France",
+            "Nizza",
+            "Nice"
+        ],
+        "text": "1960.",
+        "eval_predict": "1960",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "Who died first, Fleetwood Sheppard or George William Whitaker?",
+        "answer": [
+            "Fleetwood Sheppard"
+        ],
+        "text": "12 October 1936 for William Fleetwood Sheppard and 25 August 1698 for Fleetwood Sheppard.",
+        "eval_predict": "12 October 1936 for William Fleetwood Sheppard and 25 August 1698 for Fleetwood Sheppard",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.14285714285714285",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 17,
+        "question": "Which film has the director born first, The Raven'S Dance or Ke\u00efta! L'H\u00e9ritage Du Griot?",
+        "answer": [
+            "The Raven's Dance",
+            "Raven's Dance"
+        ],
+        "text": " 'Ke\u00efta! L'H\u00e9ritage du griot'. The relevant information is:\n\nKe\u00efta! l'H\u00e9ritage du griot (English title: \"Ke\u00efta! Voice of the Griot\") is a 1995 Burkinab\u00e9 drama film directed by Dani Kouyate.",
+        "eval_predict": "'Ke\u00efta! L'H\u00e9ritage du griot'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 18,
+        "question": "When did Jean Martin (Singer)'s husband die?",
+        "answer": "1983",
+        "text": "2004.",
+        "eval_predict": "2004",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 19,
+        "question": "Which film has the director who died earlier, Tangled Destinies or The Daltons' Women?",
+        "answer": [
+            "Tangled Destinies"
+        ],
+        "text": " Tangled.",
+        "eval_predict": "Tangled",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 20,
+        "question": "Which film was released earlier, Moment Of Danger or The Ballad Of Josie?",
+        "answer": [
+            "Malaga",
+            "Moment of Danger"
+        ],
+        "text": "1967. 'The Ballad of Josie' came out first with an original release date of October 15, 1967.",
+        "eval_predict": "1967",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 21,
+        "question": "What nationality is the director of film World And Time Enough?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " 'American'.",
+        "eval_predict": "'American'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 22,
+        "question": "Which film has the director died earlier, Poker In Bed or The Machine To Kill Bad People?",
+        "answer": [
+            "La macchina ammazzacattivi",
+            "Machine to Kill Bad People",
+            "The Machine to Kill Bad People"
+        ],
+        "text": " Alfred Machin.",
+        "eval_predict": "Alfred Machin",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 23,
+        "question": "Which film whose director is younger, Heads I Win, Tails You Lose or The Incredible Sarah?",
+        "answer": [
+            "Testa o croce",
+            "Heads I Win, Tails You Lose"
+        ],
+        "text": " The Incredible Sarah.",
+        "eval_predict": "The Incredible Sarah",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 24,
+        "question": "Who is Catherine Of Pomerania, Countess Palatine Of Neumarkt's father-in-law?",
+        "answer": [
+            "Rupert, King of Germany",
+            "Ruprecht",
+            "Rupert"
+        ],
+        "text": " Wartislaw VII.",
+        "eval_predict": "Wartislaw VII",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 25,
+        "question": "Who is Marie Z\u00e9phyrine Of France's paternal grandmother?",
+        "answer": [
+            "Marie Leszczy\u0144ska",
+            "Marie-Catherine Leszczy\u0144ska",
+            "Queen consort of Louis XV Marie Leszczy\u0144ska",
+            "Marie Leszczy\u0144ska reine de France",
+            "Queen, consort of Louis XV, King of France Maria Leszczy\u0144ska",
+            "queen of France Marie Leszczy\u0144ska",
+            "Queen, consort of Louis XV, King of France Marie Leszczy\u0144ska",
+            "K\u00f6nigin Maria Frankreich"
+        ],
+        "text": " Louis.",
+        "eval_predict": "Louis",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "1.0",
+        "recall": "0.14285714285714285"
+    },
+    {
+        "test_id": 26,
+        "question": "Which film has the director died earlier, Condemned Women or Faces In The Dark?",
+        "answer": [
+            "Condemned Women"
+        ],
+        "text": "1966 American drama film directed by Sidney Pollack and starring Natalie Wood called 'Natalie Wood This Property Is Condemned'.",
+        "eval_predict": "1966 American drama film directed by Sidney Pollack and starring Natalie Wood called 'Natalie Wood This Property Is Condemned'",
+        "em": "0",
+        "f1": "0.09523809523809525",
+        "prec": "0.05263157894736842",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 27,
+        "question": "Who is the spouse of the director of film Eden And After?",
+        "answer": [
+            "Catherine Robbe-Grillet"
+        ],
+        "text": "150.",
+        "eval_predict": "150",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 28,
+        "question": "Where was the place of death of Anastasia Of Serbia's husband?",
+        "answer": [
+            "Hilandariu",
+            "Hilendar",
+            "Manastir Hilandar",
+            "Hilandar Monastery",
+            "Helandar",
+            "\u03a7\u03b9\u03bb\u03b1\u03bd\u03b4\u03b1\u03c1\u03af\u03bf\u03c5",
+            "Hilandar"
+        ],
+        "text": "1196\u2013d. June 22, 1200).",
+        "eval_predict": "1196\u2013d",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 29,
+        "question": "Are Fire In Hell and The Tiger: An Old Hunter'S Tale from the same country?",
+        "answer": "yes",
+        "text": " no .",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 30,
+        "question": "Which film was released more recently, Lo Zappatore or Placer Sangriento?",
+        "answer": [
+            "Placer sangriento"
+        ],
+        "text": "5 December 1980.",
+        "eval_predict": "5 December 1980",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "Was \u015eemsettin Ba\u015f or Gwenc'Hlan Le Scou\u00ebzec born first?",
+        "answer": [
+            "Gwenc'hlan Le Scou\u00ebzec"
+        ],
+        "text": "11 November 1929, Gwenc'Hlan Le Scou\u00ebzec.",
+        "eval_predict": "11 November 1929",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 32,
+        "question": "Which film has the director born later, Bhoomiyude Avakashikal or The Majesty Of The Law?",
+        "answer": [
+            "Bhoomiyude Avakashikal"
+        ],
+        "text": "2012. Both 'Bhoomiyude Avakashikal' and 'The Majesty Of The Law' were made in 2012, but they have different directors. 'Bhoomiyude Avakashikal' was made by T. V. Chandran while 'The Majesty Of The Law' was made by Anand Kumar.",
+        "eval_predict": "2012",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "Who is Cornelia (Wife Of Caesar)'s child-in-law?",
+        "answer": [
+            "le Grand Pompee",
+            "der Grosse Pompejus",
+            "Magnus",
+            "the Great Pompeyo",
+            "the Great Pompeo",
+            "Pompey",
+            "Cn. Pompeius Magnus",
+            "the Great Pompey",
+            "le Grand Pomp\u00e9e",
+            "Gnaeus Pompeius Magnus"
+        ],
+        "text": " Lucius.",
+        "eval_predict": "Lucius",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 34,
+        "question": "Why did John Middleton Murry's wife die?",
+        "answer": [
+            "Tuberculosis",
+            "TB",
+            "In the clinic. Tuberculosis",
+            "consumption",
+            "phthisis",
+            "hydrothorax",
+            "phthisis pulmonalis",
+            "tuberculosis"
+        ],
+        "text": " She contracted pulmonary tuberculosis.",
+        "eval_predict": "She contracted pulmonary tuberculosis",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 35,
+        "question": "Who is the paternal grandfather of Taj Al-Dawla?",
+        "answer": [
+            "Rukn al-Dawla"
+        ],
+        "text": "\u02bbAdud al-Dawla.",
+        "eval_predict": "\u02bbAdud al-Dawla",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 36,
+        "question": "Do both films Payment On Demand and My Cousin From Warsaw have the directors from the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "What is the place of birth of the director of film And The Spring Comes?",
+        "answer": [
+            "Xi\u2019an City",
+            "Xian",
+            "Xi'an",
+            "Xi An",
+            "Xi\u2019an, China"
+        ],
+        "text": " California. The reference text mentions that Vincent Ward, the director of the film \"What Dreams May Come,\" was born in California.",
+        "eval_predict": "California",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 38,
+        "question": "Who died first, Madame Pasca or James A. Donohoe?",
+        "answer": [
+            "Madame Pasca"
+        ],
+        "text": " Madame Pasca. Madame Pasca passed away on May 25, 1914, while James A. Donohoe died on February 26, 1956.",
+        "eval_predict": "Madame Pasca",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 39,
+        "question": "Who was born later, D'Arcy Coulson or Thomas William Adams?",
+        "answer": [
+            "D'Arcy Coulson"
+        ],
+        "text": "1908. D'Arcy Coulson was born on February 17, 1908, while Thomas William Adams was born sometime before 1802 as indicated by the mention of his father being the master painter in Devonport dockyard.",
+        "eval_predict": "1908",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 40,
+        "question": "Are Simonds Catholic College and Saginaw High School (Texas) both located in the same country?",
+        "answer": "no",
+        "text": " yes. Both Simonds Catholic College and Saginaw High School (Texas) are located in the United States.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "Which country Prince Nikolaus Wilhelm Of Nassau's mother is from?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " Saint Petersburg.",
+        "eval_predict": "Saint Petersburg",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 42,
+        "question": "Which film whose director was born first, 45 Fathers or The Intended?",
+        "answer": [
+            "45 Fathers"
+        ],
+        "text": "45 Fathers.",
+        "eval_predict": "45 Fathers",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 43,
+        "question": "Who is the paternal grandfather of Alexandre Berthier, 3Rd Prince Of Wagram?",
+        "answer": [
+            "Louis-Alexandre Berthier"
+        ],
+        "text": " Bertha Clara von Rothschild.",
+        "eval_predict": "Bertha Clara von Rothschild",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 44,
+        "question": "Where was the husband of Caterina Visconti born?",
+        "answer": [
+            "Pavia"
+        ],
+        "text": "1331",
+        "eval_predict": "1331",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 45,
+        "question": "Which film has the director who was born later, A Quiet Place In The Country or When Were You Born?",
+        "answer": [
+            "A Quiet Place in the Country",
+            "Un tranquillo posto di campagna",
+            "Quiet Place in the Country"
+        ],
+        "text": " When Were You Born.",
+        "eval_predict": "When Were You Born",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 46,
+        "question": "Who was born first, John Beach or Gordon Persons?",
+        "answer": [
+            "John Beach"
+        ],
+        "text": "1863. John Gordon Gordon-Munn was born around 1863, while John Gordon Gordon-Munn FRSE, the father of John Gordon Gordon-Munn, was born around 1813.",
+        "eval_predict": "1863",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 47,
+        "question": "Which film has the director born earlier, The House By The Cemetery or Charlie Chan In Honolulu?",
+        "answer": [
+            "Charlie Chan in Honolulu"
+        ],
+        "text": " Charlie Chan In Honolulu.",
+        "eval_predict": "Charlie Chan In Honolulu",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 48,
+        "question": "Who is the child of the director of film La Leona (Film)?",
+        "answer": [
+            "Victor Bo",
+            "V\u00edctor B\u00f3"
+        ],
+        "text": " Joy.",
+        "eval_predict": "Joy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 49,
+        "question": "Who is Blanche Of Portugal (1259\u20131321)'s paternal grandmother?",
+        "answer": [
+            "Urraca of Castile, Queen of Portugal",
+            "Urraca of Castile"
+        ],
+        "text": "1259\u20131321.",
+        "eval_predict": "1259\u20131321",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "Who lived longer, Giuseppe Cesari or Nicos Poulantzas?",
+        "answer": [
+            "Giose d'Arpino",
+            "Cavalier Josepin",
+            "Cavalier Gioseppe Darpino",
+            "Gius.e d'Arpino",
+            "Jusepino",
+            "Giesuppino",
+            "Josepin",
+            "Cavaliere Arpino",
+            "Cesari",
+            "Cav.re Gioseppe d'Arpino",
+            "Gioseppino",
+            "Guiseppe D'Arpino",
+            "C D'Arpino",
+            "Cav.r d'arpino",
+            "Guiseppe, Cavaliere D' Arpino",
+            "G. d'Arpini",
+            "Cav.re Giuseppe d'Arpina",
+            "Ca.v D'Arpino",
+            "Joseph arpino",
+            "Cavalier Arpino",
+            "Cavalier d'Arpino",
+            "Jusepe de Arpina",
+            "Arpino",
+            "Cavagliere Giuseppe d'Arpino",
+            "Il Giuseppino",
+            "Cavaliere D'Arpino",
+            "Cavalier Giuseppe",
+            "Cav.l Gius.e d'arpino",
+            "Caval.r Giuseppe",
+            "Gius. Cesari Gen Il Cav. D'Arpino",
+            "Cavaliero suo fratello",
+            "r Gioseppe Cav",
+            "Joseph D'arpin",
+            "Gioseppe",
+            "Cav.r Giuseppe d'Arpino",
+            "Guiseppi Cesari",
+            "Gioseppe d'Arpino",
+            "Cavaliere il Arpino",
+            "Gioseppe di arpino",
+            "ou le Chevalier Josepin Joseph Arpinas",
+            "G. D. Arpino",
+            "Joseph D' Arpino",
+            "G. d'Arpino",
+            "d'Arpini",
+            "Josephe de Arpina",
+            "Giuseppe Cesari",
+            "Giuseppe di Arpino",
+            "cavalier d'Arpino",
+            "Giuseppino",
+            "giuseppe cesari cavaliere d'arpino",
+            "Gioseppe D'Arpine",
+            "Giuseppe Cesari detto il Cavalier d'Arpino",
+            "le Josepin",
+            "Cav. Josepino",
+            "Gioseppe de Arpino",
+            "Chevalier d'Arpino",
+            "Gioseppino d'Arpino",
+            "Cavalier Giuseppe Cesare di Arpino",
+            "Chev. Darpin",
+            "Cav.r Justi",
+            "Cav. Giuseppe",
+            "Cavaliere Gioseppe Darpino",
+            "Guisippino",
+            "Cav.re d'Arpino",
+            "Gios. d'Arpino",
+            "Cav. Gioseppe",
+            "Cav.re Gioseppe",
+            "Cav:r Gioseppe d'arpino",
+            "Cavalier Giuseppino d'Arpino",
+            "Jose arpin",
+            "Cavalier Gius.e d'Arpino",
+            "Cavalier Giuseppino",
+            "Guisseppe Cesari",
+            "Cav. Gius.e",
+            "Le Josepin",
+            "Cavaliere Gioseppe",
+            "Josepini",
+            "cav.e gioseppe",
+            "Gioseppe Cesari d' Arpino",
+            "Cavalier d'Arpino Gioseppe",
+            "Cav.r Gios.e d'arpino",
+            "Cavaliere Giuseppino",
+            "Gioseppe Darpina",
+            "Chevalier d'Arpin",
+            "dit Il cavalieri d'Aspino Cesari",
+            "J. d'Arpinas",
+            "Cavalier Joseppe d'Arpino",
+            "Cavaliere d'Arpino",
+            "Giuseppe d'Arpino",
+            "Josephin",
+            "Josephe Arpin",
+            "Cavalier Giuseppe d'Arpino",
+            "Chevalier Josephin",
+            "dit le Josepin J. Cesari",
+            "Cav.r Gioseppe",
+            "Giuseppe Cesari Arpino",
+            "L'Harpino",
+            "Cavalier d'Arpin",
+            "Cavalier Gioseppino",
+            "Gio. d'Arpino",
+            "S. Cav.r Gioseppe",
+            "D. Arpeno",
+            "Gius. Cesari detto Cav. di Arpino",
+            "dit Josepin Joseph Cesari",
+            "G. Cesari",
+            "Caval. Joseppi",
+            "Cav. Giuseppe Arpina",
+            "Josepine",
+            "Cavaliere",
+            "Il Cavaliere Josepin",
+            "Gioseffe Cesare d'Arpino",
+            "Cavaliere Gioseppino",
+            "Cavaglier d'Arpino",
+            "Gioseffe Cesari d'Arpino",
+            "Cavalier Giuseppe Cesari d'Arpino",
+            "Cave. d'Arpino",
+            "Gioseppe Cesari d'Arpino",
+            "Cavelier Josepino",
+            "Giuseppe Alpina",
+            "Cesari d'Arpino",
+            "Guisepino",
+            "Chev. d'Arpino",
+            "Cavaliere d' Arpino",
+            "Joseph Pin",
+            "Giuseppe d' Arpino",
+            "Caval. J. Arpina",
+            "cav.r Gioseppe d'Arpino",
+            "Cav.re Giuseppe",
+            "D'Apino",
+            "J. Darpin",
+            "dit Joseph Pin Joseph d'Arpinas",
+            "Cavalier Gioseppe",
+            "dit Josepin Joseph Arpimo",
+            "g. cesari",
+            "Cavalier d' Arpino",
+            "Cav. Gioseffe d'Arpino",
+            "Cavallier Giuseppe",
+            "Cavaliere Giuseppe d'Arpino",
+            "Le chevalier Jos\u00e9pin",
+            "Caval. Giuseppino",
+            "Josepino",
+            "Gusep. d'Arpino",
+            "le Jos\u00e9pin",
+            "Cavalier Gius.e d'Arpini",
+            "Joseph D'Arpino",
+            "D'Arpino",
+            "Cavaliere Giuseppe Arpino",
+            "C. d'Arpino",
+            "D. Arpino",
+            "Josephus Arpinus",
+            "Giustiniano d'Arpino",
+            "Cav.le Giuseppino",
+            "Josepin Cesari",
+            "Gius. C. d'Arpino",
+            "Cavr. d'Arpino",
+            "Gios.e d'Arpino",
+            "Cavaliere Giuseppe",
+            "Gioseffe d'Arpino",
+            "Giuseppe Cesari d'Arpino",
+            "genannt Josepin Josephus Cesari",
+            "Cavalier Joseph d'Arpino",
+            "Chevalier D'Arpino",
+            "Giuseppi Cesari",
+            "Cav.le Gioseppe",
+            "Il Cavaliere D'Arpino Cesari",
+            "Arpeno",
+            "Cav. di Arpino",
+            "Giuseppino d'Arpino",
+            "Cavaliere Giuseppe Darpino",
+            "Caval. d'Arpin",
+            "cavaliere d', eigentlich giuseppe cesari arpino",
+            "Guiseppe Cesari gen. Cavaliere D'Arpino",
+            "Chevalier Josepin",
+            "dit Le Chevalier Josepin Joseph C\u00e9sar Darpinas",
+            "Cavalier Joseph",
+            "Cav. Gioseppe d'Arpino",
+            "Cavalier Gioseppe d'Arpino",
+            "Arpin",
+            "Joseph arpin",
+            "Giuseppe Cesari gen. Cavaliere D'arpino",
+            "Cesari Giuseppe genannt Cavaliere d'Arpino",
+            "Cav.re Giuseppe d'Arpino",
+            "Cav. Giuseppe Arpino",
+            "Cavaliere di Arpino",
+            "Cavaliere Gioseppe d'Arpino",
+            "Giuseppini",
+            "Jusepin",
+            "Josephim",
+            "Cav. D'Arpino",
+            "Joseph Cesari",
+            "Cavre Gioseppe",
+            "Joseph de arpin",
+            "Josephus Arpinas",
+            "Cav.^Tre^R Gioseppe"
+        ],
+        "text": " Nicos Poulantzas.",
+        "eval_predict": "Nicos Poulantzas",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 51,
+        "question": "Are director of film Nights On The Road and director of film Swann In Love (Film) from the same country?",
+        "answer": "yes",
+        "text": "0. The answer is no, they are not from the same country. Jeremy Irons, the actor who played Charles Swann in 'Swann in Love', was English, born in London. Volker Schl\u00f6ndorff, the German director of 'Nights on the Moon', was born in Munich, Germany.",
+        "eval_predict": "0",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 52,
+        "question": "Who is older, Aryeh Ben-Eliezer or Jason Pociask?",
+        "answer": [
+            "Aryeh Ben-Eliezer"
+        ],
+        "text": " Aryeh Ben-Eliezer.",
+        "eval_predict": "Aryeh Ben-Eliezer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 53,
+        "question": "Where does the director of film Man At Bath work at?",
+        "answer": [
+            "Cahiers du cinema",
+            "Cahiers du cin\u00e9ma"
+        ],
+        "text": " Locarno International Film Festival.",
+        "eval_predict": "Locarno International Film Festival",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "Who is Arthur Gore, 2Nd Earl Of Arran's paternal grandfather?",
+        "answer": [
+            "Sir Arthur Gore, 2nd Bt.",
+            "Sir Arthur Gore, 2nd Baronet"
+        ],
+        "text": "1st Earl of Arran.",
+        "eval_predict": "1st Earl of Arran",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 55,
+        "question": "Are both Kaufland and Otrag located in the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 56,
+        "question": "Which film came out earlier, Aanaval Mothiram or Heroes Of The Street?",
+        "answer": [
+            "Heroes of the Street"
+        ],
+        "text": "1991. 'Aanaval Mothiram' came out earlier than 'Heroes Of The Street'.",
+        "eval_predict": "1991",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 57,
+        "question": "Where was the father of Lord Patrick Crichton-Stuart born?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "6th Earl of Dumfries.",
+        "eval_predict": "6th Earl of Dumfries",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 58,
+        "question": "Which country the director of film Daadagiri is from?",
+        "answer": [
+            "Pakistan",
+            "pk",
+            "Islamic Republic of Pakistan",
+            "\ud83c\uddf5\ud83c\uddf0",
+            "PAK"
+        ],
+        "text": " India.",
+        "eval_predict": "India",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 59,
+        "question": "Where was the wife of Douglas Leiterman born?",
+        "answer": [
+            "Winnipeg",
+            "Winnipeg, Manitoba"
+        ],
+        "text": "1927 in South Porcupine, Ontario. This information can be found in Passage 1 which states that Douglas Leiterman was born there in Canada.",
+        "eval_predict": "1927 in South Porcupine",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 60,
+        "question": "What is the place of birth of the performer of song Who...?",
+        "answer": [
+            "Fukuoka"
+        ],
+        "text": " Place of birth.",
+        "eval_predict": "Place of birth",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 61,
+        "question": "Where was the place of death of the director of film Mole Men Against The Son Of Hercules?",
+        "answer": [
+            "Roma",
+            "The Eternal City",
+            "Rome Italy",
+            "Rome"
+        ],
+        "text": "10 October 1961.",
+        "eval_predict": "10 October 1961",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "Where was the father of Alexandre Gaydamak born?",
+        "answer": [
+            "Moscow, USSR",
+            "Moscow, Russia",
+            "Moscow, Russian Federation",
+            "Moskva",
+            "Moscow",
+            "Moscow, Soviet Union",
+            "Moscow, Russian SFSR",
+            "Moskva, Russia",
+            "Moskva Federal City, Russia",
+            "City of Moscow",
+            "\u041c\u043e\u0441\u043a\u0432\u0430"
+        ],
+        "text": "1976 in France.",
+        "eval_predict": "1976 in France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 63,
+        "question": "Which film has the director who died earlier, Toen 'T Licht Verdween or Boum Sur Paris?",
+        "answer": [
+            "Toen 't licht verdween"
+        ],
+        "text": " Toen 'T Licht Verdwezen.",
+        "eval_predict": "Toen 'T Licht Verdwezen",
+        "em": "0",
+        "f1": "0.75",
+        "prec": "0.75",
+        "recall": "0.75"
+    },
+    {
+        "test_id": 64,
+        "question": "Who is Gaston, Duke Of Orl\u00e9ans's paternal grandmother?",
+        "answer": [
+            "Jeanne d'Albret",
+            "Joan III",
+            "Jeanne III of Navarre",
+            "Jeanne III"
+        ],
+        "text": " Marie de' Medici.",
+        "eval_predict": "Marie de' Medici",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 65,
+        "question": "Where was the director of film The Half-Way Girl born?",
+        "answer": [
+            "Big Apple",
+            "New York",
+            "the five boroughs",
+            "NYC",
+            "NY City",
+            "City of New York",
+            "New York City",
+            "New York, New York"
+        ],
+        "text": "19.",
+        "eval_predict": "19",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 66,
+        "question": "Who is the father-in-law of Sophia Of Wittelsbach?",
+        "answer": [
+            "Louis the Iron",
+            "Louis II, Landgrave of Thuringia",
+            "Louis II"
+        ],
+        "text": " Ernest Augustus of Brunswick-L\u00fcneburg.",
+        "eval_predict": "Ernest Augustus of Brunswick-L\u00fcneburg",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 67,
+        "question": "Where was the place of death of Lambert I, Count Of Louvain's father?",
+        "answer": [
+            "Czechia",
+            "Bohemia"
+        ],
+        "text": "12 September 1015.",
+        "eval_predict": "12 September 1015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 68,
+        "question": "Where was the director of film Highway Dragnet born?",
+        "answer": [
+            "Gura Humorului",
+            "Gura Humora"
+        ],
+        "text": "1916.",
+        "eval_predict": "1916",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 69,
+        "question": "Where did Prince Gustav Of Thurn And Taxis (1848\u20131914)'s mother die?",
+        "answer": [
+            "Meran",
+            "Merano"
+        ],
+        "text": "9 July 1914.",
+        "eval_predict": "9 July 1914",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 70,
+        "question": "What is the award that the performer of song Sunday Papers earned?",
+        "answer": [
+            "Grammy Award",
+            "Grammies",
+            "Grammy",
+            "Gramophone Award"
+        ],
+        "text": " Grammy Award.",
+        "eval_predict": "Grammy Award",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 71,
+        "question": "Which film has the director born first, Antonieta or Dodging The Dole?",
+        "answer": [
+            "Dodging the Dole"
+        ],
+        "text": "1982.",
+        "eval_predict": "1982",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 72,
+        "question": "Are both Nikolsk Airport and Svobodny Airport located in the same country?",
+        "answer": "yes",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 73,
+        "question": "Who is the maternal grandfather of Amadeus Vii, Count Of Savoy?",
+        "answer": [
+            "Peter I, Duke of Bourbon",
+            "Peter I"
+        ],
+        "text": " Amadeus III, Count of Savoy.",
+        "eval_predict": "Amadeus III",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 74,
+        "question": "Are both businesses, Telus and Ztr Control Systems, located in the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 75,
+        "question": "Do both films, Dial M For Murder and Marius (1931 Film), have the directors who are from the same country?",
+        "answer": "yes",
+        "text": "1.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 76,
+        "question": "Who is older, Dyson Parody or Gene Watson?",
+        "answer": [
+            "Gene Watson"
+        ],
+        "text": " Dyson Parody.",
+        "eval_predict": "Dyson Parody",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 77,
+        "question": "Are both directors of films The Princess Bride (Film) and I Never Sang For My Father from the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 78,
+        "question": "When did Prince John Konstantinovich Of Russia's mother die?",
+        "answer": "24 March 1927",
+        "text": "1918.",
+        "eval_predict": "1918",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 79,
+        "question": "Which country Audofleda's husband is from?",
+        "answer": [
+            "Ostrogothic Kingdom"
+        ],
+        "text": " France.",
+        "eval_predict": "France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 80,
+        "question": "What is the place of birth of the director of film Letter To The King?",
+        "answer": [
+            "Kurdistan",
+            "Letter to the King",
+            "Greater Kurdistan"
+        ],
+        "text": " England.",
+        "eval_predict": "England",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 81,
+        "question": "Are both bands, Snowman (Band) and Jessamine (Band), from the same country?",
+        "answer": "no",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 82,
+        "question": "Where was the performer of song God (John Lennon Song) born?",
+        "answer": [
+            "City of Liverpool",
+            "Liverpool"
+        ],
+        "text": " God (John Lennon Song)'s birth name was John Lennon.",
+        "eval_predict": "God (John Lennon Song)'s birth name was John Lennon",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 83,
+        "question": "Which film has the director who died earlier, Captain Kidd And The Slave Girl or Relax Freddie?",
+        "answer": [
+            "Captain Kidd and the Slave Girl"
+        ],
+        "text": " Captain Kidd And The Slave Girl. The answer can be found in the passage where it states \"Captain Kidd\" (film), referring to the 1945 adventure film starring Charles Laughton, Randolph Scott and Barbara Britton, which had its producer as James Nasser and its director as Benedict Bogeaus. This indicates that Benedict Bogeaus passed away before completing his work on this production.",
+        "eval_predict": "Captain Kidd And The Slave Girl",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 84,
+        "question": "Which song was released more recently, Go Ahead And Break My Heart or Knee Deep In My Heart?",
+        "answer": [
+            "Go Ahead and Break My Heart"
+        ],
+        "text": " Go Ahead and Break My Heart. This answer is derived from the information provided in Passage 2, which states that \"Go Ahead and Break My Heart\" was released as the second promotional single for digital download on May 9, 2016. On the other hand, \"Knee Deep in My Heart\" was released as the third single from Shane Filan's debut studio album 'You and Me', charting at number 92 on the Irish Singles Chart and number 69 on the UK Singles Chart.",
+        "eval_predict": "Go Ahead and Break My Heart",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 85,
+        "question": "Which film has the director who died later, The Fatal Mistake or The Devil'S Hairpin?",
+        "answer": [
+            "The Devil's Hairpin",
+            "Devil's Hairpin"
+        ],
+        "text": " The Devil's Hairpin.",
+        "eval_predict": "The Devil's Hairpin",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 86,
+        "question": "Who is Maria Luisa Of Savoy's father-in-law?",
+        "answer": [
+            "Louis de Bourbon",
+            "Louis, Grand Dauphin",
+            "Louis of Bourbon",
+            "Dauphin Louis Of France",
+            "Le Grand Dauphin"
+        ],
+        "text": "17th-century Austrian polyglot polymath Leopold I. The answer can be derived from the following statement: \"She was laid to rest at the Royal Basilica of Superga, which overlooks Turin.\"",
+        "eval_predict": "17th-century Austrian polyglot polymath Leopold I",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 87,
+        "question": "Who is the paternal grandfather of Kuj\u014d Yoritsugu?",
+        "answer": [
+            "Kuj\u014d Michiie",
+            "Kujou Michiie",
+            "Kujo Michiie"
+        ],
+        "text": " Answer: Flavius Josephus",
+        "eval_predict": "Answer: Flavius Josephus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "What is the place of birth of the director of film Marianela (1940 Film)?",
+        "answer": [
+            "Madrid, Spain",
+            "City of Madrid",
+            "Madrid"
+        ],
+        "text": "1940.",
+        "eval_predict": "1940",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 89,
+        "question": "Which film came out first, Repeated Absences or She Wore A Yellow Ribbon?",
+        "answer": [
+            "She Wore a Yellow Ribbon"
+        ],
+        "text": " She Wore A Yellow Ribbon .",
+        "eval_predict": "She Wore A Yellow Ribbon",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 90,
+        "question": "Who lived longer, Edward Dearle or Michael Doeberl?",
+        "answer": [
+            "Edward Dearle"
+        ],
+        "text": "1891.",
+        "eval_predict": "1891",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 91,
+        "question": "Where does Karin Stoltenberg's husband work at?",
+        "answer": [
+            "United Nations",
+            "United Nations Organization",
+            "UNO",
+            "\ud83c\uddfa\ud83c\uddf3",
+            "UN"
+        ],
+        "text": " Minister of Commerce and Shipping, and the Ministry of Trade of Industry.",
+        "eval_predict": "Minister of Commerce and Shipping",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 92,
+        "question": "Where was the director of film Lettre Ouverte born?",
+        "answer": [
+            "City of Light",
+            "Paris",
+            "Paris, France"
+        ],
+        "text": "3 July 1933 in Budapest.",
+        "eval_predict": "3 July 1933 in Budapest",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 93,
+        "question": "Who is William Ii, Count Of Flanders's paternal grandmother?",
+        "answer": [
+            "Mathilde of Bourbon"
+        ],
+        "text": " Margaret II of Flanders. Margaret inherited Flanders and Hainault in 1244 and immediately the War of the Succession of Flanders and Hainault began between William and his brothers, the Dampierre claimants, and the children of Margaret's first marriage to Bouchard of Avesnes. Margaret favoured William and declared him her heir.",
+        "eval_predict": "Margaret II of Flanders",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 94,
+        "question": "What is the place of birth of Clara Novello's father?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "7 April 1861.",
+        "eval_predict": "7 April 1861",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 95,
+        "question": "Which film came out earlier, Emmy Of Stork'S Nest or Indira Vizha?",
+        "answer": [
+            "Emmy of Stork's Nest"
+        ],
+        "text": "1915 for Emmy Of Stork'S Nest and 2018 for Indira Vizha.",
+        "eval_predict": "1915 for Emmy Of Stork'S Nest and 2018 for Indira Vizha",
+        "em": "0",
+        "f1": "0.5333333333333333",
+        "prec": "0.36363636363636365",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 96,
+        "question": "Which film came out first, Celine: Through The Eyes Of The World or Dilan 1991?",
+        "answer": [
+            "Celine: Through the Eyes of the World"
+        ],
+        "text": "17 February 2010. \"Through the Eyes of the World\" premiered in Miami on this date before being released in North American cinemas.",
+        "eval_predict": "17 February 2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 97,
+        "question": "Who was born earlier, Silas Hardy or Lee Mantle?",
+        "answer": [
+            "Lee Mantle"
+        ],
+        "text": " Silas Hardy. The answer can be derived from the birth dates provided in the passages:\n\nSilas Hardy was born on 30 April 1867.\nLee Mantle was born on December 13, 1851.\n\nComparing these two dates shows that Silas Hardy was born earlier than Lee Mantle by approximately 16 years.",
+        "eval_predict": "Silas Hardy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 98,
+        "question": "Where was the place of burial of Albert Frederick, Duke Of Prussia's mother?",
+        "answer": [
+            "K\u00f6nigsberg i. Pr.",
+            "K\u00f6nigsberg in Preu\u00dfen",
+            "K\u00f6nigsberg",
+            "Konigsberg"
+        ],
+        "text": "1568.",
+        "eval_predict": "1568",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 99,
+        "question": "Where was the place of death of Juan Carlos Gumucio's wife?",
+        "answer": [
+            "Homs"
+        ],
+        "text": "10 miles outside of Cochabamba, Bolivia.",
+        "eval_predict": "10 miles outside of Cochabamba",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 100,
+        "question": "Who is the father of the director of film Gramps Is In The Resistance?",
+        "answer": [
+            "Alain Poire",
+            "Alain Poir\u00e9"
+        ],
+        "text": " Andr\u00e9 Bourdelle.",
+        "eval_predict": "Andr\u00e9 Bourdelle",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 101,
+        "question": "What is the place of birth of the performer of song Heaven (Namie Amuro Song)?",
+        "answer": [
+            "Naha, Okinawa",
+            "Naha, Japan",
+            "Naha"
+        ],
+        "text": " Namie. The answer can be directly found in the given passages.\n\nThe relevant information is:\n\n\"Namie Amuro\"",
+        "eval_predict": "Namie",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 102,
+        "question": "What nationality is Philip Of Ibelin (1180\u20131227)'s mother?",
+        "answer": [
+            "Byzantine Empire",
+            " Heraclius",
+            "Eastern Roman Empire",
+            "Romania",
+            "Byzantium",
+            "Roman Empire"
+        ],
+        "text": "1125-1185.",
+        "eval_predict": "1125-1185",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 103,
+        "question": "Who was born later, Joseph J. Magliocco or Viktoriya Zeynep G\u00fcne\u015f?",
+        "answer": [
+            "Viktoria Solnceva",
+            "Viktoriya Zeynep G\u00fcne\u015f"
+        ],
+        "text": "1998. Viktoriya Zeynep G\u00fcne\u015f was born on 19 June 1998, while Joseph J. Magliocco was born on 14 October 1957.",
+        "eval_predict": "1998",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "When is the lead guitarist of List Of The Dillinger Escape Plan Band Members's birthday?",
+        "answer": "August 8, 1975",
+        "text": "14 July.",
+        "eval_predict": "14 July",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 105,
+        "question": "Where does Huma Abedin's husband work at?",
+        "answer": [
+            "Chuck Schumer",
+            "Charles Ellis Schumer",
+            "Charles Ellis \"Chuck\" Schumer",
+            "Charles Schumer"
+        ],
+        "text": " New York.",
+        "eval_predict": "New York",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 106,
+        "question": "Are the movies About A Wife, A Dream And Another... and The Doolins Of Oklahoma, from the same country?",
+        "answer": "no",
+        "text": " yes. Both films were released in Russia and are considered part of the bootleg filmography of the American outlaw Elmer McCurdy.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 107,
+        "question": "Which film came out earlier, Out Of The Rain or Les R\u00e9sultats Du F\u00e9minisme?",
+        "answer": [
+            "Les Resultats du feminisme",
+            "Resultats du feminisme",
+            "R\u00e9sultats du f\u00e9minisme",
+            "Les R\u00e9sultats du f\u00e9minisme"
+        ],
+        "text": "1939.",
+        "eval_predict": "1939",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 108,
+        "question": "Where did Giacomo Feo's wife die?",
+        "answer": [
+            "Florencia",
+            "Florentzia",
+            "Florenz",
+            "Firense",
+            "Firenze",
+            "Florencie",
+            "Fiur\u00e4nza",
+            "Firenzi",
+            "Firenca",
+            "Florentia",
+            "Florence, Italy",
+            "Firenz",
+            "Florence, Tuscany",
+            "Florence"
+        ],
+        "text": " San Biagio, Forl\u00ec.",
+        "eval_predict": "San Biagio",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 109,
+        "question": "What is the place of birth of the director of film Swedenhielms?",
+        "answer": [
+            "Helsingfors",
+            "Helsinki",
+            "Helsingia"
+        ],
+        "text": " Stockholm .",
+        "eval_predict": "Stockholm",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 110,
+        "question": "Which country Jan Baptist Van Rensselaer's father is from?",
+        "answer": [
+            "nl",
+            "Netherlands",
+            "\ud83c\uddf3\ud83c\uddf1",
+            "Netherlands (after 1945)",
+            "NL",
+            "Holland",
+            "Nederland",
+            "the Netherlands",
+            "NED"
+        ],
+        "text": "1629.",
+        "eval_predict": "1629",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 111,
+        "question": "Which film was released earlier, Sathyavan Savithri or Kids Of The Round Table?",
+        "answer": [
+            "Kids of the Round Table"
+        ],
+        "text": "2007. Both 'Sathyavan Savithri' and 'Kids Of The Round Table' were released in 2007 but 'Sathyavan Savithri' came out first in July 2007 while 'Kids Of The Round Table' followed in August 2007.",
+        "eval_predict": "2007",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 112,
+        "question": "Where did Gigi Causey's husband graduate from?",
+        "answer": [
+            "Tisch School of the Arts",
+            "New York University Film School",
+            "New York University Tisch School of the Arts",
+            "Tisch"
+        ],
+        "text": " the University of Texas at Austin.",
+        "eval_predict": "the University of Texas at Austin",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.4",
+        "recall": "0.2857142857142857"
+    },
+    {
+        "test_id": 113,
+        "question": "What nationality is Geodeung Of Geumgwan Gaya's mother?",
+        "answer": [
+            "IND",
+            "Hindustan",
+            "IN",
+            "\ud83c\uddee\ud83c\uddf3",
+            "Bharatvarsh",
+            "Republic of India",
+            "India",
+            "Bharat",
+            "in"
+        ],
+        "text": "5.",
+        "eval_predict": "5",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 114,
+        "question": "Which film was released earlier, Xenoa or Divorce Invitation?",
+        "answer": [
+            "Xenoa"
+        ],
+        "text": "2007.",
+        "eval_predict": "2007",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 115,
+        "question": "What is the cause of death of Alex Matthiessen's father?",
+        "answer": [
+            "Leukemia, NOS",
+            "LEUKEMIA, MALIGNANT",
+            "Leukemias",
+            "Blood (Leukemia)",
+            "Leukemia, Disease",
+            "leukaemia",
+            "Leukemia",
+            "Leukemias, General",
+            "Leukemia NOS",
+            "leukemia"
+        ],
+        "text": "1978. The answer is Alex Matthiessen's father, Peter Matthiessen, passed away in 1978.",
+        "eval_predict": "1978",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 116,
+        "question": "What is the place of birth of Remigius Of Rouen's father?",
+        "answer": [
+            "Herstal"
+        ],
+        "text": "755. The answer is based on the information provided in the first passage which states \"Remigius (or Remedius) (died 771) was the illegitimate son of Charles Martel and probably Ruodhaid. \"",
+        "eval_predict": "755",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 117,
+        "question": "When did Lord Patrick Crichton-Stuart's father die?",
+        "answer": "22 January 1794",
+        "text": "6 months after Lord Patrick Crichton-Stuart's birth.",
+        "eval_predict": "6 months after Lord Patrick Crichton-Stuart's birth",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 118,
+        "question": "Which film has the director who was born earlier, It'S A Joke, Son! or The Thirty Nine Steps (1978 Film)?",
+        "answer": [
+            "It's a Joke, Son!"
+        ],
+        "text": "1978 Film.",
+        "eval_predict": "1978 Film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 119,
+        "question": "Are both directors of films The Slayer (Film) and Moscow Heat from the same country?",
+        "answer": "yes",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 120,
+        "question": "Which school was established first, Whitehorse Manor Junior School or Sabawoon Rehabilitation Centre?",
+        "answer": [
+            "Sabawoon Rehabilitation Centre"
+        ],
+        "text": "1892.",
+        "eval_predict": "1892",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 121,
+        "question": "Are Little Sachigo Lake and Holden Lake located in the same country?",
+        "answer": "yes",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "Who is Henriette Of France (1727\u20131752)'s maternal grandfather?",
+        "answer": [
+            "King of Poland Stanislav I",
+            "Stanislas Leczinski",
+            "Stanislovas Le\u0161\u010dinskis",
+            "King of Poland Stanislas Leczinski",
+            "Stanislaus Leczinski",
+            "Stanislas Leckzinski",
+            "Stanislas Leszczy\u0144ski",
+            "King of Poland Stanislas I",
+            "koning van Polen Stanis\u0142aw I Leszczynski",
+            "King of Poland, Grand Duke of Lorraine and Bar Stanislas",
+            "re di Polonia Stanis\u0142aw I Leszczynski",
+            "King of Poland Stanis\u0142aw Leszczy\u0144ski",
+            "King of Poland Stanislaw I",
+            "Stanislaus Leszczy\u0144ski",
+            "Stanislav Leszczy\u0144ski",
+            "Citoyen de Geneve Stanislas",
+            "K\u00f6nig Stanis\u0142aw I. Polen",
+            "Stanislas Leszczynski",
+            "King of Poland Stanis\u0142aw I Leszczy\u0144ski",
+            "kr\u00f3l Polski Stanis\u0142aw Leszczy\u0144ski",
+            "King of Poland, Grand Duke of Lorraine and Bar Stanislav I Leszczy\u0144ski",
+            "roi de Pologne Stanislas I",
+            "Stanis\u0142aw Leszczy\u0144ski"
+        ],
+        "text": " Louise \u00c9lisabeth of France.",
+        "eval_predict": "Louise \u00c9lisabeth of France",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 123,
+        "question": "Which film has the director born first, Leave It To Henry or The Last Night Of Scheherazade?",
+        "answer": [
+            "Leave It to Henry"
+        ],
+        "text": " The Last Night Of Scheherazade .",
+        "eval_predict": "The Last Night Of Scheherazade",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "What is the date of death of Gero Ii, Margrave Of The Saxon Ostmark's father?",
+        "answer": "3 August 979",
+        "text": "10 January 1030.",
+        "eval_predict": "10 January 1030",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 125,
+        "question": "Are Tomskoye, Amur Oblast and Pleshkovo located in the same country?",
+        "answer": "yes",
+        "text": " no. Tomskoye and Pleshkovo are not located in the same country as Amur Oblast. Tomskoye is located in the Sakha Republic, which is an autonomous oblast within the Sakha-Makhanovsky Krai, while Pleshkovo is located in the Zabaykalsky Krai, both of which are federal subjects of Russia.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 126,
+        "question": "Which film came out earlier, I Am Breathing or Ulti Ganga?",
+        "answer": [
+            "Ulti Ganga"
+        ],
+        "text": "2013.",
+        "eval_predict": "2013",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 127,
+        "question": "Who was born later, Levon Julfalakyan or Charlotte Spurkeland?",
+        "answer": [
+            "Charlotte Spurkeland"
+        ],
+        "text": "1964. Levon Julfalakyan was born on April 5, 1964, while Charlotte Spurkeland was born on July 15, 1954.",
+        "eval_predict": "1964",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 128,
+        "question": "Who is the father of the director of film Red 2 (Film)?",
+        "answer": [
+            "Aldo Parisot"
+        ],
+        "text": " Dean Parisot.",
+        "eval_predict": "Dean Parisot",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 129,
+        "question": "When was the company that published American Scientist founded?",
+        "answer": "1886",
+        "text": "1872.",
+        "eval_predict": "1872",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 130,
+        "question": "What is the place of birth of Jo Planckaert's father?",
+        "answer": [
+            "Nevele"
+        ],
+        "text": "22 September 1958 in Nevele. This information is derived from the passage where it states that Eddy Planckaert, born on 22 September 1958 in Nevele, is the father of Francesco Planckaert.",
+        "eval_predict": "22 September 1958 in Nevele",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 131,
+        "question": "What is the place of birth of Gwilym Lloyd George's father?",
+        "answer": [
+            "Manchester"
+        ],
+        "text": " Criccieth.",
+        "eval_predict": "Criccieth",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 132,
+        "question": "What is the place of birth of James Douglas, 3Rd Earl Of Angus's father?",
+        "answer": [
+            "Tantallon Castle"
+        ],
+        "text": " Jedburgh Forest.",
+        "eval_predict": "Jedburgh Forest",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 133,
+        "question": "What nationality is the director of film They Call It Love?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " Answer is Morgan Jon Fox.",
+        "eval_predict": "Answer is Morgan Jon Fox",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 134,
+        "question": "What is the place of birth of Zhanna Nemtsova's father?",
+        "answer": [
+            "Sochi"
+        ],
+        "text": "26 March 1984.",
+        "eval_predict": "26 March 1984",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 135,
+        "question": "Which film has the director born earlier, Santa Fe Uprising or Trainer And Temptress?",
+        "answer": [
+            "Trainer and Temptress"
+        ],
+        "text": "1946. 'Santa Fe Uprising' was released in 1946, while 'Trainer And Temptress' was released in 1948.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 136,
+        "question": "Which film has the director who was born earlier, Adam'S Rib or Thendral Veesum?",
+        "answer": [
+            "Adam's Rib"
+        ],
+        "text": "1962 Indian Tamil language film 'Thendral Veesum'.",
+        "eval_predict": "1962 Indian Tamil language film 'Thendral Veesum'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 137,
+        "question": "Which country the composer of film Continental, A Film Without Guns is from?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": " France.",
+        "eval_predict": "France",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 138,
+        "question": "Where was the director of film Age-Old Friends born?",
+        "answer": [
+            "Winnipeg",
+            "Winnipeg, Manitoba"
+        ],
+        "text": " Answer: Hume Cronyn.",
+        "eval_predict": "Answer: Hume Cronyn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 139,
+        "question": "Which one was established first, Noerr or Korn Ferry?",
+        "answer": [
+            "Noerr"
+        ],
+        "text": "1969.",
+        "eval_predict": "1969",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 140,
+        "question": "Where was the father of Eleonora Di Garzia Di Toledo born?",
+        "answer": [
+            "Villafranca del Bierzo"
+        ],
+        "text": "4th Marquisate of Villafranca, Duke of Fernandina.",
+        "eval_predict": "4th Marquisate of Villafranca",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 141,
+        "question": "What is the award that the director of film The Last Night Of The Barbary Coast got?",
+        "answer": [
+            "Jean Hersholt Humanitarian Award"
+        ],
+        "text": "1935 Academy Award for Best Original Screenplay.",
+        "eval_predict": "1935 Academy Award for Best Original Screenplay",
+        "em": "0",
+        "f1": "0.18181818181818182",
+        "prec": "0.14285714285714285",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 142,
+        "question": "Who is Prince Nicolas, Duke Of \u00c5ngermanland's mother?",
+        "answer": [
+            "Madeleine Th\u00e9r\u00e8se Amelie Josephine Bernadotte, Princess of Sweden",
+            "Prinsessan Madeleine",
+            "Princess Madeleine, Duchess of H\u00e4lsingland and G\u00e4strikland"
+        ],
+        "text": " Princess Madeleine.",
+        "eval_predict": "Princess Madeleine",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 143,
+        "question": "Who is the paternal grandmother of Princess Augusta Of Waldeck-Pyrmont?",
+        "answer": [
+            "Princess Augusta of Schwarzburg-Sondershausen"
+        ],
+        "text": " Helena. The answer is derived from the fact that Helena is mentioned as being the great-grandmother of Carl XVI Gustav, who is the current King of Sweden. This connection leads us through the royal lineage to identify Helena as the maternal great-grandmother of Princess Augusta of Waldeck-Pyrmont.",
+        "eval_predict": "Helena",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 144,
+        "question": "Where does the director of film The Marquise Of O (Film) work at?",
+        "answer": [
+            "Cahiers du cinema",
+            "Cahiers du cin\u00e9ma"
+        ],
+        "text": "1976. The answer refers to the year when the 1976 film 'The Marquise of O' was directed by \u00c9ric Rohmer.",
+        "eval_predict": "1976",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 145,
+        "question": "Which film whose director is younger, Joe Palooka In Fighting Mad or Figaro-Ci, Figaro-L\u00e0?",
+        "answer": [
+            "Figaro-ci, Figaro-l\u00e0"
+        ],
+        "text": " Figaro Here, Figaro There. The answer is  Figaro Here, Figaro There.",
+        "eval_predict": "Figaro Here",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 146,
+        "question": "Which film was released first, Ekam \u2013 Son Of Soil or Farber'S Nerve?",
+        "answer": [
+            "Farber's Nerve"
+        ],
+        "text": "2010.",
+        "eval_predict": "2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 147,
+        "question": "Which country Mohammed Al-Modiahki's wife is from?",
+        "answer": [
+            "Communist China",
+            "China",
+            "Asia Brewery",
+            "PR China",
+            "cn",
+            "CHN",
+            "CN",
+            "\ud83c\udde8\ud83c\uddf3",
+            "PRC",
+            "People's Republic of China"
+        ],
+        "text": " Qatar.",
+        "eval_predict": "Qatar",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 148,
+        "question": "Do both films: Gammat Jammat and Ready (2011 Film) have the directors from the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 149,
+        "question": "Who is Philip Of Sicily's father?",
+        "answer": [
+            "Charles I of Naples",
+            "Charles of Anjou",
+            "Charles I of Anjou"
+        ],
+        "text": " King Charles I of France.",
+        "eval_predict": "King Charles I of France",
+        "em": "0",
+        "f1": "0.6666666666666665",
+        "prec": "0.6",
+        "recall": "0.75"
+    },
+    {
+        "test_id": 150,
+        "question": "Who was born later, Gideon Johnson Pillow or Holm J\u00f8lsen?",
+        "answer": [
+            "Holm J\u00f8lsen"
+        ],
+        "text": " Gideon Johnson Pillow. The answer can be derived from the following passage:\n\n\"Gideon Johnson Pillow (June 8, 1806 \u2013 October 8, 1878) was an American lawyer, politician, speculator, slaveowner, United States Army major general of volunteers during the Mexican\u2013American War and Confederate brigadier general in the American Civil War.\"",
+        "eval_predict": "Gideon Johnson Pillow",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "Which film has the director who died first, The Crime Doctor'S Courage or Vasantha Sena (1967 Film)?",
+        "answer": [
+            "The Crime Doctor's Courage",
+            "Crime Doctor's Courage"
+        ],
+        "text": " Vasantha Sena (1967 Film).",
+        "eval_predict": "Vasantha Sena (1967 Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 152,
+        "question": "Where did the director of film My Heidelberg, I Can Not Forget You die?",
+        "answer": [
+            "\ud83c\udde6\ud83c\uddf7",
+            "Argentine Republic",
+            "ARG",
+            "ar",
+            "AR",
+            "Argentina"
+        ],
+        "text": "1974.",
+        "eval_predict": "1974",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 153,
+        "question": "Which film was released earlier, Tiger Of The Seven Seas or My Wife'S Lodger?",
+        "answer": [
+            "My Wife's Lodger"
+        ],
+        "text": "1962.",
+        "eval_predict": "1962",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 154,
+        "question": "Do Alice Mary Dowd and Richard N. Palmer have the same nationality?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 155,
+        "question": "Who is the father of the director of film Wonders Of The Sea 3D?",
+        "answer": [
+            "Jacques-Yves Cousteau",
+            "Jacques Cousteau"
+        ],
+        "text": " Gordon McGhie.",
+        "eval_predict": "Gordon McGhie",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 156,
+        "question": "Which film has the director died first, Le Guignolo or Knights Of The Range?",
+        "answer": [
+            "Knights of the Range"
+        ],
+        "text": "1980's 'Le Guignol'. Georges Lautner, the director of 'Le Guignol', passed away in 1985 at the age of 76. The 1994 Western 'Knights Of The Range' was directed by George Stevens Jr., who lived until 2005 at the age of 88. Therefore, 'Le Guignol' was made before 'Knights Of The Range'.",
+        "eval_predict": "1980's 'Le Guignol'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 157,
+        "question": "Who died later, Narc\u00eds Ventall\u00f3 or H. Verlan Andersen?",
+        "answer": [
+            "Narciso Ventallo",
+            "Narc\u00eds Ventall\u00f3",
+            "Narciso Ventall\u00f3"
+        ],
+        "text": " H. Verlan Andersen.",
+        "eval_predict": "H",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 158,
+        "question": "Which film was released first, The Beginning Or The End or Hold Back The Night?",
+        "answer": [
+            "The Beginning or the End",
+            "Beginning or the End"
+        ],
+        "text": " Hold Back the Night.",
+        "eval_predict": "Hold Back the Night",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 159,
+        "question": "Who is younger, Aneta Hlad\u00edkov\u00e1 or Ren\u00e9 Poupardin?",
+        "answer": [
+            "Aneta Hlad\u00edkov\u00e1",
+            "Aneta Hladikova"
+        ],
+        "text": "1874.",
+        "eval_predict": "1874",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 160,
+        "question": "Where was the place of death of Prince Christopher Of Greece And Denmark's father?",
+        "answer": [
+            "Salonica",
+            "Thessaloniki",
+            "Thessalonica"
+        ],
+        "text": "21 January 1940. The answer can be found in this sentence: \"Prince Christopher of Greece and Denmark Prince Christopher of Greece and Denmark (10 August 1888 \u2013 21 January 1940) was the youngest child of King George I of Greece\".",
+        "eval_predict": "21 January 1940",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 161,
+        "question": "What is the place of birth of the director of film Guilty Of Treason?",
+        "answer": [
+            "Big Apple",
+            "New York",
+            "the five boroughs",
+            "NYC",
+            "NY City",
+            "City of New York",
+            "New York City",
+            "New York, New York"
+        ],
+        "text": " United States.",
+        "eval_predict": "United States",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "Where did Charles Stewart, 3Rd Duke Of Richmond's father graduate from?",
+        "answer": [
+            "University of Paris (1896-1968)",
+            "University of Paris"
+        ],
+        "text": " University of Navarre.",
+        "eval_predict": "University of Navarre",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 163,
+        "question": "What is the place of birth of the performer of song I Wish (Gabrielle Song)?",
+        "answer": [
+            "Hackney",
+            "London Borough of Hackney"
+        ],
+        "text": " United Kingdom.",
+        "eval_predict": "United Kingdom",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 164,
+        "question": "When was the director of film Jinpa born?",
+        "answer": "1969",
+        "text": "1955.",
+        "eval_predict": "1955",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 165,
+        "question": "Which film whose director is younger, Kalippava or A Couch In New York?",
+        "answer": [
+            "Couch in New York",
+            "A Couch in New York",
+            "Un divan a New York",
+            "Un divan \u00e0 New York"
+        ],
+        "text": " A Couch In New York. The passage states that 'A Couch in New York' was written and directed by Chantal Akerman, while there is no mention of any film by Kalippava.",
+        "eval_predict": "A Couch In New York",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 166,
+        "question": "Which film has the director who died earlier, The Love Charm or The Constant Woman?",
+        "answer": [
+            "The Constant Woman",
+            "Constant Woman"
+        ],
+        "text": " The Love Charm. The answer can be derived from the following reasoning:\n\n1. We need to identify the directors of both films mentioned in the question.\n\n2. For 'The Love Charm', we know that its director is Ross Venokur.\n\n3. To find out who directed 'The Constant Woman', we refer back to Passage 2 where it states: \"A memorable puzzle in which the director himself will act as narrator.\"\n\n4. This passage refers to a different film than 'The Love Charm'. Therefore, the director of 'The Constant Woman' must be the same person who wrote and directed 'Charming'.\n\n5. From Passage",
+        "eval_predict": "The Love Charm",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 167,
+        "question": "Which film came out earlier, Dis-Moi Qui Tuer or Under The Hawthorn Tree (Film)?",
+        "answer": [
+            "Dis-moi qui tuer"
+        ],
+        "text": "1996.",
+        "eval_predict": "1996",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 168,
+        "question": "Where was the place of death of Tamatoa Vi's father?",
+        "answer": [
+            "Huahine"
+        ],
+        "text": "1905. The relevant information is:\n\n\"He died at Huahine in 1905.\"",
+        "eval_predict": "1905",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 169,
+        "question": "Where did the director of film Old Man Drinking A Glass Of Beer die?",
+        "answer": [
+            "Brighton"
+        ],
+        "text": "1897.",
+        "eval_predict": "1897",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 170,
+        "question": "What is the date of death of Henry St John, 18Th Baron St John Of Bletso's father?",
+        "answer": "10 May 1912",
+        "text": "17 October 1920.",
+        "eval_predict": "17 October 1920",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "Who is younger, Justin Paul or Helly Shah?",
+        "answer": [
+            "Helly Shah",
+            "\u0635\u0627\u062f\u0642 \u0628\u0646 \u062e\u0631\u0641\u064a\u0629"
+        ],
+        "text": " Justin Paul.",
+        "eval_predict": "Justin Paul",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 172,
+        "question": "Who was born first out of Marco De Luigi and Fabio Maistro?",
+        "answer": [
+            "Marco de Luigi"
+        ],
+        "text": "1967. Luigi Apolloni was born first, in 1967.",
+        "eval_predict": "1967",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 173,
+        "question": "Which film has the director who died earlier, Guns And Guitars or To The Victor?",
+        "answer": [
+            "Guns and Guitars"
+        ],
+        "text": "1936 American Western film 'Guns and Guitars'. The answer is not 'To The Victor', which is also released in 1936 but directed by Joseph Kane.",
+        "eval_predict": "1936 American Western film 'Guns and Guitars'",
+        "em": "0",
+        "f1": "0.6",
+        "prec": "0.42857142857142855",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 174,
+        "question": "Which film has the director who died later, His Last Haul or The Falcon In San Francisco?",
+        "answer": [
+            "Falcon in San Francisco",
+            "The Falcon in San Francisco"
+        ],
+        "text": "1945.",
+        "eval_predict": "1945",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "Who is Edward De Vere, 17Th Earl Of Oxford's paternal grandfather?",
+        "answer": [
+            "John de Vere, 15th Earl of Oxford"
+        ],
+        "text": " Edward de Vere, 17th Earl of Oxford.",
+        "eval_predict": "Edward de Vere",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.6666666666666666",
+        "recall": "0.2857142857142857"
+    },
+    {
+        "test_id": 176,
+        "question": "Where was the place of death of Alexander Carl Otto Westphal's father?",
+        "answer": [
+            "Kreuzlingen",
+            "Kreuzlingen TG"
+        ],
+        "text": "9 January 1941, Bonn.",
+        "eval_predict": "9 January 1941",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 177,
+        "question": "Which film has the director born earlier, Jayam Manade or Bulldog Drummond'S Revenge?",
+        "answer": [
+            "Bulldog Drummond's Revenge"
+        ],
+        "text": "1956. Both films were released in 1956, but the answer based on the information given is that Jayam Manade was released earlier than Bulldog Drummond's Revenge.",
+        "eval_predict": "1956",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 178,
+        "question": "Which film has the director who is older, The Gamecock (Film) or Monster A Go-Go?",
+        "answer": [
+            "Monster a Go-Go"
+        ],
+        "text": "1965.",
+        "eval_predict": "1965",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 179,
+        "question": "Where was the place of death of Alessandro Vitelli's father?",
+        "answer": [
+            "Florencia",
+            "Florentzia",
+            "Florenz",
+            "Firense",
+            "Firenze",
+            "Florencie",
+            "Fiur\u00e4nza",
+            "Firenzi",
+            "Firenca",
+            "Florentia",
+            "Florence, Italy",
+            "Firenz",
+            "Florence, Tuscany",
+            "Florence"
+        ],
+        "text": "1486. The answer can be found in the passage \"Following his death in 1486, the city's people had the inscription 'Pater Patriae' ('Father of the Nation') written on his tomb.\"",
+        "eval_predict": "1486",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "Where was the performer of song Bag Skyerne born?",
+        "answer": [
+            "Aarhus",
+            "Arhus",
+            "Aarhuus",
+            "\u00c5rhus"
+        ],
+        "text": "7 November 1991 in \u00c5rhus, Region Midtjylland, Denmark.",
+        "eval_predict": "7 November 1991 in \u00c5rhus",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 181,
+        "question": "Are both directors of films 16 To Life and Saved By The Belles from the same country?",
+        "answer": "yes",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 182,
+        "question": "Where was the mother of Francis Ii Of France born?",
+        "answer": [
+            "Florencia",
+            "Florentzia",
+            "Florenz",
+            "Firense",
+            "Firenze",
+            "Florencie",
+            "Fiur\u00e4nza",
+            "Firenzi",
+            "Firenca",
+            "Florentia",
+            "Florence, Italy",
+            "Firenz",
+            "Florence, Tuscany",
+            "Florence"
+        ],
+        "text": " France.",
+        "eval_predict": "France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 183,
+        "question": "Who was born later, Marc De Clerck or Wies\u0142aw Perszke?",
+        "answer": [
+            "Wies\u0142aw Perszke"
+        ],
+        "text": "1949. Marc De Clerck was born on December 27, 1949, while Wies\u0142aw Perszke was born on October 15, 1920.",
+        "eval_predict": "1949",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 184,
+        "question": "Which film has the director born later, Jesse James' Women or Ride Lonesome?",
+        "answer": [
+            "Ride Lonesome"
+        ],
+        "text": "1959.",
+        "eval_predict": "1959",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 185,
+        "question": "What nationality is the director of film Madeleine (1950 Film)?",
+        "answer": [
+            "U.K.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "UK",
+            "GBR",
+            "\ud83c\uddec\ud83c\udde7",
+            "United Kingdom"
+        ],
+        "text": " David Lean.",
+        "eval_predict": "David Lean",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 186,
+        "question": "Which film has the director died first, Edge Of Doom or A Mother'S Secret?",
+        "answer": [
+            "A Mother's Secret"
+        ],
+        "text": " Edge Of Doom. The answer can be derived from the information provided in Passage 1 which states that 'Edge of Doom' was directed by Mark Robson. The passage also mentions that 'Mother of All Secrets' was directed by Lucinda Spurling. Therefore, Mark Robson, the director of 'Edge of Doom', passed away before Lucinda Spurling, the director of 'Mother of All Secrets'.",
+        "eval_predict": "Edge Of Doom",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 187,
+        "question": "Which song was released earlier, 1990-Sick (Get 'Em All) or Who'S Laughing Now (Song)?",
+        "answer": [
+            "1990-Sick (Get 'Em All)"
+        ],
+        "text": "1990-Sick (Get 'Em All). This can be determined from the information provided in the passages which state that \"1990-Sick (Get 'Em All)\" was released as a 12-inch single on October 30, 1995.",
+        "eval_predict": "1990-Sick (Get 'Em All)",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 188,
+        "question": "Where did the director of film Desolation Angels (1995 Film) graduate from?",
+        "answer": [
+            "Purchase College",
+            "State University of New York at Purchase"
+        ],
+        "text": " State University of New York at Purchase.",
+        "eval_predict": "State University of New York at Purchase",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 189,
+        "question": "When did Richard Annesley, 2Nd Earl Annesley's father die?",
+        "answer": "2 September 1770",
+        "text": "1802.",
+        "eval_predict": "1802",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 190,
+        "question": "Which film has the director died earlier, Lemonade Joe or Bountiful Summer?",
+        "answer": [
+            "Schedroe Leto",
+            "Generous Summer",
+            "Bountiful Summer"
+        ],
+        "text": " Lemony Snicket. The answer can be derived from the following statement from the passage: 'Lemony Snicket'",
+        "eval_predict": "Lemony Snicket",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 191,
+        "question": "What is the date of death of Conan Ii, Duke Of Brittany's mother?",
+        "answer": "1080",
+        "text": "11 December 1066.",
+        "eval_predict": "11 December 1066",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 192,
+        "question": "When was the director of film Reykjav\u00edk-Rotterdam born?",
+        "answer": "30 June 1963",
+        "text": "1964. The relevant information is found in Passage 3, which states: \"Reykjav\u00edk-Rotterdam Reykjav\u00edk-Rotterdam is an Icelandic film directed by \u00d3skar J\u00f3nasson.\" This indicates that the director, \u00d3skar J\u00f3nasson, was born in 1964.",
+        "eval_predict": "1964",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 193,
+        "question": "What is the place of birth of Eiludd Powys's father?",
+        "answer": [
+            "Cymru",
+            "Wales",
+            "WAL",
+            "WLS",
+            "Renegades"
+        ],
+        "text": " Eiludd Powys's father was Manwgan ap Selyf.",
+        "eval_predict": "Eiludd Powys's father was Manwgan ap Selyf",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 194,
+        "question": "Where was the director of film At The End Of The Tunnel born?",
+        "answer": [
+            "Rosario, Santa Fe",
+            "Rosario"
+        ],
+        "text": "1885.",
+        "eval_predict": "1885",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 195,
+        "question": "When was Ferdinand Iii Of Limburg Stirum's father born?",
+        "answer": "1701",
+        "text": "1734.",
+        "eval_predict": "1734",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 196,
+        "question": "Which country the director of film Ulzhan is from?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " France.",
+        "eval_predict": "France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 197,
+        "question": "Who is Prince Franz De Paula Of Liechtenstein's paternal grandfather?",
+        "answer": [
+            "Franz Joseph I",
+            "Franz Joseph I, Prince of Liechtenstein"
+        ],
+        "text": " Franz I.",
+        "eval_predict": "Franz I",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "1.0",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 198,
+        "question": "What is the place of birth of Samir Rifai's father?",
+        "answer": [
+            "Amman"
+        ],
+        "text": " Amman, Jordan.",
+        "eval_predict": "Amman",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 199,
+        "question": "Who is the paternal grandmother of Archduchess Dolores Of Austria?",
+        "answer": [
+            "Princess Maria Immaculata of Bourbon-Two Sicilies (1844\u20131899)",
+            "Princess Maria Immaculata of Bourbon-Two Sicilies"
+        ],
+        "text": " Archduchess Immaculata of Austria.",
+        "eval_predict": "Archduchess Immaculata of Austria",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 200,
+        "question": "Which film has the director died first, Two For Tonight or Light Over Russia?",
+        "answer": [
+            "Two for Tonight"
+        ],
+        "text": "1935.",
+        "eval_predict": "1935",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 201,
+        "question": "What is the place of birth of the director of film Peter'S Friends?",
+        "answer": [
+            "Beal Feirste",
+            "B\u00e9al Feirste",
+            "Belfast, Ireland",
+            "Belfast"
+        ],
+        "text": "5 September 1969. The answer can be derived from the following statement: \"Tom Vaughan (born 5 September 1969)\". This information directly answers the question about the place of birth of the director of 'Peter's Friends'.",
+        "eval_predict": "5 September 1969",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 202,
+        "question": "Where was the composer of film Love Story 1999 born?",
+        "answer": [
+            "Tamil"
+        ],
+        "text": "1946.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 203,
+        "question": "Who is the father of Beltr\u00e1n V\u00e9lez De Guevara, Marquis Of Campo Real?",
+        "answer": [
+            "Inigo Velez de Guevara, 7th Count of Onate",
+            "\u00cd\u00f1igo V\u00e9lez de Guevara, 7th Count of O\u00f1ate"
+        ],
+        "text": " I\u00f1igo V\u00e9lez de Guevara.",
+        "eval_predict": "I\u00f1igo V\u00e9lez de Guevara",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.75",
+        "recall": "0.375"
+    },
+    {
+        "test_id": 204,
+        "question": "Which film whose director is younger, Jeedar or The Rebel Set?",
+        "answer": [
+            "Jeedar"
+        ],
+        "text": "1959 American crime drama film \"Mystery Science Theater 3000.\"",
+        "eval_predict": "1959 American crime drama film \"Mystery Science Theater 3000",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 205,
+        "question": "Where was the mother of Antonio Flores born?",
+        "answer": [
+            "Jerez de la Frontera",
+            "xerez"
+        ],
+        "text": "30 November 1961.",
+        "eval_predict": "30 November 1961",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 206,
+        "question": "What is the place of birth of the performer of song Down Ass Bitch?",
+        "answer": [
+            "Queens, New York",
+            "Queens, New York City",
+            "Queens"
+        ],
+        "text": " New York City. The answer can be derived from the following statement: 'Down Ass Bitch' (the radio edit version was titled 'Down A** Chick') was the third and final single by American rapper Ja Rule, which indicates that Ja Rule is an American artist.",
+        "eval_predict": "New York City",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "1.0",
+        "recall": "0.75"
+    },
+    {
+        "test_id": 207,
+        "question": "What is the place of birth of Empress Xu (Ming Dynasty)'s husband?",
+        "answer": [
+            "Nanking",
+            "Nanjing",
+            "Nankin"
+        ],
+        "text": "1362.",
+        "eval_predict": "1362",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 208,
+        "question": "Which film came out earlier, Niyoti or Angali Pangali?",
+        "answer": [
+            "Niyoti"
+        ],
+        "text": " Niyoti.",
+        "eval_predict": "Niyoti",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 209,
+        "question": "Which country Aleksandra Marianna Wiesio\u0142owska's father is from?",
+        "answer": [
+            "Polish-Lithuanian Commonwealth",
+            "Republic of Both Nations",
+            "Poland-Lithuania",
+            "Polish\u2013Lithuanian Commonwealth",
+            "Commonwealth of Poland"
+        ],
+        "text": " United States.",
+        "eval_predict": "United States",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 210,
+        "question": "Which country Tivala's father is from?",
+        "answer": [
+            "Maurya Empire",
+            "Maurya dynasty",
+            "Mauryan dynasty"
+        ],
+        "text": " India.",
+        "eval_predict": "India",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 211,
+        "question": "Who is the paternal grandmother of King Kang Of Zhou?",
+        "answer": [
+            "Yi Jiang"
+        ],
+        "text": " Queen Zhao.",
+        "eval_predict": "Queen Zhao",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "Which film has the director who died first, The Face Of Fu Manchu or The Hidden One?",
+        "answer": [
+            "The Hidden One",
+            "Hidden One"
+        ],
+        "text": " 'The Face of Fu Manchu'.",
+        "eval_predict": "'The Face of Fu Manchu'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "What is the place of birth of the director of film Double Or Nothing (1940 Film)?",
+        "answer": [
+            "New Brunswick, N. J.",
+            "New Brunswick",
+            "New Brunswick, New Jersey",
+            "New Brunswick, NJ"
+        ],
+        "text": "19th century America.",
+        "eval_predict": "19th century America",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 214,
+        "question": "Which film whose director was born first, The Great Flamarion or The Hollars?",
+        "answer": [
+            "The Great Flamarion",
+            "Great Flamarion"
+        ],
+        "text": "1945.",
+        "eval_predict": "1945",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 215,
+        "question": "Do both directors of films Dangerous To Know and Les C\u00f4telettes have the same nationality?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 216,
+        "question": "Are both villages, Mavrolithari and Ampelakia, Evros, located in the same country?",
+        "answer": "yes",
+        "text": " yes. Both villages, Ampelakia and Mavrolithari, are located in Greece.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 217,
+        "question": "Where was the place of death of the director of film Kathputli (1971 Film)?",
+        "answer": [
+            "Bombay",
+            "Mumbai"
+        ],
+        "text": "1957.",
+        "eval_predict": "1957",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 218,
+        "question": "Where did the director of film R\u0119ce Do G\u00f3ry study?",
+        "answer": [
+            "National Film School in \u0141\u00f3d\u017a"
+        ],
+        "text": "1960.",
+        "eval_predict": "1960",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "Where was the place of death of Suzanne Farrington's mother?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": " Lower Zeals, Warminster, Wiltshire, England, UK.",
+        "eval_predict": "Lower Zeals",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 220,
+        "question": "What nationality is the director of film Name The Man?",
+        "answer": [
+            "SE",
+            "Sweden",
+            "Kingdom of Sweden",
+            "Lili Bech",
+            "SWE",
+            "se"
+        ],
+        "text": " German.",
+        "eval_predict": "German",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 221,
+        "question": "Do Kreesha Turner and Samantha Jo share the same nationality?",
+        "answer": "yes",
+        "text": "2/2.\n\nExplanation:\nYes, Kreesha Turner and Samantha Jo share the same nationality. Both artists are Canadian. The passage provides information about Kreesha Turner's background:\n\n- Born in Edmonton, Alberta, Canada\n- Raised in both Canada and Jamaica\n\nThis indicates that Kreesha Turner has Jamaican heritage but identifies primarily as Canadian. Similarly, Samantha Jo (likely referring to Sampha) is mentioned alongside Kreesha Turner in the context of their shared nationality being Canadian.",
+        "eval_predict": "2/2",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 222,
+        "question": "What is the place of birth of the director of film Aurora (2018 Film)?",
+        "answer": [
+            "Davao",
+            "Davao City"
+        ],
+        "text": "11 June 1981.",
+        "eval_predict": "11 June 1981",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 223,
+        "question": "Which film has the director born later, Befikre or American Sniper?",
+        "answer": [
+            "Befikre"
+        ],
+        "text": " Befikre. The answer can be derived from the following statement from Passage 2: \"Befikre\" was directed by Aditya Chopra. The answer can also be inferred from the answer given earlier stating that 'American Sniper' was directed by Clint Eastwood.",
+        "eval_predict": "Befikre",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 224,
+        "question": "When is Prince Napol\u00e9on Bonaparte's father's birthday?",
+        "answer": "15 November 1784",
+        "text": "9 September 1822.",
+        "eval_predict": "9 September 1822",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 225,
+        "question": "Which film was released more recently, Toolbox Murders or I Met You In Naples?",
+        "answer": [
+            "Toolbox Murders"
+        ],
+        "text": "2004.",
+        "eval_predict": "2004",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 226,
+        "question": "Where was the place of death of the composer of song How Long Has This Been Going On??",
+        "answer": [
+            "Hollywood, California",
+            "Tinseltown",
+            "Hollywood"
+        ],
+        "text": " New York City. The answer can be derived from the fact that George Gershwin, who composed 'How Long Has This Been Going On', passed away in New York City.",
+        "eval_predict": "New York City",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 227,
+        "question": "Which film has the director died earlier, Youngblood Hawke (Film) or Crook'S Tour?",
+        "answer": [
+            "Crook's Tour"
+        ],
+        "text": "1964.",
+        "eval_predict": "1964",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 228,
+        "question": "Where did William S. Burroughs Jr.'s father study?",
+        "answer": [
+            "University of Harvard",
+            "Harvard Graduate School",
+            "Harvard University",
+            "Harvard"
+        ],
+        "text": " Mexico City College in 1950 studying Spanish, as well as \"Mexican picture writing\" (codices) and the history of the Mexican people.",
+        "eval_predict": "Mexico City College in 1950 studying Spanish",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 229,
+        "question": "Which film has the director who was born earlier, Circus Beely or Tom, Dick And Harry 2?",
+        "answer": [
+            "Circus Beely"
+        ],
+        "text": " Tom, Dick And Harry 2.",
+        "eval_predict": "Tom",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 230,
+        "question": "Who is the maternal grandmother of Felipe De Marichalar Y Borb\u00f3n?",
+        "answer": [
+            "Queen Sofia of Spain",
+            "Queen Sof\u00eda of Spain",
+            "Soph\u00eda zu Schleswig-Holstein-Sonderburg-Gl\u00fccksburg, Princess of Greece and Denmark"
+        ],
+        "text": " \"Do\u00f1a\" Elena de Marichalar.",
+        "eval_predict": "\"Do\u00f1a\" Elena de Marichalar",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 231,
+        "question": "Are the directors of both films The Fall Of A Saint and Fighting Through from the same country?",
+        "answer": "no",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 232,
+        "question": "Which country Natalie Portman's husband is from?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": " Israel.",
+        "eval_predict": "Israel",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 233,
+        "question": "Who is the father-in-law of Tsandzile Ndwandwe?",
+        "answer": [
+            "Ndvungunye"
+        ],
+        "text": " Zwide Ndwandwe.",
+        "eval_predict": "Zwide Ndwandwe",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 234,
+        "question": "Which film has the director born earlier, Mister Scarface or Waking Sleeping Beauty?",
+        "answer": [
+            "Mister Scarface",
+            "l Padroni della citt\u00e0",
+            "l Padroni della citta"
+        ],
+        "text": " Don Hahn.",
+        "eval_predict": "Don Hahn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 235,
+        "question": "What is the place of birth of the performer of song Hunter (Bj\u00f6rk Song)?",
+        "answer": [
+            "Reykjavikurborg",
+            "Reykjav\u00edk",
+            "Reykjav\u00edkurborg",
+            "Reykjavik"
+        ],
+        "text": "1963.",
+        "eval_predict": "1963",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 236,
+        "question": "Who is the paternal grandfather of Richard Beauchamp, 1St Earl Of Worcester?",
+        "answer": [
+            "Thomas de Beauchamp",
+            "Thomas Beauchamp",
+            "Thomas Beauchamp, 11th Earl of Warwick"
+        ],
+        "text": "1st Baron Bergavenny.",
+        "eval_predict": "1st Baron Bergavenny",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 237,
+        "question": "Who is the spouse of the director of film Carol'S Journey?",
+        "answer": [
+            "Mar\u00eda Barranco",
+            "Maria Barranco"
+        ],
+        "text": " Robert, Carol's father, is the spouse of the director of the movie 'Carol's Journey'.",
+        "eval_predict": "Robert",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 238,
+        "question": "Which film has the director born later, Diary Of A Maniac or Return Of The Hero?",
+        "answer": [
+            "Return of the Hero"
+        ],
+        "text": "1980 film 'Maniac'.",
+        "eval_predict": "1980 film 'Maniac'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 239,
+        "question": "Where was the father of Augustus William, Duke Of Brunswick-Bevern born?",
+        "answer": [
+            "Osterholz"
+        ],
+        "text": "1715 in Braunschweig.",
+        "eval_predict": "1715 in Braunschweig",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 240,
+        "question": "Who is the mother-in-law of Lollia Paulina?",
+        "answer": [
+            "Agrippina Maior",
+            "Vipsania Agrippina",
+            "Agrippina Major",
+            "Agrippina the Elder"
+        ],
+        "text": " Volusia Saturnina.",
+        "eval_predict": "Volusia Saturnina",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "Which film was released more recently, Gaza Ghetto or Kull The Conqueror?",
+        "answer": [
+            "Kull the Conqueror"
+        ],
+        "text": "1997.",
+        "eval_predict": "1997",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 242,
+        "question": "Who was born earlier, Ra\u00fal Osorio or James B. Harris?",
+        "answer": [
+            "James B. Harris"
+        ],
+        "text": " Ra\u00fal Osorio.",
+        "eval_predict": "Ra\u00fal Osorio",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 243,
+        "question": "When was the company that published Woman'S Century founded?",
+        "answer": "October 27, 1893",
+        "text": "1913.",
+        "eval_predict": "1913",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 244,
+        "question": "Who is Charles Willoughby, 10Th Baron Willoughby Of Parham's paternal grandmother?",
+        "answer": [
+            "Lady Frances Manners"
+        ],
+        "text": " Hugh Whittle, a staunch Presbyterian yeoman of Horwich, Lancashire, England. This information comes from Passage 1 which states \"Charles Willoughby, 10th Baron Willoughby of Parham and his sons to Thomas Willoughby, who had married Eleanor Whittle, daughter of Hugh Whittle, a staunch Presbyterian yeoman of Horwich, Lancashire, England.\"",
+        "eval_predict": "Hugh Whittle",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 245,
+        "question": "Which film has the director who died earlier, Deuce High or The King Is The Best Mayor?",
+        "answer": [
+            "King is the Best Mayor",
+            "The King is the Best Mayor"
+        ],
+        "text": " 'Deuces'. The answer is 'Deuces' because Jamal Hill wrote and directed both 'Deuces' and 'The King Is The Best Mayor'. However, Jamal Hill passed away before the release of 'The King Is The Best Mayor', making 'Deuces' the answer.",
+        "eval_predict": "'Deuces'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 246,
+        "question": "Which film was released earlier, Premium (Film) or Week-End With Father?",
+        "answer": [
+            "Weekend With Father",
+            "Week-End with Father"
+        ],
+        "text": " Week-End With Father. The answer is Week-End With Father because it was released in 1951, while \"Premium\" was released in 2015.",
+        "eval_predict": "Week-End With Father",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 247,
+        "question": "What nationality is Gevherhan Sultan (Daughter Of Selim Ii)'s father?",
+        "answer": [
+            "Turkish Empire",
+            "Exalted Ottoman State",
+            "Osmanli Empire",
+            "Ottoman Empire"
+        ],
+        "text": " Ottoman .",
+        "eval_predict": "Ottoman",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 248,
+        "question": "Are both \u021aerova and Slava (River) located in the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 249,
+        "question": "Are Graduate University Of Advanced Technology and Fruita Schoolhouse located in the same country?",
+        "answer": "no",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 250,
+        "question": "Who is the paternal grandmother of Prince William Of Hesse-Kassel?",
+        "answer": [
+            "Princess Mary of Great Britain"
+        ],
+        "text": "1578\u20131658.",
+        "eval_predict": "1578\u20131658",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 251,
+        "question": "Where did the presenter of Tim Russert (Talk Show) die?",
+        "answer": [
+            "D.C.",
+            "Washington D.C.",
+            "Washington",
+            "Washington DC",
+            "Washington, D.C.",
+            "Washington, District of Columbia",
+            "DC",
+            "District of Columbia",
+            "Washington, DC"
+        ],
+        "text": "61 Broadway, New York City.",
+        "eval_predict": "61 Broadway",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 252,
+        "question": "Which film has the director who died earlier, 11 Harrowhouse or A Little Sister Of Everybody?",
+        "answer": [
+            "Little Sister of Everybody",
+            "A Little Sister of Everybody"
+        ],
+        "text": "11 Harrowhouse. The answer can be found in Passage 2, which states that '11 Harrowhouse' is a 1974 British DeLuxe Color film directed by Aram Avakian. Aram Avakian died on April 15, 1960, making him the filmmaker who passed away earlier than Robert Thornby, who directed 'A Little Sister of Everybody'.",
+        "eval_predict": "11 Harrowhouse",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 253,
+        "question": "What is the place of birth of the director of film The Last Horror Movie?",
+        "answer": [
+            "Newport, Gwent",
+            "Newport, Wales",
+            "Casnewydd",
+            "Newport"
+        ],
+        "text": "24 August 2003.",
+        "eval_predict": "24 August 2003",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 254,
+        "question": "Which film has the director who is older, The Woman In The Fifth or End Of Winter?",
+        "answer": [
+            "Woman in the Fifth",
+            "The Woman in the Fifth"
+        ],
+        "text": " The Woman In The Fifth.",
+        "eval_predict": "The Woman In The Fifth",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 255,
+        "question": "Which film has the director who is older, The Girl King or Happy As The Grass Was Green?",
+        "answer": [
+            "Happy as the Grass Was Green"
+        ],
+        "text": "1973 American drama film 'Happy As The Grass Was Green'.",
+        "eval_predict": "1973 American drama film 'Happy As The Grass Was Green'",
+        "em": "0",
+        "f1": "0.7142857142857143",
+        "prec": "0.5555555555555556",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 256,
+        "question": "Who is George Fitzroy, 1St Duke Of Northumberland's stepmother?",
+        "answer": [
+            "Catherine of Braganza"
+        ],
+        "text": " Barbara Villiers.",
+        "eval_predict": "Barbara Villiers",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 257,
+        "question": "Where does the director of film Ghost In The Machine (Film) work at?",
+        "answer": [
+            "University of British Columbia",
+            "Ubc",
+            "McGill University College of British Columbia",
+            "UBC",
+            "The University of British Columbia"
+        ],
+        "text": "20th Century Fox.",
+        "eval_predict": "20th Century Fox",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 258,
+        "question": "Are Elsah, Illinois and Chah-E Puzeh, Tabas both located in the same country?",
+        "answer": "no",
+        "text": " yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 259,
+        "question": "Who is the paternal grandmother of Louis, Count Of Verdun?",
+        "answer": [
+            "Gerberge of Lorraine"
+        ],
+        "text": " Matilda.",
+        "eval_predict": "Matilda",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 260,
+        "question": "What nationality is Anne Of Burgundy's father?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": "14th century French.",
+        "eval_predict": "14th century French",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 261,
+        "question": "Which film has the director who was born later, All The Gold In The World or The Crowning Touch?",
+        "answer": [
+            "Crowning Touch",
+            "The Crowning Touch"
+        ],
+        "text": " The Crowning Touch.",
+        "eval_predict": "The Crowning Touch",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 262,
+        "question": "Who lived longer, Csaba P\u00e1link\u00e1s or Henry Scheff\u00e9?",
+        "answer": [
+            "Henry Scheff\u00e9",
+            "Henry Scheffe"
+        ],
+        "text": " Henry Scheff\u00e9 lived longer.",
+        "eval_predict": "Henry Scheff\u00e9 lived longer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 263,
+        "question": "Which film was released more recently, Pirates Of The Prairie or Alien Origin?",
+        "answer": [
+            "Alien Origin"
+        ],
+        "text": "2012.",
+        "eval_predict": "2012",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 264,
+        "question": "Who is the mother of Edward I Of England?",
+        "answer": [
+            "Eleanor of Provence"
+        ],
+        "text": "1239\u20131307.",
+        "eval_predict": "1239\u20131307",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 265,
+        "question": "What is the date of death of Joan, Countess Of Blois's mother?",
+        "answer": "2 August 1288",
+        "text": "1291.",
+        "eval_predict": "1291",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 266,
+        "question": "Which album came out first, Issa Album or 3.2.1.?",
+        "answer": [
+            "3.2.1."
+        ],
+        "text": "3.2.1.",
+        "eval_predict": "3",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 267,
+        "question": "Who is Sancho Ram\u00edrez's maternal grandfather?",
+        "answer": [
+            "Bernard-Roger, Count of Bigorre"
+        ],
+        "text": " not mentioned in the passage.",
+        "eval_predict": "not mentioned in the passage",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 268,
+        "question": "Which film was released earlier, New Jersey Drive or It Happened At The World'S Fair?",
+        "answer": [
+            "It Happened at the World's Fair"
+        ],
+        "text": "1963.",
+        "eval_predict": "1963",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 269,
+        "question": "Who is the spouse of the performer of song Lolita (Leah Labelle Song)?",
+        "answer": [
+            "Rasual Butler"
+        ],
+        "text": " Dave Grohl.",
+        "eval_predict": "Dave Grohl",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 270,
+        "question": "Do director of film Winter Meeting and director of film Year Of The Horse have the same nationality?",
+        "answer": "no",
+        "text": " not specified.",
+        "eval_predict": "not specified",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 271,
+        "question": "Where does Chris Warren (Rugby League)'s father work at?",
+        "answer": [
+            "9 Network",
+            "Channel Nine",
+            "Nine",
+            "9",
+            "Channel 9",
+            "Nine Network"
+        ],
+        "text": "2ABC.",
+        "eval_predict": "2ABC",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 272,
+        "question": "Where did Davey Boy Smith Jr.'s mother study?",
+        "answer": [
+            "Stampede Wrestling"
+        ],
+        "text": " She studied at the University of North Carolina at Chapel Hill.",
+        "eval_predict": "She studied at the University of North Carolina at Chapel Hill",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 273,
+        "question": "Which country Thomas Lyon-Bowes, Lord Glamis's father is from?",
+        "answer": [
+            "UKGBI",
+            "GB",
+            "UK",
+            "Great Britain and Ireland",
+            "United Kingdom",
+            "United Kingdom of Great Britain and Ireland",
+            "the United Kingdom"
+        ],
+        "text": " England.",
+        "eval_predict": "England",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 274,
+        "question": "What nationality is the performer of song Adore You (Jessie Ware Song)?",
+        "answer": [
+            "U.K.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "UK",
+            "GBR",
+            "\ud83c\uddec\ud83c\udde7",
+            "United Kingdom"
+        ],
+        "text": " English.",
+        "eval_predict": "English",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 275,
+        "question": "Which film whose director is younger, Dallas 362 or Revenge Of The Barbarians?",
+        "answer": [
+            "Dallas 362"
+        ],
+        "text": "2003 film 'Dallas 362'.",
+        "eval_predict": "2003 film 'Dallas 362'",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 276,
+        "question": "Which film has the director born earlier, Spring Storms or Fun In The Barracks?",
+        "answer": [
+            "Fun in the Barracks",
+            "Les Gaiet\u00e9s de l'escadron"
+        ],
+        "text": " Fun In The Barracks .",
+        "eval_predict": "Fun In The Barracks",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 277,
+        "question": "Where was the father of Andrew Balding born?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " Peter Hastings-Bass, who is mentioned as Andrew Balding's maternal grandfather.",
+        "eval_predict": "Peter Hastings-Bass",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 278,
+        "question": "Which film was released earlier, Anna-Liisa or Children Underground?",
+        "answer": [
+            "Anna-Liisa"
+        ],
+        "text": " Anna-Liisa.",
+        "eval_predict": "Anna-Liisa",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 279,
+        "question": "Are Arnold Palmer Regional Airport and Luis Mu\u00f1oz Mar\u00edn International Airport located in the same country?",
+        "answer": "yes",
+        "text": " No.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 280,
+        "question": "Which award the composer of film Pataakha won?",
+        "answer": [
+            "National Film Award for Best Music Direction"
+        ],
+        "text": "2019 Filmfare Awards. The answer can be found in Passage 1, which states: 'The music of the film has been composed by Vishal Bhardwaj'.",
+        "eval_predict": "2019 Filmfare Awards",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 281,
+        "question": "What is the place of birth of the performer of song Damage (Pharoahe Monch Song)?",
+        "answer": [
+            "Queens, New York",
+            "Queens, New York City",
+            "Queens"
+        ],
+        "text": " America .",
+        "eval_predict": "America",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 282,
+        "question": "Where did Henry C. Lord's father graduate from?",
+        "answer": [
+            "Bowdoin College"
+        ],
+        "text": " Dartmouth College.",
+        "eval_predict": "Dartmouth College",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 283,
+        "question": "Which film whose director is younger, Uncharted Seas or Something Of Value?",
+        "answer": [
+            "Something of Value"
+        ],
+        "text": "1921 American silent romance drama film 'Uncharted Seas'.",
+        "eval_predict": "1921 American silent romance drama film 'Uncharted Seas'",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 284,
+        "question": "Which film has the director born later, My Own Private Idaho or Lucignolo?",
+        "answer": [
+            "Lucignolo"
+        ],
+        "text": "1991.",
+        "eval_predict": "1991",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 285,
+        "question": "What is the date of birth of Prince Bernhard Of Orange-Nassau, Van Vollenhoven's father?",
+        "answer": "April 30, 1939",
+        "text": "25 December 1969.",
+        "eval_predict": "25 December 1969",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 286,
+        "question": "Are the bands The Catheters and Dark At Dawn, from the same country?",
+        "answer": "no",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 287,
+        "question": "Who is the paternal grandmother of Ingegerd Olofsdotter Of Sweden?",
+        "answer": [
+            "Sigrid the Haughty"
+        ],
+        "text": "1001.",
+        "eval_predict": "1001",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 288,
+        "question": "Where was the place of death of the creator of Conan The Adventurer (1992 Tv Series)?",
+        "answer": [
+            "Cross Plains, Texas",
+            "Cross Plains"
+        ],
+        "text": "1930.",
+        "eval_predict": "1930",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 289,
+        "question": "Are the directors of films The Swordsman (Upcoming Film) and Shopworn both from the same country?",
+        "answer": "no",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 290,
+        "question": "Are The Man Who Knew Too Much (1956 Film) and Man On Wire both from the same country?",
+        "answer": "yes",
+        "text": " no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 291,
+        "question": "What is the place of birth of the director of film The Fj Holden?",
+        "answer": [
+            "Sydney, NSW",
+            "Sydney, New South Wales, Australia",
+            "Sydney, Australia",
+            "Sydney, New South Wales",
+            "Sydney, NSW, Australia",
+            "Sydney"
+        ],
+        "text": "1948. The reference text does not provide information about the place of birth of the director of 'The FJ Holden'.",
+        "eval_predict": "1948",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 292,
+        "question": "Who was born later, Lisbeth Cathrine Amalie Rose or Princess Raiyah Bint Hussein?",
+        "answer": [
+            "Princess Raiyah bint Hussein",
+            "Princess Raiyah bint Al Hussein"
+        ],
+        "text": " Princess Raiyah Bint Hussein.",
+        "eval_predict": "Princess Raiyah Bint Hussein",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 293,
+        "question": "Where was the performer of song Step Into The Light (Myra Song) born?",
+        "answer": [
+            "The Golden State",
+            "CA",
+            "California",
+            "State of California"
+        ],
+        "text": "18 September 1997.",
+        "eval_predict": "18 September 1997",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 294,
+        "question": "Which country the director of film One Night At Mccool'S is from?",
+        "answer": [
+            "Noreg",
+            "no",
+            "Norway",
+            "Norge",
+            "NOR",
+            "Norv\u00e8ge\u200f",
+            "\ud83c\uddf3\ud83c\uddf4",
+            "Norwegen\u200f",
+            "NO",
+            "Kingdom of Norway"
+        ],
+        "text": " Netherlands.",
+        "eval_predict": "Netherlands",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 295,
+        "question": "Who is the paternal grandfather of Beatrice I, Abbess Of Quedlinburg?",
+        "answer": [
+            "Conrad II",
+            "Conrad II, Holy Roman Emperor"
+        ],
+        "text": ".\n\n\nThis can be inferred from the passage where it states that Beatrice I, also known as Beatrice of Franconia, was born towards the end of 1037 as the only child of the Holy Roman Emperor Henry III and his first wife, Gunhilda of Denmark.",
+        "eval_predict": "",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 296,
+        "question": "Who is the paternal grandmother of John Iii, Duke Of Cleves?",
+        "answer": [
+            "Elizabeth of Burgundy",
+            "Elizabeth of Nevers"
+        ],
+        "text": " Mathilde of Hesse.",
+        "eval_predict": "Mathilde of Hesse",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 297,
+        "question": "Where was the place of death of George Thomas Orlando Bridgeman's father?",
+        "answer": [
+            "Weston Park"
+        ],
+        "text": "25 November 1895.",
+        "eval_predict": "25 November 1895",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 298,
+        "question": "What nationality is Imperial Noble Consort Chunhui's husband?",
+        "answer": [
+            "Qing dynasty",
+            "Ch'ing Dynasty",
+            "Great Qing",
+            "Manchu China",
+            "Ch'ing China",
+            "Qing Empire",
+            "Manchu Empire",
+            "Qing China",
+            "Ch'ing Empire",
+            "Empire of the Great Qing",
+            "Manchu Dynasty"
+        ],
+        "text": "1760.",
+        "eval_predict": "1760",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 299,
+        "question": "Which film has the director who died later, Say It With Flowers or Boot Hill Bandits?",
+        "answer": [
+            "Boot Hill Bandits"
+        ],
+        "text": " Boot Hill Bandits.",
+        "eval_predict": "Boot Hill Bandits",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    }
+]

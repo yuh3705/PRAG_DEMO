@@ -12,9 +12,6 @@ from augment import load_complexwebquestions, load_popqa
 
 random.seed(42)
 
-
-# direct, without fewshot and cot 
-# for popqa and complexwebquestions 
 def create_direct():
     for name, func in (("popqa", load_popqa), ("complexwebquestions", load_complexwebquestions)):
         dataset = func(os.path.join(ROOT_DIR, "data", name))["total"]
@@ -33,9 +30,9 @@ def create_direct():
 
 
 def load_2wikimultihopqa(data_path):
-    with open(os.path.join(data_path, "dev.json"), "r") as fin:
+    with open(os.path.join(data_path, "dev.json"), "r", encoding="utf-8") as fin:
         dataset = json.load(fin)
-    with open(os.path.join(data_path, "id_aliases.json"), "r") as fin:
+    with open(os.path.join(data_path, "id_aliases.json"), "r", encoding="utf-8") as fin:
         aliases = dict()
         for li in fin:
             t = json.loads(li)
@@ -69,7 +66,7 @@ def load_2wikimultihopqa(data_path):
 
 
 def load_hotpotqa(data_path):
-    with open(os.path.join(data_path, 'hotpot_dev_distractor_v1.json'), 'r') as fin:
+    with open(os.path.join(data_path, 'hotpot_dev_distractor_v1.json'), 'r', encoding="utf-8") as fin:
         dataset = json.load(fin)
     new_dataset = []
     for did, data in enumerate(dataset):
@@ -109,14 +106,12 @@ Question: {question}"
 ASSISTANT_PROMPT_WITH_COT = "Answer: "
 
 
-# fewshot and cot
-# for 2wikimultihopqa and hotpotqa
 def create_cot():
     AIM_CNT_EACH_DATASET = 300
     
     output_dataset = []
 
-    model_name = "llama3-8b-instruct"
+    model_name = "llama3.2-1b-instruct"
     model, tokenizer, generation_config = get_model(model_name, max_new_tokens=128)
     model.eval()
 
@@ -176,7 +171,6 @@ def create_cot():
                 output_dataset.append(data)
                 pbar.update(1)
                 if len(output_dataset) - last_cnt == AIM_CNT_EACH_DATASET:
-                    # print(f"### {name}: {AIM_CNT_EACH_DATASET} / {did+1} ###")
                     break
     
     output_dir = os.path.join(ROOT_DIR, "warmup", "data", "cot")

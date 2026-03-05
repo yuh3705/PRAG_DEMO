@@ -1,0 +1,3953 @@
+[
+    {
+        "test_id": 0,
+        "question": "Which film has the director who was born later, El Extra\u00f1o Viaje or Love In Pawn?",
+        "answer": [
+            "Extra\u00f1o viaje",
+            "El extra\u00f1o viaje"
+        ],
+        "text": " El Extra\u00f1o Viaje. According to the passage, El Extra\u00f1o Viaje was directed by Fernando Fern\u00e1n G\u00f3mez, while Love In Pawn was directed by Jess Franco.",
+        "eval_predict": "El Extra\u00f1o Viaje",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 1,
+        "question": "Which film has the director died first, Crimen A Las Tres or The Working Class Goes To Heaven?",
+        "answer": [
+            "The Working Class Goes to Heaven",
+            "Working Class Goes to Heaven",
+            "La classe operaia va in paradiso"
+        ],
+        "text": " The Working Class Goes To Heaven.",
+        "eval_predict": "The Working Class Goes To Heaven",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 2,
+        "question": "Which film has the director born first, Once A Gentleman or The Girl In White?",
+        "answer": [
+            "Once a Gentleman"
+        ],
+        "text": " Once A Gentleman.",
+        "eval_predict": "Once A Gentleman",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 3,
+        "question": "Which film has the director who died earlier, Il Seduttore or The Trial Of Joan Of Arc?",
+        "answer": [
+            "Trial of Joan of Arc",
+            "The Trial of Joan of Arc",
+            "Proc\u00e8s de Jeanne d'Arc"
+        ],
+        "text": " The Trial of Joan of Arc.",
+        "eval_predict": "The Trial of Joan of Arc",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 4,
+        "question": "Which film has the director born first, The Raven'S Dance or Ke\u00efta! L'H\u00e9ritage Du Griot?",
+        "answer": [
+            "The Raven's Dance",
+            "Raven's Dance"
+        ],
+        "text": " Dani Kouyat\u00e9, who is the director of both \"The Raven'S Dance\" and \"Ke\u00efta! l'H\u00e9ritage du griot\".",
+        "eval_predict": "Dani Kouyat\u00e9",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 5,
+        "question": "Which film has the director who died earlier, Tangled Destinies or The Daltons' Women?",
+        "answer": [
+            "Tangled Destinies"
+        ],
+        "text": " Tangled Destinies.",
+        "eval_predict": "Tangled Destinies",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 6,
+        "question": "Which film has the director died earlier, Poker In Bed or The Machine To Kill Bad People?",
+        "answer": [
+            "La macchina ammazzacattivi",
+            "Machine to Kill Bad People",
+            "The Machine to Kill Bad People"
+        ],
+        "text": " The Machine To Kill Bad People. Alfred Machin, the director of The Machine To Kill Bad People, died in 1929, as mentioned in the passage.",
+        "eval_predict": "The Machine To Kill Bad People",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 7,
+        "question": "Which film whose director is younger, Heads I Win, Tails You Lose or The Incredible Sarah?",
+        "answer": [
+            "Testa o croce",
+            "Heads I Win, Tails You Lose"
+        ],
+        "text": " \"Heads I Win, Tails You Lose\".",
+        "eval_predict": "\"Heads I Win",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 8,
+        "question": "Which film has the director died earlier, Condemned Women or Faces In The Dark?",
+        "answer": [
+            "Condemned Women"
+        ],
+        "text": " Men and Women (1925 film).",
+        "eval_predict": "Men and Women (1925 film)",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.2",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 9,
+        "question": "Which film has the director born later, Bhoomiyude Avakashikal or The Majesty Of The Law?",
+        "answer": [
+            "Bhoomiyude Avakashikal"
+        ],
+        "text": " The Majesty Of The Law.",
+        "eval_predict": "The Majesty Of The Law",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 10,
+        "question": "Do both films Payment On Demand and My Cousin From Warsaw have the directors from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have directors from the same country.\n\nPayment on Demand was directed by Curtis Bernhardt.\n\nMy Cousin Rachel was directed by Henry Koster.\n\nMy Cousin From Warsaw was directed by Sandy Wilson.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 11,
+        "question": "Which film whose director was born first, 45 Fathers or The Intended?",
+        "answer": [
+            "45 Fathers"
+        ],
+        "text": "45 Fathers. According to the passage, John Berry (the father) was born in 1917, while Luke Scott (the son) was born in 1968.",
+        "eval_predict": "45 Fathers",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 12,
+        "question": "Which film has the director who was born later, A Quiet Place In The Country or When Were You Born?",
+        "answer": [
+            "A Quiet Place in the Country",
+            "Un tranquillo posto di campagna",
+            "Quiet Place in the Country"
+        ],
+        "text": "1938. According to the passage, the director of the film \"When Were You Born When Were You Born\" (1938) is not mentioned. However, the director of the film \"A Quiet Place in the Country\" (1968) is Elio Petri.",
+        "eval_predict": "1938",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 13,
+        "question": "Which film has the director born earlier, The House By The Cemetery or Charlie Chan In Honolulu?",
+        "answer": [
+            "Charlie Chan in Honolulu"
+        ],
+        "text": "1926. The House By The Cemetery was released in 1926, while Charlie Chan in Honolulu was released in 1939.",
+        "eval_predict": "1926",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 14,
+        "question": "Are director of film Nights On The Road and director of film Swann In Love (Film) from the same country?",
+        "answer": "yes",
+        "text": " No, the directors of the two films are not from the same country. \n\nThe director of Nights On The Road is Francis Ford Coppola, an American film director, producer, and screenwriter. \n\nThe director of Swann in Love (Film) is Volker Schl\u00f6ndorff, a German film director.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 15,
+        "question": "Which film has the director who died earlier, Toen 'T Licht Verdween or Boum Sur Paris?",
+        "answer": [
+            "Toen 't licht verdween"
+        ],
+        "text": " \"La Boum 2 La Boum 2\"",
+        "eval_predict": "\"La Boum 2 La Boum 2\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "Which film has the director born first, Antonieta or Dodging The Dole?",
+        "answer": [
+            "Dodging the Dole"
+        ],
+        "text": " Antonieta. According to the passage, Antonieta Pons was born in 1922, while Dodging The Dole is not mentioned in the passage.",
+        "eval_predict": "Antonieta",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 17,
+        "question": "Do both films, Dial M For Murder and Marius (1931 Film), have the directors who are from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have directors who are from the same country.\n\nIn the case of Dial M for Murder, the director is Alfred Hitchcock, who is an English playwright and film director.\n\nIn the case of Marius (1931 film), the director is Alexander Korda, who is a Hungarian film director.\n\nTherefore, neither film has a director who is from the same country as the other.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 18,
+        "question": "Are both directors of films The Princess Bride (Film) and I Never Sang For My Father from the same country?",
+        "answer": "yes",
+        "text": " No, both directors of films \"The Princess Bride\" (1987) and \"I Never Sang for My Father\" (1970) are from the United States.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 19,
+        "question": "Which film has the director who died earlier, Captain Kidd And The Slave Girl or Relax Freddie?",
+        "answer": [
+            "Captain Kidd and the Slave Girl"
+        ],
+        "text": " Captain Kidd And The Slave Girl. \n\nCaptain Kidd And The Slave Girl is a 1945 adventure film starring Charles Laughton, Randolph Scott, and Barbara Britton. It was directed by Rowland V. Lee, his last before he retired, and produced by Benedict Bogeaus and James Nasser. The music was conducted by Werner Janssen. The film was released by United Artists. It has entered the public domain because the producers neglected to renew the copyright in 1972.",
+        "eval_predict": "Captain Kidd And The Slave Girl",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 20,
+        "question": "Which film has the director who died later, The Fatal Mistake or The Devil'S Hairpin?",
+        "answer": [
+            "The Devil's Hairpin",
+            "Devil's Hairpin"
+        ],
+        "text": " The Devil's Hairpin.",
+        "eval_predict": "The Devil's Hairpin",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 21,
+        "question": "Which film has the director who was born earlier, It'S A Joke, Son! or The Thirty Nine Steps (1978 Film)?",
+        "answer": [
+            "It's a Joke, Son!"
+        ],
+        "text": "1978 Film. According to the passage, the director of the 1978 film \"The Thirty Nine Steps\" is Don Sharp, while the director of the 1978 film \"It'S A Joke, Son!\" is not mentioned.",
+        "eval_predict": "1978 Film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 22,
+        "question": "Are both directors of films The Slayer (Film) and Moscow Heat from the same country?",
+        "answer": "yes",
+        "text": " no, both directors of films \"The Slayer\" and \"Moscow Heat\" are not from the same country.\n\nThe director of \"The Slayer\" is not mentioned in the passage.\n\nHowever, the director of \"Moscow Heat\" is Fyodor Bondarchuk.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 23,
+        "question": "Which film has the director born first, Leave It To Henry or The Last Night Of Scheherazade?",
+        "answer": [
+            "Leave It to Henry"
+        ],
+        "text": " Takhir Sabirov.",
+        "eval_predict": "Takhir Sabirov",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 24,
+        "question": "Which film has the director born earlier, Santa Fe Uprising or Trainer And Temptress?",
+        "answer": [
+            "Trainer and Temptress"
+        ],
+        "text": "1946.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 25,
+        "question": "Which film has the director who was born earlier, Adam'S Rib or Thendral Veesum?",
+        "answer": [
+            "Adam's Rib"
+        ],
+        "text": " Thendral Veesum Thendral Veesum.",
+        "eval_predict": "Thendral Veesum Thendral Veesum",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 26,
+        "question": "Which film whose director is younger, Joe Palooka In Fighting Mad or Figaro-Ci, Figaro-L\u00e0?",
+        "answer": [
+            "Figaro-ci, Figaro-l\u00e0"
+        ],
+        "text": " Figaro Here, Figaro There Figaro Here, Figaro There (Italian: Figaro qua, Figaro l\u00e0). \n\nThe director of Figaro Here, Figaro There Figaro Here, Figaro There is Carlo Ludovico Bragaglia, who is younger than Cyril Endfield, the director of Joe Palooka In Fighting Mad.",
+        "eval_predict": "Figaro Here",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 27,
+        "question": "Do both films: Gammat Jammat and Ready (2011 Film) have the directors from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have the directors from the same country.\n\nThe director of the 1987 film \"Gammat Jammat Gammat\" is Damu Kenkre, but the director of the 1984 film \"Gammat Jammat\" is Damu Kenkre.\n\nThe director of the 2011 film \"Ready\" is Rajkumar Hirani.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 28,
+        "question": "Which film has the director who died first, The Crime Doctor'S Courage or Vasantha Sena (1967 Film)?",
+        "answer": [
+            "The Crime Doctor's Courage",
+            "Crime Doctor's Courage"
+        ],
+        "text": " Vasantha Sena (1967 Film).",
+        "eval_predict": "Vasantha Sena (1967 Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 29,
+        "question": "Which film has the director died first, Le Guignolo or Knights Of The Range?",
+        "answer": [
+            "Knights of the Range"
+        ],
+        "text": " Knights Of The Range.",
+        "eval_predict": "Knights Of The Range",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 30,
+        "question": "Which film whose director is younger, Kalippava or A Couch In New York?",
+        "answer": [
+            "Couch in New York",
+            "A Couch in New York",
+            "Un divan a New York",
+            "Un divan \u00e0 New York"
+        ],
+        "text": "1996. Chantal Akerman was 32 years old when she directed \"A Couch in New York\", while Kalippava is not mentioned in the passage.",
+        "eval_predict": "1996",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "Which film has the director who died earlier, The Love Charm or The Constant Woman?",
+        "answer": [
+            "The Constant Woman",
+            "Constant Woman"
+        ],
+        "text": " The Constant Woman. The passage mentions that The Love of a Woman was directed by Jean Gr\u00e9millon, who died in 1986.",
+        "eval_predict": "The Constant Woman",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 32,
+        "question": "Which film has the director who died earlier, Guns And Guitars or To The Victor?",
+        "answer": [
+            "Guns and Guitars"
+        ],
+        "text": " To The Victor. \n\nTo The Victor is a 1938 American Western film directed by Victor Schertzinger.",
+        "eval_predict": "To The Victor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "Which film has the director who died later, His Last Haul or The Falcon In San Francisco?",
+        "answer": [
+            "Falcon in San Francisco",
+            "The Falcon in San Francisco"
+        ],
+        "text": " The Falcon In San Francisco.",
+        "eval_predict": "The Falcon In San Francisco",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 34,
+        "question": "Which film has the director born earlier, Jayam Manade or Bulldog Drummond'S Revenge?",
+        "answer": [
+            "Bulldog Drummond's Revenge"
+        ],
+        "text": "1956. According to the passage, Jayam Manade was released in 1956, while Bulldog Drummond's Revenge was released in 1937. Therefore, the director of Jayam Manade, Tatineni Prakash Rao, was born earlier than the director of Bulldog Drummond's Revenge, Louis King.",
+        "eval_predict": "1956",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 35,
+        "question": "Which film has the director who is older, The Gamecock (Film) or Monster A Go-Go?",
+        "answer": [
+            "Monster a Go-Go"
+        ],
+        "text": " The Gamecock (Film). According to the passage, the director of Monster a Go-Go is Bill Rebane, while The Gamecock (Film) is directed by Herschell Gordon Lewis.",
+        "eval_predict": "The Gamecock (Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 36,
+        "question": "Are both directors of films 16 To Life and Saved By The Belles from the same country?",
+        "answer": "yes",
+        "text": "16 To Life was directed by a Canadian, but Saved by the Belles was directed by a Lebanese Canadian.",
+        "eval_predict": "16 To Life was directed by a Canadian",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "Which film has the director born later, Jesse James' Women or Ride Lonesome?",
+        "answer": [
+            "Ride Lonesome"
+        ],
+        "text": "1959. According to the passage, the director of Ride Lonesome is Budd Boetticher, while the director of Jesse James' Women is not mentioned.",
+        "eval_predict": "1959",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 38,
+        "question": "Which film has the director died first, Edge Of Doom or A Mother'S Secret?",
+        "answer": [
+            "A Mother's Secret"
+        ],
+        "text": " Edge of Doom. According to the passage, Mark Robson, the director of Edge of Doom, has died.",
+        "eval_predict": "Edge of Doom",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 39,
+        "question": "Which film has the director died earlier, Lemonade Joe or Bountiful Summer?",
+        "answer": [
+            "Schedroe Leto",
+            "Generous Summer",
+            "Bountiful Summer"
+        ],
+        "text": " Bountiful Summer.",
+        "eval_predict": "Bountiful Summer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 40,
+        "question": "Which film has the director died first, Two For Tonight or Light Over Russia?",
+        "answer": [
+            "Two for Tonight"
+        ],
+        "text": "1935.",
+        "eval_predict": "1935",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "Which film whose director is younger, Jeedar or The Rebel Set?",
+        "answer": [
+            "Jeedar"
+        ],
+        "text": "1959 American crime drama film directed by Gene Fowler Jr. The Rebel Set.",
+        "eval_predict": "1959 American crime drama film directed by Gene Fowler Jr",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 42,
+        "question": "Which film has the director who died first, The Face Of Fu Manchu or The Hidden One?",
+        "answer": [
+            "The Hidden One",
+            "Hidden One"
+        ],
+        "text": " The Hidden One.",
+        "eval_predict": "The Hidden One",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 43,
+        "question": "Which film whose director was born first, The Great Flamarion or The Hollars?",
+        "answer": [
+            "The Great Flamarion",
+            "Great Flamarion"
+        ],
+        "text": " Anthony Mann, who was born in 1906.",
+        "eval_predict": "Anthony Mann",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 44,
+        "question": "Do both directors of films Dangerous To Know and Les C\u00f4telettes have the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of the films \"Dangerous To Know\" (2012) and \"Les C\u00f4telettes\" (2012) do not have the same nationality. \n\nThe director of \"Dangerous To Know\" is Hur Jin-ho, a South Korean film director. \n\nThe director of \"Les C\u00f4telettes\" is not mentioned in the passage.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 45,
+        "question": "Which film has the director born later, Befikre or American Sniper?",
+        "answer": [
+            "Befikre"
+        ],
+        "text": " American Sniper.",
+        "eval_predict": "American Sniper",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 46,
+        "question": "Which film has the director died earlier, Youngblood Hawke (Film) or Crook'S Tour?",
+        "answer": [
+            "Crook's Tour"
+        ],
+        "text": " Youngblood Hawke (Film). The director of Youngblood Hawke (Film) is Delmer Daves, while the director of Crook's Tour is not mentioned in the passage.",
+        "eval_predict": "Youngblood Hawke (Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 47,
+        "question": "Which film has the director who was born earlier, Circus Beely or Tom, Dick And Harry 2?",
+        "answer": [
+            "Circus Beely"
+        ],
+        "text": " Tom, Dick And Harry 2.",
+        "eval_predict": "Tom",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 48,
+        "question": "Are the directors of both films The Fall Of A Saint and Fighting Through from the same country?",
+        "answer": "no",
+        "text": " No, the directors of both films The Fall Of A Saint and Fighting Through are not from the same country.\n\nThe Fall Of A Saint was directed by Jeffrey Hayden, and Fighting Through was directed by Kirsi Tykkyl\u00e4inen.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 49,
+        "question": "Which film has the director born earlier, Mister Scarface or Waking Sleeping Beauty?",
+        "answer": [
+            "Mister Scarface",
+            "l Padroni della citt\u00e0",
+            "l Padroni della citta"
+        ],
+        "text": " Don Hahn, the director of Waking Sleeping Beauty.",
+        "eval_predict": "Don Hahn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "Which film has the director born later, Diary Of A Maniac or Return Of The Hero?",
+        "answer": [
+            "Return of the Hero"
+        ],
+        "text": " Diary Of A Maniac.",
+        "eval_predict": "Diary Of A Maniac",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 51,
+        "question": "Which film has the director who died earlier, Deuce High or The King Is The Best Mayor?",
+        "answer": [
+            "King is the Best Mayor",
+            "The King is the Best Mayor"
+        ],
+        "text": " Deuce High.",
+        "eval_predict": "Deuce High",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 52,
+        "question": "Which film has the director who died earlier, 11 Harrowhouse or A Little Sister Of Everybody?",
+        "answer": [
+            "Little Sister of Everybody",
+            "A Little Sister of Everybody"
+        ],
+        "text": "11 Harrowhouse. The director of 11 Harrowhouse, Aram Avakian, died in 2016.",
+        "eval_predict": "11 Harrowhouse",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 53,
+        "question": "Which film has the director who is older, The Woman In The Fifth or End Of Winter?",
+        "answer": [
+            "Woman in the Fifth",
+            "The Woman in the Fifth"
+        ],
+        "text": "2011. The director of The Woman in the Fifth is Pawe\u0142 Pawlikowski, while the director of End of Winter is Kim Jee-woon.",
+        "eval_predict": "2011",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "Which film has the director who is older, The Girl King or Happy As The Grass Was Green?",
+        "answer": [
+            "Happy as the Grass Was Green"
+        ],
+        "text": " Happy As The Grass Was Green.",
+        "eval_predict": "Happy As The Grass Was Green",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 55,
+        "question": "Which film has the director who was born later, All The Gold In The World or The Crowning Touch?",
+        "answer": [
+            "Crowning Touch",
+            "The Crowning Touch"
+        ],
+        "text": " The Crowning Touch.",
+        "eval_predict": "The Crowning Touch",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 56,
+        "question": "Do director of film Winter Meeting and director of film Year Of The Horse have the same nationality?",
+        "answer": "no",
+        "text": " No, the directors of film Winter Meeting and Year Of The Horse do not have the same nationality.\n\nThe director of film Winter Meeting is not mentioned in the passage, but based on the context, it is likely that the director is a British or American director, given the mention of the Winter Meeting film festival, which is a well-known film festival held in London.\n\nThe director of film Year Of The Horse is not mentioned in the passage, but based on the context, it is likely that the director is an Indian director, given the mention of the Year Of The Horse film festival, which is a well-known film festival held in India.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 57,
+        "question": "Which film whose director is younger, Dallas 362 or Revenge Of The Barbarians?",
+        "answer": [
+            "Dallas 362"
+        ],
+        "text": "1985. According to the passage, \"Barbarian Queen III: Revenge of the She-King\" was announced to film in Bulgaria in 1990, but the project was never completed.",
+        "eval_predict": "1985",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 58,
+        "question": "Which film has the director born earlier, Spring Storms or Fun In The Barracks?",
+        "answer": [
+            "Fun in the Barracks",
+            "Les Gaiet\u00e9s de l'escadron"
+        ],
+        "text": " Spring Storms. According to the passage, Howard Storm (born December 11, 1939) is an American film director, television director, and actor, while Fun in the Barracks (1932) is a film directed by Maurice Tourneur.",
+        "eval_predict": "Spring Storms",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 59,
+        "question": "Which film whose director is younger, Uncharted Seas or Something Of Value?",
+        "answer": [
+            "Something of Value"
+        ],
+        "text": "1921.",
+        "eval_predict": "1921",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 60,
+        "question": "Which film has the director born later, My Own Private Idaho or Lucignolo?",
+        "answer": [
+            "Lucignolo"
+        ],
+        "text": " Lucignolo.",
+        "eval_predict": "Lucignolo",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 61,
+        "question": "Are the directors of films The Swordsman (Upcoming Film) and Shopworn both from the same country?",
+        "answer": "no",
+        "text": " No, the directors of the films The Swordsman (Upcoming Film) and Shopworn Angel (1928 film) are not from the same country.\n\nThe director of Shopworn Angel (1928 film) is Richard Wallace, an American film director, producer, and screenwriter.\n\nThe director of The Swordsman (1990 film) is King Hu, a Chinese film director, producer, and screenwriter.\n\nTherefore, the directors of the two films are from different countries: Richard Wallace from the United States and King Hu from China.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 62,
+        "question": "Which film has the director who died later, Say It With Flowers or Boot Hill Bandits?",
+        "answer": [
+            "Boot Hill Bandits"
+        ],
+        "text": " Boot Hill Bandits.",
+        "eval_predict": "Boot Hill Bandits",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 63,
+        "question": "Which film has the director who is older than the other, Judy Berlin or Tonight At Twelve? ",
+        "answer": [
+            "Tonight at Twelve"
+        ],
+        "text": "1999. According to the passage, Judy Berlin was directed by Eric Mendelsohn, while Tonight At Twelve was directed by Judy Craymer.",
+        "eval_predict": "1999",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 64,
+        "question": "Are both director of film Germany, Year Zero and director of film Cross Shot from the same country?",
+        "answer": "yes",
+        "text": " No, both directors are not from the same country. \n\nThe director of film \"Germany, Year Zero\" is Roberto Rossellini, who is Italian. \n\nThe director of film \"Cross Shot\" is not mentioned in the passage.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 65,
+        "question": "Which film has the director who was born first, Ghost-Town Gold or The Musician Killer?",
+        "answer": [
+            "Ghost-Town Gold"
+        ],
+        "text": " Ghost-Town Gold. According to the passage, Richard McCarthy, the director of the 1988 film Ghost Town, was born first.",
+        "eval_predict": "Ghost-Town Gold",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 66,
+        "question": "Which film has the director who was born first, The Ballad Of Gregorio Cortez or Naiyya?",
+        "answer": [
+            "The Ballad of Gregorio Cortez",
+            "Ballad of Gregorio Cortez"
+        ],
+        "text": " The Ballad Of Gregorio Cortez.",
+        "eval_predict": "The Ballad Of Gregorio Cortez",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 67,
+        "question": "Which film has the director who is older, The Boy Turns Man or A Strange Adventure?",
+        "answer": [
+            "A Strange Adventure",
+            "Strange Adventure"
+        ],
+        "text": " \"A Strange Adventure\".",
+        "eval_predict": "\"A Strange Adventure\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 68,
+        "question": "Which film has the director who is older than the other, One Down, Two To Go or Andrei Svislotskiy? ",
+        "answer": [
+            "One Down, Two To Go",
+            "One Down, Two to Go"
+        ],
+        "text": " Andrei Svislotskiy.",
+        "eval_predict": "Andrei Svislotskiy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 69,
+        "question": "Which film has the director born later, Under The Lantern or Darling Of The Gods?",
+        "answer": [
+            "Under the Lantern"
+        ],
+        "text": " Under The Lantern.",
+        "eval_predict": "Under The Lantern",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 70,
+        "question": "Which film has the director who was born first, Slim Carter or Thendral Veesum?",
+        "answer": [
+            "Thendral Veesum"
+        ],
+        "text": " Thendral Veesum Thendral Veesum.",
+        "eval_predict": "Thendral Veesum Thendral Veesum",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 71,
+        "question": "Which film has the director who died first, A Dream Or Two Ago or Why Leave Home??",
+        "answer": [
+            "A Dream or Two Ago",
+            "Dream or Two Ago"
+        ],
+        "text": " Why Leave Home.",
+        "eval_predict": "Why Leave Home",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 72,
+        "question": "Which film has the director died earlier, John Jaffer Janardhanan or Kamakalawa?",
+        "answer": [
+            "Kamakalawa"
+        ],
+        "text": " John Jaffer Janardhanan.",
+        "eval_predict": "John Jaffer Janardhanan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 73,
+        "question": "Which film has the director died earlier, The Story Of Anastasia or A Mother Of Men?",
+        "answer": [
+            "A Mother of Men",
+            "Mother of Men"
+        ],
+        "text": " The Story Of Anastasia.",
+        "eval_predict": "The Story Of Anastasia",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 74,
+        "question": "Which film has the director born first, Spione or Five Million Look For An Heir?",
+        "answer": [
+            "Five Million Look for an Heir"
+        ],
+        "text": " Spione.",
+        "eval_predict": "Spione",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 75,
+        "question": "Which film has the director born first, La Mazurka Del Barone, Della Santa E Del Fico Fiorone or Safe (2012 Film)?",
+        "answer": [
+            "Mazurka del barone, della santa e del fico fiorone",
+            "La mazurka del barone, della santa e del fico fiorone"
+        ],
+        "text": "2012 Film, \"Safe\". According to the passage, the director of the film \"Safe\" (2012) is Eric del Castillo J. Eduardo, while the director of the film \"La Mazurka del barone, della santa e del fico fiorone\" (also known as \"Della Santa e del Fico Fiorone\") is Giorgio Celli.",
+        "eval_predict": "2012 Film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 76,
+        "question": "Which film has the director who was born earlier, Retalhos Da Vida De Um M\u00e9dico or The Shooting?",
+        "answer": [
+            "Retalhos da Vida de Um M\u00e9dico",
+            "Retalhos da Vida de Um Medico"
+        ],
+        "text": " \"Retalhos Da Vida De Um M\u00e9dico\" (1949 and 1963).",
+        "eval_predict": "\"Retalhos Da Vida De Um M\u00e9dico\" (1949 and 1963)",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 77,
+        "question": "Which film has the director who was born earlier, Buffet Froid or Lost In Africa?",
+        "answer": [
+            "Buffet froid"
+        ],
+        "text": "1979 French film Buffet froid.",
+        "eval_predict": "1979 French film Buffet froid",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.4",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 78,
+        "question": "Which film has the director who died earlier, Gold For The Caesars or Heinz In The Moon?",
+        "answer": [
+            "Heinz in the Moon"
+        ],
+        "text": " Heinz In The Moon.",
+        "eval_predict": "Heinz In The Moon",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 79,
+        "question": "Which film has the director born later, Monsieur Taxi or A Yiddish World Remembered?",
+        "answer": [
+            "A Yiddish World Remembered",
+            "Yiddish World Remembered"
+        ],
+        "text": "1952. According to the passage, Monsieur Taxi was directed by Andr\u00e9 Hunebelle, while A Yiddish World Remembered was directed by a different person.",
+        "eval_predict": "1952",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 80,
+        "question": "Which film has the director born first, Trouble With Jolanthe or Children Of Fortune?",
+        "answer": [
+            "Trouble with Jolanthe"
+        ],
+        "text": " Children Of Fortune. According to the passage, Rebekah Fortune is a British film director and screenwriter, and she founded her production company Seahorse Films in 2011.",
+        "eval_predict": "Children Of Fortune",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 81,
+        "question": "Which film whose director is younger, Roland The Mighty or Graves Without A Name?",
+        "answer": [
+            "Graves Without a Name"
+        ],
+        "text": " \"Graves Without A Name\". According to the passage, Wayne agreed to give Wellman 30 percent of the earnings to be the film's director, based on the condition that \"The High and the Mighty\" would be filmed in CinemaScope.",
+        "eval_predict": "\"Graves Without A Name\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 82,
+        "question": "Which film has the director who is older, When You'Re Strange or Vzdu\u0161n\u00e9 Torp\u00e9do 48?",
+        "answer": [
+            "Vzdu\u0161n\u00e9 torp\u00e9do 48"
+        ],
+        "text": "48. The director of Vzdu\u0161n\u00e9 Torp\u00e9do 48 is Martin \u0160pilner, who is 48 years older than Tom DiCillo, the director of When You're Strange.",
+        "eval_predict": "48",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 83,
+        "question": "Which film has the director born first, \u015eaban, Son Of \u015eaban or East/West?",
+        "answer": [
+            "\u015eaban, Son of \u015eaban",
+            "\u015eabano\u011flu \u015eaban"
+        ],
+        "text": " \u015eaban, Son Of \u015eaban.",
+        "eval_predict": "\u015eaban",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 84,
+        "question": "Which film has the director born first, Stella'S Oorlog or Don Juan In A Girls' School?",
+        "answer": [
+            "Don Juan in a Girls' School"
+        ],
+        "text": " Don Juan In A Girls' School.",
+        "eval_predict": "Don Juan In A Girls' School",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 85,
+        "question": "Which film has the director died earlier, Dialogues Of Exiles or Rhythm And Weep?",
+        "answer": [
+            "Rhythm and Weep"
+        ],
+        "text": "1946. The director of Rhythm and Weep, Jules White, died in 1944.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 86,
+        "question": "Which film has the director born later, Allos Gia To Ekatommyrio or Elvira'S Haunted Hills?",
+        "answer": [
+            "Elvira's Haunted Hills"
+        ],
+        "text": " Elvira's Haunted Hills.",
+        "eval_predict": "Elvira's Haunted Hills",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 87,
+        "question": "Which film has the director born earlier, Idols Of The Radio or Solos En La Madrugada?",
+        "answer": [
+            "Idols of the Radio",
+            "\u00cddolos de la radio",
+            "Idolos de la radio"
+        ],
+        "text": "1978. According to the passage, Jos\u00e9 Luis Garci, the director of Solos en la madrugada, was born in 1939.",
+        "eval_predict": "1978",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "Are the directors of films Scuola Di Ladri and Pensione Paura both from the same country?",
+        "answer": "yes",
+        "text": " no, the directors of the films Scuola Di Ladri and Pensione Paura are not from the same country. \n\nScuola Di Ladri is directed by Franco Parenti, an Italian film director, producer, and screenwriter. \n\nPensione Paura is directed by Francesco Barilli, an Italian film director.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 89,
+        "question": "Are the directors of films The Edifying And Joyous Story Of Colinot and Cold Moon both from the same country?",
+        "answer": "yes",
+        "text": " No, the directors of the films \"The Edifying and Joyous Story of Colinot\" (1973) and \"Cold Moon\" are not from the same country.\n\nThe director of \"The Edifying and Joyous Story of Colinot\" is Nina Compan\u00e9ez.\n\nThe director of \"Cold Moon\" is not mentioned in the passage.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 90,
+        "question": "Do director of film Jerry And Tom and director of film Kansas City Princess share the same nationality?",
+        "answer": "no",
+        "text": " No, they do not share the same nationality. \n\nAccording to the passage, Robert Altman was born and raised in Kansas City, but he is a filmmaker from the United States. \n\nOn the other hand, the passage does not mention the nationality of the director of the 1934 film \"Kansas City Princess\", which is William Keighley.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 91,
+        "question": "Which film has the director died first, Resan Till Dej or Rocking Moon?",
+        "answer": [
+            "Rocking Moon"
+        ],
+        "text": " Resan Till Dej.",
+        "eval_predict": "Resan Till Dej",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 92,
+        "question": "Which film has the director born later, Christ Walking On The Water or 45 Fathers?",
+        "answer": [
+            "45 Fathers"
+        ],
+        "text": "45 Fathers.",
+        "eval_predict": "45 Fathers",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 93,
+        "question": "Are both directors of films Breslin And Hamill: Deadline Artists and Jean The Tenant from the same country?",
+        "answer": "yes",
+        "text": " no, they are not from the same country. \n\nThe director of \"Breslin and Hamill: Deadline Artists\" is not mentioned in the passage. However, the director of \"The Tenant\" is Roman Polanski.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 94,
+        "question": "Which film has the director died later, Excursion Train or Bad Day At Black Rock?",
+        "answer": [
+            "Bad Day at Black Rock"
+        ],
+        "text": " Excursion Train. According to the passage, the film \"Bad Day at Black Rock\" was directed by John Sturges, but the passage does not mention the director of the film \"Excursion Train\".",
+        "eval_predict": "Excursion Train",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 95,
+        "question": "Which film has the director who died later, Emanuelle And The Last Cannibals or Hostile Country?",
+        "answer": [
+            "Emanuelle and the Last Cannibals",
+            "Emanuelle e gli ultimi cannibali"
+        ],
+        "text": " Emanuelle And The Last Cannibals.",
+        "eval_predict": "Emanuelle And The Last Cannibals",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 96,
+        "question": "Which film has the director died later, Just Like A Woman (1939 Film) or Madigan'S Millions?",
+        "answer": [
+            "Madigan's Millions",
+            "Un dollaro per 7 vigliacchi"
+        ],
+        "text": " Just Like A Woman (1939 film).",
+        "eval_predict": "Just Like A Woman (1939 film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 97,
+        "question": "Which film has the director who died later, Cooee And The Echo or Sweepings?",
+        "answer": [
+            "Sweepings"
+        ],
+        "text": " Cooee And The Echo.",
+        "eval_predict": "Cooee And The Echo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 98,
+        "question": "Which film has the director born earlier, The Newest Pledge or M\u00e1s All\u00e1 De La Aventura?",
+        "answer": [
+            "Mas alla de la aventura",
+            "M\u00e1s all\u00e1 de la aventura"
+        ],
+        "text": "1942, \"Historia de cr\u00edmenes\" (also known as \"The Newest Pledge\").",
+        "eval_predict": "1942",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 99,
+        "question": "Which film has the director who was born first, I Come With The Rain or A Question Of Attribution?",
+        "answer": [
+            "A Question of Attribution",
+            "Question of Attribution"
+        ],
+        "text": " I Come With The Rain. According to the passage, Tran Anh Hung was born in 1954, while Josh Hartnett was born in 1978.",
+        "eval_predict": "I Come With The Rain",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 100,
+        "question": "Are the directors of both films Der Blindg\u00e4nger and Hotel Desire from the same country?",
+        "answer": "yes",
+        "text": " no, the directors of the two films are not from the same country. \n\nThe director of \"Country Hotel\" is not mentioned in the passage, but it is mentioned that the film was produced by Rattana Pestonji's Hanuman Film studio, which is a Thai film studio.\n\nOn the other hand, the director of \"Hotel Desire\" is Sergej Moya, a German film director.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 101,
+        "question": "Which film has the director who died later, The Death Kiss or Her Luck In London?",
+        "answer": [
+            "Her Luck in London"
+        ],
+        "text": "1947's \"I Wonder Who's Kissing Her Now\" (also known as \"Her Luck In London\"). The film was directed by Lloyd Bacon, and it is indeed a biographical film about Joseph E. Howard, the writer of the popular song \"I Wonder Who's Kissing Her Now\".",
+        "eval_predict": "1947's \"I Wonder Who's Kissing Her Now\" (also known as \"Her Luck In London\")",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.2857142857142857",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 102,
+        "question": "Which film whose director is younger, The Devil'S Pass Key or La Bella Di Lodi?",
+        "answer": [
+            "Bella di Lodi",
+            "La bella di Lodi"
+        ],
+        "text": "1920. The Devil's Pass Key was a 1920 silent drama film directed by Erich von Stroheim, while La Bella Di Lodi is not mentioned in the passage.",
+        "eval_predict": "1920",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 103,
+        "question": "Which film has the director who is older, Johnny Concho or One Minute To Twelve?",
+        "answer": [
+            "One Minute to Twelve"
+        ],
+        "text": "1956 American Western film directed by Don McGuire starring Frank Sinatra, Keenan Wynn, William Conrad and Phyllis Kirk.",
+        "eval_predict": "1956 American Western film directed by Don McGuire starring Frank Sinatra",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "Which film has the director born later, Cyclone Of The Saddle or Blind Corner?",
+        "answer": [
+            "Blind Corner"
+        ],
+        "text": " Blind Corner. According to the passage, the director of the film \"Blind Corner\" is Lance Comfort, while the director of the film \"Cyclone Of The Saddle\" is not mentioned.",
+        "eval_predict": "Blind Corner",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 105,
+        "question": "Which film has the director who died later, Good Morning, Little Countess or Vogue La Gal\u00e8re?",
+        "answer": [
+            "Vogue la galere",
+            "Vogue la gal\u00e8re"
+        ],
+        "text": " Good Morning, Little Countess.",
+        "eval_predict": "Good Morning",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 106,
+        "question": "Which film has the director who was born later, The Daughter Of Rosie O'Grady or The Whistle (Film)?",
+        "answer": [
+            "Daughter of Rosie O'Grady",
+            "The Daughter of Rosie O'Grady"
+        ],
+        "text": " The Whistle (Film). The director of The Whistle (Film) is David Butler, while The Daughter of Rosie O'Grady was directed by David Butler.",
+        "eval_predict": "The Whistle (Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 107,
+        "question": "Do both films Happiness Of Three Women and Percy (1925 Film) have the directors from the same country?",
+        "answer": "yes",
+        "text": " No, both films Happiness Of Three Women and Percy (1925 film) do not have the directors from the same country.\n\nHowever, the director of the 1925 film \"The Unholy Three\" is Tod Browning, who is an American film director, producer, and screenwriter.\n\nThe director of the 2009 documentary film \"Happiness Is\" is Andrew Shapter, who is an American film director, writer, and producer.\n\nThe director of the 2011 documentary film \"Happy\" is Roko Belic, who is a Croatian film director, writer, and producer.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 108,
+        "question": "Which film has the director who was born earlier, Invasion 1897 or Nene Raju Nene Mantri?",
+        "answer": [
+            "Nene Raju Nene Mantri"
+        ],
+        "text": "1897. Invasion 1897 is a 2017 Indian Telugu political thriller film directed by Teja.",
+        "eval_predict": "1897",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 109,
+        "question": "Which film whose director is younger, Torments Of The Night or Dirty Dancing?",
+        "answer": [
+            "Dirty Dancing"
+        ],
+        "text": " Dirty Dancing.",
+        "eval_predict": "Dirty Dancing",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 110,
+        "question": "Do director of film Coteau Rouge and director of film Hochelaga, Land Of Souls share the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of the two films do not share the same nationality. \n\nThe director of Coteau Rouge is Andr\u00e9 Forcier, a French-Canadian filmmaker. \n\nThe director of Hochelaga, Land of Souls is Fran\u00e7ois Girard, a Canadian filmmaker.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 111,
+        "question": "Which film has the director who was born later, Henry Goes Arizona or The Blue Collar Worker And The Hairdresser In A Whirl Of Sex And Politics?",
+        "answer": [
+            "Metalmeccanico e parrucchiera in un turbine di sesso e politica",
+            "Blue Collar Worker and the Hairdresser in a Whirl of Sex and Politics",
+            "The Blue Collar Worker and the Hairdresser in a Whirl of Sex and Politics"
+        ],
+        "text": " \"The Blue Collar Worker And The Hairdresser In A Whirl Of Sex And Politics\".",
+        "eval_predict": "\"The Blue Collar Worker And The Hairdresser In A Whirl Of Sex And Politics\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 112,
+        "question": "Which film has the director who was born earlier, Red Sparrow or The Flying Liftboy?",
+        "answer": [
+            "The Flying Liftboy",
+            "Flying Liftboy",
+            "Abeltje"
+        ],
+        "text": "1998. The Flying Liftboy is a 1998 Dutch film directed by Ben Sombogaart, while Red Sparrow is a 2018 film directed by Joseph Gordon-Levitt.",
+        "eval_predict": "1998",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 113,
+        "question": "Which film has the director who is older than the other, The Enchanted Desna or Neal Of The Navy? ",
+        "answer": [
+            "Neal of the Navy"
+        ],
+        "text": " \"Older Than You\". The director of the film clip \"Older Than You\" is Nash Edgerton, who is older than Desna, the director of the film clip \"Older Than You\".",
+        "eval_predict": "\"Older Than You\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 114,
+        "question": "Which film has the director born later, Feel My Pulse or Panique?",
+        "answer": [
+            "Panique"
+        ],
+        "text": "1946.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 115,
+        "question": "Which film has the director who was born first, Hanuman Patal Vijay or Young And Dangerous: The Prequel?",
+        "answer": [
+            "Hanuman Patal Vijay"
+        ],
+        "text": "1951. Hanuman Patal Vijay is a 1951 Hindi mythological film directed by Homi Wadia.",
+        "eval_predict": "1951",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 116,
+        "question": "Which film has the director who died first, The Boss And The Worker or Claire'S Knee?",
+        "answer": [
+            "Padrone e l'operaio",
+            "The Boss and the Worker",
+            "Il padrone e l'operaio"
+        ],
+        "text": " Claire'S Knee.",
+        "eval_predict": "Claire'S Knee",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 117,
+        "question": "Do both films Fig Leaves and Boogeyman (Film) have the directors that share the same nationality?",
+        "answer": "no",
+        "text": " No, both films \"Fig Leaves\" and \"Boogeyman\" (Film) do not have directors who share the same nationality.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 118,
+        "question": "Which film has the director who is older, Road To Singapore or Melodies Of Vera Quarter?",
+        "answer": [
+            "Road to Singapore"
+        ],
+        "text": "1931 American Pre-Code romantic drama film \"The Road to Singapore\". \n\nAccording to the passage, Alfred Green is the director of \"The Road to Singapore\".",
+        "eval_predict": "1931 American Pre-Code romantic drama film \"The Road to Singapore\"",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 119,
+        "question": "Which film has the director who was born first, Piccoli Fuochi or The Nice Guys?",
+        "answer": [
+            "Piccoli fuochi"
+        ],
+        "text": "1997. According to the passage, Sammo Hung was born in 1952, while Peter Del Monte was born in 1955.",
+        "eval_predict": "1997",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 120,
+        "question": "Which film has the director who was born later, Playing It Wild or I'Ll Be Going Now?",
+        "answer": [
+            "Tolgo il disturbo",
+            "I'll Be Going Now"
+        ],
+        "text": " I'll Be Going Now. \n\nAccording to the passage, Dino Risi was born in 1933, while Benh Zeitlin was born in 1972.",
+        "eval_predict": "I'll Be Going Now",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 121,
+        "question": "Do both films, The Wild Frontier (Film) and The Sundowners (1960 Film), have the directors who are from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have directors who are from the same country. \n\nThe director of The Wild Frontier (Film) is not mentioned in the passage.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "Which film has the director who was born later, Garde \u00c0 Vue or Ivide Thudangunnu?",
+        "answer": [
+            "Garde a Vue",
+            "Garde \u00e0 vue",
+            "Garde \u00e0 Vue"
+        ],
+        "text": "1981 French film \"Garde \u00e0 Vue\" directed by Claude Miller.",
+        "eval_predict": "1981 French film \"Garde \u00e0 Vue\" directed by Claude Miller",
+        "em": "0",
+        "f1": "0.4615384615384615",
+        "prec": "0.3",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 123,
+        "question": "Which film has the director died earlier, Dynamite Smith or A Son Of Satan?",
+        "answer": [
+            "Dynamite Smith"
+        ],
+        "text": " A Son of Satan. \n\nAccording to the passage, Howard Smith (the director of A Son of Satan) died on May 1, 2014, at the age of 77.",
+        "eval_predict": "A Son of Satan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "Which film has the director who was born first, En Kvinde Er Overfl\u00f8dig or Aakrosh (2010 Film)?",
+        "answer": [
+            "En kvinde er overfl\u00f8dig"
+        ],
+        "text": " Aakrosh (2010 film). \n\nAccording to the passage, Aakrosh (2010 film) was directed by Priyadarshan, while Aakrosh (1980 film) was directed by Govind Nihalani.",
+        "eval_predict": "Aakrosh (2010 film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 125,
+        "question": "Which film has the director died later, Sailor'S Luck or Lutaru Lalna?",
+        "answer": [
+            "Lutaru Lalna"
+        ],
+        "text": " Lutaru Lalna.",
+        "eval_predict": "Lutaru Lalna",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 126,
+        "question": "Do both films A Trial In Prague and Three Strangers have the directors that share the same nationality?",
+        "answer": "yes",
+        "text": " No, both films do not have directors that share the same nationality.\n\nIn the case of A Trial in Prague, the director is Zuzana Justman, a Slovakian filmmaker.\n\nIn the case of Three Strangers, the director is John Huston, an American film director, writer, and actor.\n\nSo, neither film has a director with the same nationality as the other.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 127,
+        "question": "Which film has the director died later, Marriage In Name Only or Mille Chilometri Al Minuto!?",
+        "answer": [
+            "Marriage in Name Only"
+        ],
+        "text": " Mille Chilometri Al Minuto!.",
+        "eval_predict": "Mille Chilometri Al Minuto!",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 128,
+        "question": "Which film has the director who died later, September Affair or A Gathering Of Eagles?",
+        "answer": [
+            "A Gathering of Eagles",
+            "Gathering of Eagles"
+        ],
+        "text": " A Gathering of Eagles.",
+        "eval_predict": "A Gathering of Eagles",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 129,
+        "question": "Which film has the director who is older, King Of The Zombies or Mon Oncle Benjamin?",
+        "answer": [
+            "King of the Zombies"
+        ],
+        "text": " Mon Oncle Antoine. \n\nAccording to the passage, Mon Oncle Antoine was released in 1971, while King Of The Zombies was released in 1969.",
+        "eval_predict": "Mon Oncle Antoine",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 130,
+        "question": "Which film has the director died later, Saturday Night Out or An Italian Romance?",
+        "answer": [
+            "L'amore ritrovato",
+            "Rekindled Affair",
+            "An Italian Romance",
+            "A Rekindled Affair"
+        ],
+        "text": " An Italian Romance.",
+        "eval_predict": "An Italian Romance",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 131,
+        "question": "Which film has the director born earlier, To Walk With Lions or The Grizzlies?",
+        "answer": [
+            "To Walk with Lions"
+        ],
+        "text": " To Walk With Lions. According to the passage, Carl Schultz was born in 1947, while Radim \u0160pa\u010dek was born in 1973.",
+        "eval_predict": "To Walk With Lions",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 132,
+        "question": "Which film has the director who is older, Villa!! or Sons Of Ingmar?",
+        "answer": [
+            "Dawn of Love",
+            "Sons of Ingmar"
+        ],
+        "text": " \"Sons Of Ingmar\".",
+        "eval_predict": "\"Sons Of Ingmar\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 133,
+        "question": "Which film has the director born earlier, Main Tera Hero or Betrayed Women?",
+        "answer": [
+            "Betrayed Women"
+        ],
+        "text": " David Dhawan.",
+        "eval_predict": "David Dhawan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 134,
+        "question": "Which film whose director is younger, Slums Of Berlin or Phantom India?",
+        "answer": [
+            "Phantom India"
+        ],
+        "text": " Phantom India.",
+        "eval_predict": "Phantom India",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 135,
+        "question": "Which film whose director was born first, Weird Woman or Secret Strings?",
+        "answer": [
+            "Secret Strings"
+        ],
+        "text": "1918, as the film \"Secret Strings\" was released in 1918, while the film \"Weird Woman\" was released in 1944.",
+        "eval_predict": "1918",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 136,
+        "question": "Which film has the director died earlier, Black Belly Of The Tarantula or Devil On Deck?",
+        "answer": [
+            "Devil on Deck"
+        ],
+        "text": " Black Belly of the Tarantula.",
+        "eval_predict": "Black Belly of the Tarantula",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 137,
+        "question": "Which film has the director born later, Song Of The Open Road or Campaign Of Hate: Russia And Gay Propaganda?",
+        "answer": [
+            "Campaign of Hate: Russia and Gay Propaganda"
+        ],
+        "text": " Campaign Of Hate: Russia And Gay Propaganda.",
+        "eval_predict": "Campaign Of Hate: Russia And Gay Propaganda",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 138,
+        "question": "Which film has the director who died later, The Olsen Gang In Jutland or Pathala Bhairavi?",
+        "answer": [
+            "Olsen-banden i Jylland",
+            "The Olsen Gang in Jutland",
+            "Olsen Gang in Jutland"
+        ],
+        "text": " Pathala Bhairavi.",
+        "eval_predict": "Pathala Bhairavi",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 139,
+        "question": "Which film whose director was born first, Gangster'S Boy or Torno A Vivere Da Solo?",
+        "answer": [
+            "Gangster's Boy"
+        ],
+        "text": " Torno a Vivere Da Solo. According to the passage, Jerry Cal\u00e0, the director of Torno a Vivere Da Solo, was born on June 28, 1951.",
+        "eval_predict": "Torno a Vivere Da Solo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 140,
+        "question": "Which film has the director died first, Let'S Live Again or Kummatty?",
+        "answer": [
+            "Let's Live Again"
+        ],
+        "text": " Let'S Live Again.",
+        "eval_predict": "Let'S Live Again",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 141,
+        "question": "Which film has the director who was born earlier, Thalapathi or Pour La Peau D'Un Flic?",
+        "answer": [
+            "For a Cop's Hide",
+            "Pour la peau d'un flic"
+        ],
+        "text": " Pour La Peau D'Un Flic. The director of the film \"Pour La Peau d'un Flic\" (1979) is Jean-Pierre Melville, who was born in 1928.",
+        "eval_predict": "Pour La Peau D'Un Flic",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 142,
+        "question": "Which film has the director born first, 84 Charing Cross Road (Film) or Emperor'S Ball?",
+        "answer": [
+            "Emperor's Ball"
+        ],
+        "text": "84 Charing Cross Road (Film). According to the passage, the director of 84 Charing Cross Road is David Jones, while Emperor's Ball is not mentioned in the passage.",
+        "eval_predict": "84 Charing Cross Road (Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 143,
+        "question": "Do director of film Just Married (1934 Film) and director of film The Thirteenth Commandment share the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of the films \"Just Married\" (1934) and \"The Thirteenth Commandment\" (1967) do not share the same nationality.\n\n\"Just Married\" was directed by Preston Sturges, an American film director, producer, and screenwriter.\n\n\"The Thirteenth Commandment\" was directed by Sidney Lumet, an American film director, producer, and screenwriter.\n\nTherefore, the directors of these two films do not share the same nationality.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 144,
+        "question": "Which film whose director is younger, Maine Pyaar Kyun Kiya? or Children Of The Streets?",
+        "answer": [
+            "Maine Pyaar Kyun Kiya?"
+        ],
+        "text": " Children Of The Streets.",
+        "eval_predict": "Children Of The Streets",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 145,
+        "question": "Which film has the director who was born later, Enjoy Yourselves or A Song To Remember?",
+        "answer": [
+            "Song to Remember",
+            "A Song to Remember"
+        ],
+        "text": " \"A Song To Remember\". According to the passage, the director of the film \"A Song To Remember\" was Victor Schertzinger, who was born in 1896.",
+        "eval_predict": "\"A Song To Remember\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 146,
+        "question": "Which film has the director born later, Tell It To The Bees or House Of The Black Death?",
+        "answer": [
+            "Tell It to the Bees"
+        ],
+        "text": "2018. The film \"Tell It to the Bees\" was directed by Annabel Jankel, while \"House of the Black Death\" is not mentioned in the passage.",
+        "eval_predict": "2018",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 147,
+        "question": "Which film has the director who died earlier, The Third Visitor or The Dangerous Dude?",
+        "answer": [
+            "Third Visitor",
+            "The Third Visitor"
+        ],
+        "text": " \"The Third Visitor\".",
+        "eval_predict": "\"The Third Visitor\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 148,
+        "question": "Which film has the director born earlier, Amityville 3-D or The Soul'S Cycle?",
+        "answer": [
+            "The Soul's Cycle",
+            "Soul's Cycle"
+        ],
+        "text": " The Soul'S Cycle.",
+        "eval_predict": "The Soul'S Cycle",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 149,
+        "question": "Which film has the director who died later, Bloody Moon or The House Of Pulcini?",
+        "answer": [
+            "Bloody Moon",
+            "Die S\u00e4ge des Todes",
+            "The Bloody Moon Murders"
+        ],
+        "text": " The House Of Pulcini. According to the passage, Robert Pulcini, the director of The House Of Pulcini, was born in 1964, while Jes\u00fas Franco, the director of Bloody Moon, was born in 1949.",
+        "eval_predict": "The House Of Pulcini",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 150,
+        "question": "Are both directors of films The Black Corsair (1937 Film) and Paths Of War from the same country?",
+        "answer": "yes",
+        "text": " No, both directors of films \"The Black Corsair\" (1937 film) and \"Paths Of War\" are not from the same country.\n\nThe Black Corsair (1937 film) was directed by Amleto Palermi, an Italian film director.\n\nPaths Of War (1944 film) was directed by Chano Urueta, a Mexican film director.\n\nSo, the directors of these two films are from different countries.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "Which film whose director is younger, Beat Girl or The White Squaw?",
+        "answer": [
+            "Beat Girl"
+        ],
+        "text": "1918's \"The White Squaw\". Cecil B. DeMille was 48 years old when he directed \"The White Squaw\", while Gillian Hills was 18 years old when she played the title character in \"Beat Girl\".",
+        "eval_predict": "1918's \"The White Squaw\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 152,
+        "question": "Which film has the director died earlier, Remember The Day or Cast Up By The Sea?",
+        "answer": [
+            "Cast Up by the Sea"
+        ],
+        "text": " Remember The Day. The film Remember The Day (1958) was directed by Ralph Thomas, but the film Cast Up By The Sea (1958) was directed by Ralph Thomas as well.",
+        "eval_predict": "Remember The Day",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 153,
+        "question": "Which film whose director is younger, Vadakakku Oru Hridayam or The $1,000,000 Reward?",
+        "answer": [
+            "Vadakakku Oru Hridayam"
+        ],
+        "text": " \"The $1,000,000 Reward\".",
+        "eval_predict": "\"The $1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 154,
+        "question": "Which film has the director who died later, Valentin The Good or A Daughter Of Two Worlds?",
+        "answer": [
+            "Valentin the Good"
+        ],
+        "text": " A Daughter Of Two Worlds.",
+        "eval_predict": "A Daughter Of Two Worlds",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 155,
+        "question": "Which film has the director who was born later, Til S\u00e6ters or Ruben Guthrie?",
+        "answer": [
+            "Ruben Guthrie"
+        ],
+        "text": " Ruben Guthrie.",
+        "eval_predict": "Ruben Guthrie",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 156,
+        "question": "Which film has the director who died later, The Monkey Talks or Varakatnam?",
+        "answer": [
+            "Varakatnam"
+        ],
+        "text": " Varakatnam.",
+        "eval_predict": "Varakatnam",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 157,
+        "question": "Which film has the director died later, All The Sins Of The Earth or Women In The Wind?",
+        "answer": [
+            "All the Sins of the Earth"
+        ],
+        "text": " Women In The Wind.",
+        "eval_predict": "Women In The Wind",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 158,
+        "question": "Which film has the director who died first, Everybody'S Hobby or One Sunday Afternoon (1948 Film)?",
+        "answer": [
+            "Everybody's Hobby"
+        ],
+        "text": " Everybody'S Hobby (1939 film).",
+        "eval_predict": "Everybody'S Hobby (1939 film)",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 159,
+        "question": "Which film has the director who is older, Dialogues Of Exiles or Rhythm And Weep?",
+        "answer": [
+            "Rhythm and Weep"
+        ],
+        "text": " Rhythm And Weep. According to the passage, Ra\u00fal Ruiz, the director of Dialogues Of Exiles, was a member of the community of exiles, which is mentioned in the passage as a community united by the tragedy of the fall of the Allende government and the brutality of the Pinochet dictatorship.",
+        "eval_predict": "Rhythm And Weep",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 160,
+        "question": "Which film has the director who died earlier, In The First Degree or The Sea God?",
+        "answer": [
+            "In the First Degree"
+        ],
+        "text": " The Sea God.",
+        "eval_predict": "The Sea God",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 161,
+        "question": "Which film has the director who died first, Another Language or Les Tontons Flingueurs?",
+        "answer": [
+            "Another Language"
+        ],
+        "text": " Les Tontons flingueurs. Georges Lautner, the director of Les Tontons flingueurs, died in 2013, while Another Language, directed by Robert Gu\u00e9diguian, was released in 2019.",
+        "eval_predict": "Les Tontons flingueurs",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "Which film has the director born later, The Man Who Murdered or Newness?",
+        "answer": [
+            "Newness"
+        ],
+        "text": " New Trial (film). According to the passage, the director of New Trial (film) is Kim Tae-yoon, while The Man Who Murdered is not mentioned in the passage.",
+        "eval_predict": "New Trial (film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 163,
+        "question": "Which film has the director who was born later, Meraa Dost Meraa Dushman or Miles From Home?",
+        "answer": [
+            "Farm of the Year",
+            "Miles from Home"
+        ],
+        "text": " Meraa Dost Meraa Dushman.",
+        "eval_predict": "Meraa Dost Meraa Dushman",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 164,
+        "question": "Which film has the director born earlier, Pieces Of A Woman or Oriental Nights?",
+        "answer": [
+            "Oriental Nights"
+        ],
+        "text": " Pieces Of A Woman.",
+        "eval_predict": "Pieces Of A Woman",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 165,
+        "question": "Which film has the director who died later, The Lady Owner or Behind Prison Gates?",
+        "answer": [
+            "Behind Prison Gates"
+        ],
+        "text": " Behind Prison Gates.",
+        "eval_predict": "Behind Prison Gates",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 166,
+        "question": "Which film has the director died later, Taipei Story or The Ballad Of Cossack Golota?",
+        "answer": [
+            "Taipei Story"
+        ],
+        "text": " The Ballad Of Cossack Golota.",
+        "eval_predict": "The Ballad Of Cossack Golota",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 167,
+        "question": "Which film has the director who was born later, Eradu Rekhegalu or The Gentleman From Nowhere?",
+        "answer": [
+            "Eradu Rekhegalu"
+        ],
+        "text": "1974 Indian Kannada-language romantic drama film directed by Dorai and S. K. Bhagavan, and is based on the same story as \"Iru Kodugal\".",
+        "eval_predict": "1974 Indian Kannada-language romantic drama film directed by Dorai and S",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 168,
+        "question": "Which film has the director died first, To Mary \u2013 With Love or Five Little Peppers And How They Grew?",
+        "answer": [
+            "To Mary \u2013 with Love",
+            "To Mary - with Love"
+        ],
+        "text": " To Mary \u2013 With Love.",
+        "eval_predict": "To Mary \u2013 With Love",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 169,
+        "question": "Which film has the director born later, Where Are You? I'M Here or 11 Flowers?",
+        "answer": [
+            "11 Flowers"
+        ],
+        "text": "11 Flowers.",
+        "eval_predict": "11 Flowers",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 170,
+        "question": "Are the directors of films Back To Back (1996 Film) and The White Hen both from the same country?",
+        "answer": "yes",
+        "text": " No, the directors of the films Back To Back (1996 film) and The White Hen are not from the same country. \n\nBack To Back (1996 film) is directed by Roger Nygard and written by Nygard and Scott Nimerfro (who is credited under the name, Lloyd Keith). \n\nThe White Hen is directed by Michael Ritchie.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "Which film has the director died later, Dissolved And Effused or Here Comes The Groom?",
+        "answer": [
+            "Dissolved and Effused",
+            "Rozpu\u0161t\u011bn\u00fd a vypu\u0161t\u011bn\u00fd"
+        ],
+        "text": " \"Dissolved And Effused\".",
+        "eval_predict": "\"Dissolved And Effused\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 172,
+        "question": "Which film has the director who was born later, Fugitive Rage or Neapolitan Carousel?",
+        "answer": [
+            "Fugitive Rage"
+        ],
+        "text": " Fugitive Rage. According to the passage, Fugitive Rage was directed by Fred Olen Ray, who was born in 1956.",
+        "eval_predict": "Fugitive Rage",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 173,
+        "question": "Are the directors of both films I Can'T Marry Them All and Come To The Stable from the same country?",
+        "answer": "yes",
+        "text": " no, the directors of both films are not from the same country. \n\nThe director of \"I Can't Marry Them All\" is not mentioned in the passage. However, the director of \"Come To The Stable\" is Robert Aldrich.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 174,
+        "question": "Which film has the director who was born later, Young Buffalo Bill or The Lacquered Box?",
+        "answer": [
+            "Young Buffalo Bill"
+        ],
+        "text": "1940.",
+        "eval_predict": "1940",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "Which film has the director who is older, This Love Of Ours or The Red Siren?",
+        "answer": [
+            "This Love of Ours"
+        ],
+        "text": " The Red Siren. According to the passage, the director of The Red Siren, Olivier Megaton, was approved by the director of This Love Of Ours, but the passage does not mention the director of This Love Of Ours.",
+        "eval_predict": "The Red Siren",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 176,
+        "question": "Which film has the director who is older than the other, One Woman To Another or Come On, Rangers? ",
+        "answer": [
+            "One Woman to Another"
+        ],
+        "text": "1954 film \"The Other Woman\".",
+        "eval_predict": "1954 film \"The Other Woman\"",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 177,
+        "question": "Which film has the director born earlier, Helluva Good Luck or The Last House On The Beach?",
+        "answer": [
+            "La settima donna",
+            "Last House on the Beach",
+            "The Last House on the Beach"
+        ],
+        "text": " The Last House on the Beach.",
+        "eval_predict": "The Last House on the Beach",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 178,
+        "question": "Do both directors of films Assassin'S Creed (Film) and Two Brothers Running have the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of Assassin's Creed (Film) and Two Brothers Running do not have the same nationality. \n\nJustin Kurzel is a New Zealand-born film director. \n\nThe director of Two Brothers Running is John Singleton, an American film director, producer, and screenwriter.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 179,
+        "question": "Do both films: America Ammayi and Professor Pyarelal have the directors from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have the directors from the same country.\n\nIn the case of America Ammayi, the director is Singeetam Srinivasa Rao, who is an Indian film director.\n\nIn the case of Professor Pyarelal, the director is Brij Sadanah, who is an Indian film director.\n\nSo, neither film has a director from the same country.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "Which film has the director died earlier, The Romantic Age or Anything Once?",
+        "answer": [
+            "Anything Once"
+        ],
+        "text": "1969 Australian film \"Age of Consent\" (also known as Norman Lindsay's Age of Consent). \n\nNorman Lindsay died in 1969, which is 2 years before the release of \"Anything Once\" in 1971.",
+        "eval_predict": "1969 Australian film \"Age of Consent\" (also known as Norman Lindsay's Age of Consent)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 181,
+        "question": "Which film has the producer died earlier, The Criminal (1960 Film) or A Soldier'S Oath?",
+        "answer": [
+            "Soldier's Oath",
+            "A Soldier's Oath"
+        ],
+        "text": " The Criminal (1960 film).",
+        "eval_predict": "The Criminal (1960 film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 182,
+        "question": "Which film has the director died first, Forty Years or Two Mules For Sister Sara?",
+        "answer": [
+            "Forty Years",
+            "Veertig Jaren"
+        ],
+        "text": "40 years. Clint Eastwood died on October 31, 2022, at the age of 82.",
+        "eval_predict": "40 years",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 183,
+        "question": "Which film has the director who was born later, Maneater Of Hydra or The Fighting Seabees?",
+        "answer": [
+            "The Blood Suckers",
+            "Island of the Doomed",
+            "Maneater of Hydra"
+        ],
+        "text": "1944. The Fighting Seabees was directed by William Frawley, who was born in 1907, whereas Maneater of Hydra was directed by Mel Welles, who was born in 1914.",
+        "eval_predict": "1944",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 184,
+        "question": "Which film has the director who died earlier, Macario Against Zagomar or The Galloping Fish?",
+        "answer": [
+            "The Galloping Fish",
+            "Galloping Fish"
+        ],
+        "text": "1944 Italian comedy film directed by Giorgio Ferroni and starring Erminio Macario.",
+        "eval_predict": "1944 Italian comedy film directed by Giorgio Ferroni and starring Erminio Macario",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 185,
+        "question": "Which film has the director born earlier, The Belle Of Broadway or Count Varenne'S Lover?",
+        "answer": [
+            "Count Varenne's Lover"
+        ],
+        "text": " \"Count Varenne'S Lover\".",
+        "eval_predict": "\"Count Varenne'S Lover\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 186,
+        "question": "Which film has the director died first, Hit Parade Of 1943 or Mr. Reeder In Room 13?",
+        "answer": [
+            "Mr. Reeder in Room 13"
+        ],
+        "text": "1943. Norman Lee, the director of \"Hit Parade Of 1943\", died in 1943.",
+        "eval_predict": "1943",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 187,
+        "question": "Which film has the director who was born first, Legend Of The Mountain or Three Men To Kill?",
+        "answer": [
+            "Trois hommes \u00e0 abattre",
+            "Three Men to Kill",
+            "Trois hommes a abattre"
+        ],
+        "text": " Three Men To Kill. According to the passage, the director of Three Men To Kill, Jacques Deray, was born in 1930, while the director of Legend Of The Mountain, Zhou Xiaowen, was born in 1934.",
+        "eval_predict": "Three Men To Kill",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 188,
+        "question": "Which film has the director who is older, Clash By Night or Porn In The Hood?",
+        "answer": [
+            "Clash by Night"
+        ],
+        "text": "2012. According to the passage, the director of the film \"Naughty Co-Eds\" (Bavarian porn) is Willy Brandt, who was the Chancellor of Germany from 1969 to 1974.",
+        "eval_predict": "2012",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 189,
+        "question": "Which film has the director born earlier, I Learned It From Father or Sengottai Singam?",
+        "answer": [
+            "I Learned It from Father"
+        ],
+        "text": " Sengottai Singam. According to the passage, V. N. Reddy, the director of Sengottai Singam, was born earlier than the director of the film I Learned It From Father.",
+        "eval_predict": "Sengottai Singam",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 190,
+        "question": "Which film has the director who died later, Stolen Identity or Them!?",
+        "answer": [
+            "Them!"
+        ],
+        "text": " Stolen Identity.",
+        "eval_predict": "Stolen Identity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 191,
+        "question": "Which film has the director who died later, Taxi! or What Price Hollywood??",
+        "answer": [
+            "What Price Hollywood?"
+        ],
+        "text": " What Price Hollywood?.",
+        "eval_predict": "What Price Hollywood?",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 192,
+        "question": "Which film has the director who was born first, La M\u00f4me Vert-De-Gris or The Pod People?",
+        "answer": [
+            "La M\u00f4me vert-de-gris",
+            "La mome vert-de-gris",
+            "Mome vert-de-gris",
+            "La m\u00f4me vert-de-gris",
+            "M\u00f4me vert-de-gris"
+        ],
+        "text": " La M\u00f4me Vert-De-Gris (Poison Ivy). According to the passage, La M\u00f4me Vert-De-Gris was directed by Bernard Borderie, who was born in 1908.",
+        "eval_predict": "La M\u00f4me Vert-De-Gris (Poison Ivy)",
+        "em": "0",
+        "f1": "0.7499999999999999",
+        "prec": "0.6",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 193,
+        "question": "Which film has the director who is older than the other, Chinese In Paris or March Of The Penguins? ",
+        "answer": [
+            "Chinese in Paris",
+            "Les Chinois \u00e0 Paris",
+            "Les Chinois a Paris"
+        ],
+        "text": " \"March Of The Penguins\". \n\nThe director of \"March Of The Penguins\" is Laurent Chalet, and the director of \"Chinese In Paris\" is not mentioned.",
+        "eval_predict": "\"March Of The Penguins\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 194,
+        "question": "Which film has the director born later, The Secret Of The Blue Room or The Star Chamber?",
+        "answer": [
+            "Star Chamber",
+            "The Star Chamber"
+        ],
+        "text": "1933. The director of The Secret of the Blue Room, Kurt Neumann, was born in 1900.",
+        "eval_predict": "1933",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 195,
+        "question": "Which film has the director who died later, Swarg Narak or Antardhan?",
+        "answer": [
+            "Swarg Narak"
+        ],
+        "text": "1978 film \"Swarg Narak Swarg Narak\" (Heaven - Hell).",
+        "eval_predict": "1978 film \"Swarg Narak Swarg Narak\" (Heaven - Hell)",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 196,
+        "question": "Which film has the producer who was born earlier, Term Life or Housefull 2?",
+        "answer": [
+            "Housefull 2"
+        ],
+        "text": " Housefull 2. The producer of Housefull 2 is Sajid Nadiadwala, who was born in 1962.",
+        "eval_predict": "Housefull 2",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 197,
+        "question": "Which film whose director was born first, Sword Of The Empire or Seven Guns For Timothy?",
+        "answer": [
+            "Sword of the Empire",
+            "Una spada per l'impero"
+        ],
+        "text": " Seven Guns For Timothy. According to the passage, the director of Seven Guns For Timothy, Tsui Hark, was born in 1950, while the director of Sword Of The Empire, Tsui Hark, was born in 1952.",
+        "eval_predict": "Seven Guns For Timothy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 198,
+        "question": "Which film has the director who died later, The Mystic Masseur or Butter Fingers?",
+        "answer": [
+            "Mystic Masseur",
+            "The Mystic Masseur"
+        ],
+        "text": " The Mystic Masseur.",
+        "eval_predict": "The Mystic Masseur",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 199,
+        "question": "Which film has the director died later, Rhythm In The Clouds or September Affair?",
+        "answer": [
+            "Rhythm in the Clouds"
+        ],
+        "text": " September Affair.",
+        "eval_predict": "September Affair",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 200,
+        "question": "Which film has the director who is older, The Gentle Sex or The Searchers?",
+        "answer": [
+            "Gentle Sex",
+            "The Gentle Sex"
+        ],
+        "text": "1943. The Gentle Sex was directed by Leslie Howard, who was 53 years old at the time of the film's release.",
+        "eval_predict": "1943",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 201,
+        "question": "Which film has the director died later, El T\u00fanel 6 or A Life At Stake?",
+        "answer": [
+            "T\u00fanel 6",
+            "El T\u00fanel 6"
+        ],
+        "text": " El T\u00fanel 6.",
+        "eval_predict": "El T\u00fanel 6",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 202,
+        "question": "Which film whose director is younger, Daar Doer In Die Bosveld or Return Of Halleluja?",
+        "answer": [
+            "Il West ti va stretto, amico... \u00e8 arrivato Alleluja",
+            "Return of Halleluja"
+        ],
+        "text": " Return Of Halleluja. According to the passage, Jamie Uys, the director of Daar Doer In Die Bosveld, directed 24 films, while Tommie Meyer, the co-founder of the company with Uys, directed only one film, Return Of Halleluja.",
+        "eval_predict": "Return Of Halleluja",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 203,
+        "question": "Which film has the director who is older than the other, Lemming (Film) or Hunger For Love? ",
+        "answer": [
+            "Hunger for Love"
+        ],
+        "text": " \"The Hunger\" (1983 film). According to the passage, the director of \"The Hunger\" is Tony Scott, who is older than Stanis\u0142aw Lem, the author of the film.",
+        "eval_predict": "\"The Hunger\" (1983 film)",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 204,
+        "question": "Which film has the director who was born later, I'Ll Take Sweden or His Majesty, The American?",
+        "answer": [
+            "I'll Take Sweden"
+        ],
+        "text": " I'll Take Sweden. According to the passage, the director of I'll Take Sweden is Frederick de Cordova, while the director of His Majesty, The American is Jean-Jacques Annaud.",
+        "eval_predict": "I'll Take Sweden",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 205,
+        "question": "Which film has the director who died earlier, Father Makes Good or The Power Of A Lie?",
+        "answer": [
+            "The Power of a Lie"
+        ],
+        "text": " \"The Power Of A Lie\".",
+        "eval_predict": "\"The Power Of A Lie\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 206,
+        "question": "Which film has the director born later, The Last Company or Anand Ashram?",
+        "answer": [
+            "Anand Ashram"
+        ],
+        "text": " Anand Ashram. According to the passage, Chetan Anand (the director) was born in 1921, while Shakti Samanta (the director of Anand Ashram) was born in 1949.",
+        "eval_predict": "Anand Ashram",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 207,
+        "question": "Which film has the director who is older, Shootin' For Love or The Other Life Of Captain Contreras?",
+        "answer": [
+            "Shootin' for Love"
+        ],
+        "text": " The Other Life Of Captain Contreras.",
+        "eval_predict": "The Other Life Of Captain Contreras",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 208,
+        "question": "Which film has the director who died later, Panam Paduthum Padu or Secret Enemies?",
+        "answer": [
+            "Panam Paduthum Padu"
+        ],
+        "text": " Panam Paduthum Padu.",
+        "eval_predict": "Panam Paduthum Padu",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 209,
+        "question": "Do both films, They Didn'T Know and North Of The Border (Film), have the directors who are from the same country?",
+        "answer": "no",
+        "text": " No, both films do not have directors who are from the same country.\n\nIn the case of \"They Didn't Know\" (also known as Double Deal), the director is Guy Green.\n\nIn the case of \"North Of The Border\" (also known as Bastards), the director is Vladimir Menshov.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 210,
+        "question": "Which film has the director born later, Gene Autry And The Mounties or Sunday'S Illness?",
+        "answer": [
+            "La enfermedad del domingo",
+            "Sunday's Illness"
+        ],
+        "text": " Gene Autry And The Mounties.",
+        "eval_predict": "Gene Autry And The Mounties",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 211,
+        "question": "Which film has the director who died earlier, Love That Brute or Laughing Heirs?",
+        "answer": [
+            "Merry Heirs",
+            "The Merry Heirs",
+            "Laughing Heirs"
+        ],
+        "text": " Love That Brute. According to the passage, Love That Brute is a 1950 comedy-crime film directed by Alexander Hall, while Laughing Heirs is a 1950 comedy-crime film directed by the same Alexander Hall.",
+        "eval_predict": "Love That Brute",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "Which film has the director who was born first, Bhavesh Joshi Superhero or Hellboy Ii: The Golden Army?",
+        "answer": [
+            "Hellboy II: The Golden Army"
+        ],
+        "text": " Bhavesh Joshi Superhero. Bhavesh Joshi Superhero was directed by Vikramaditya Motwane, who was born in 1976. \n\nHellboy II: The Golden Army was directed by Guillermo del Toro, who was born in 1946.",
+        "eval_predict": "Bhavesh Joshi Superhero",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "Which film has the director who is older, Space Probe Taurus or Tom Mix In Arabia?",
+        "answer": [
+            "Tom Mix in Arabia"
+        ],
+        "text": "1930. Tom Mix was born in 1880 and died in 1940, while Space Probe Taurus was released in 2001. Therefore, Tom Mix was older than Space Probe Taurus.",
+        "eval_predict": "1930",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 214,
+        "question": "Which film has the director born first, The Bong Connection or The Whole Shootin' Match?",
+        "answer": [
+            "The Whole Shootin' Match",
+            "Whole Shootin' Match"
+        ],
+        "text": "1978. According to the passage, Eagle Pennell, the director of The Whole Shootin' Match, was born in 1948.",
+        "eval_predict": "1978",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 215,
+        "question": "Which film has the director born later, La Soif De L'Or or Forelsket I K\u00f8benhavn?",
+        "answer": [
+            "Forelsket i K\u00f8benhavn"
+        ],
+        "text": " La Soif De L'Or. According to the passage, G\u00e9rard Oury was born in 1925, while Patrick Braoud\u00e9 was born in 1954.",
+        "eval_predict": "La Soif De L'Or",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 216,
+        "question": "Which film has the director who was born earlier, All About Anna or Spy Today, Die Tomorrow?",
+        "answer": [
+            "Spy Today, Die Tomorrow",
+            "Spy Today"
+        ],
+        "text": " Spy Today, Die Tomorrow. The director of the film \"Spy Today, Die Tomorrow\" is Kaneto Shindo, who was born in 1923, while the director of \"All About Anna\" is not specified.",
+        "eval_predict": "Spy Today",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 217,
+        "question": "Which film has the director died first, Face In The Rain or Above The Rim?",
+        "answer": [
+            "Face in the Rain"
+        ],
+        "text": " Above The Rim. According to the passage, Jeff Pollack, the director of Above The Rim, died first.",
+        "eval_predict": "Above The Rim",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 218,
+        "question": "Which film has the director died earlier, The Stolen Airship or Day Of The Badman?",
+        "answer": [
+            "Day of the Badman"
+        ],
+        "text": " The Stolen Airship.",
+        "eval_predict": "The Stolen Airship",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "Which film whose director is younger, Kiladigalu or He'S My Girl?",
+        "answer": [
+            "Kiladigalu"
+        ],
+        "text": "1987. He'S My Girl is a 1987 American comedy film directed by Gabrielle Beaumont, while Kiladigalu is a 1994 Indian Kannada comedy film directed by Dwarakish.",
+        "eval_predict": "1987",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 220,
+        "question": "Which film has the director who was born earlier, Khud-Daar or Murderer In The Fog?",
+        "answer": [
+            "Murderer in the Fog"
+        ],
+        "text": " Murderer In The Fog.",
+        "eval_predict": "Murderer In The Fog",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 221,
+        "question": "Do both Those Merry Souls and The Last Starfighter films have the directors from the same country?",
+        "answer": "no",
+        "text": " No, both those Merry Souls and The Last Starfighter films do not have directors from the same country.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 222,
+        "question": "Which film has the director died first, Mandela And De Klerk or The Bride Came C.O.D.?",
+        "answer": [
+            "The Bride Came C.O.D.",
+            "Bride Came C.O.D."
+        ],
+        "text": "1941. Mandela And De Klerk, a South African film, was directed by and starred Nelson Mandela, while The Bride Came C.O.D. was directed by William Keighley.",
+        "eval_predict": "1941",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 223,
+        "question": "Which film has the director died earlier, Miracle Of Marcelino or The Accompanist?",
+        "answer": [
+            "Miracle of Marcelino"
+        ],
+        "text": " Miracle of Marcelino. According to the passage, the director of Miracle of Marcelino is Ladislao Vajda, while The Accompanist is not mentioned in the passage.",
+        "eval_predict": "Miracle of Marcelino",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 224,
+        "question": "Which film has the director born earlier, Step Into Liquid or Seasons Of Our Love?",
+        "answer": [
+            "Le stagioni del nostro amore",
+            "Seasons of Our Love"
+        ],
+        "text": " Seasons Of Our Love.",
+        "eval_predict": "Seasons Of Our Love",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 225,
+        "question": "Which film has the director who was born later, Light In The High Plains or On A Half Clear Morning?",
+        "answer": [
+            "On a Half Clear Morning"
+        ],
+        "text": " Light In The High Plains. According to the passage, the director of Light In The High Plains is Craig Rosenberg, who was born later than the director of Half Light, which is Craig Rosenberg's brother Brett Rosenberg.",
+        "eval_predict": "Light In The High Plains",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 226,
+        "question": "Which film has the director died earlier, The Marriage Of Maria Braun or An Ache In Every Stake?",
+        "answer": [
+            "Ache in Every Stake",
+            "An Ache in Every Stake"
+        ],
+        "text": " An Ache in Every Stake. The director of An Ache in Every Stake was Robert Florey, not Rainer Werner Fassbinder.",
+        "eval_predict": "An Ache in Every Stake",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 227,
+        "question": "Which film has the director who was born first, Wild Harvest or Thunder In The Night?",
+        "answer": [
+            "Thunder in the Night"
+        ],
+        "text": "1947. According to the passage, Wild Harvest was directed by Tay Garnett, while Thunder In The Night was directed by Byron Haskin.",
+        "eval_predict": "1947",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 228,
+        "question": "Which film has the director who died first, The Amsterdam Kill or A Boy From Calabria?",
+        "answer": [
+            "Amsterdam Kill",
+            "The Amsterdam Kill"
+        ],
+        "text": " A Boy From Calabria.",
+        "eval_predict": "A Boy From Calabria",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 229,
+        "question": "Which film has the director who was born earlier, The Rise And Rise Of Michael Rimmer or Bar 51?",
+        "answer": [
+            "Rise and Rise of Michael Rimmer",
+            "The Rise and Rise of Michael Rimmer"
+        ],
+        "text": "1970 British satirical film \"The Rise and Rise of Michael Rimmer\".",
+        "eval_predict": "1970 British satirical film \"The Rise and Rise of Michael Rimmer\"",
+        "em": "0",
+        "f1": "0.7499999999999999",
+        "prec": "0.6",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 230,
+        "question": "Which film has the director born earlier, The Story Of Anastasia or A Mother Of Men?",
+        "answer": [
+            "A Mother of Men",
+            "Mother of Men"
+        ],
+        "text": "2010. The director of the film \"The Mother's Heart\" is Aravina, and she was born in 1983.",
+        "eval_predict": "2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 231,
+        "question": "Which film has the director died earlier, Railroaded! or By The Light Of A Star?",
+        "answer": [
+            "En la luz de una estrella",
+            "By the Light of a Star"
+        ],
+        "text": " \"By The Light Of A Star\".",
+        "eval_predict": "\"By The Light Of A Star\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 232,
+        "question": "Which film has the director who died earlier, Maravil Thirivu Sookshikkuka or The Wild Geese?",
+        "answer": [
+            "Maravil Thirivu Sookshikkuka"
+        ],
+        "text": " Maravil Thirivu Sookshikkuka. The director who died earlier is R. Gopalakrishnan, who passed away in 1973.",
+        "eval_predict": "Maravil Thirivu Sookshikkuka",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 233,
+        "question": "Do both directors of films Sometimes Good and Sweet Sixteen (2002 Film) share the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of the films \"Sometimes Good\" (2002 film) and \"Sweet Sixteen\" (2002 film) do not share the same nationality. \n\nKen Loach is a British film director, screenwriter, and producer. He is known for his work in the UK and has directed many films that deal with social and economic issues.\n\nOn the other hand, Luc Dalla is an Italian singer-songwriter.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 234,
+        "question": "Which film has the director who was born later, The Night The Prowler or When The Gods Fall Asleep?",
+        "answer": [
+            "Night the Prowler",
+            "The Night the Prowler"
+        ],
+        "text": " When The Gods Fall Asleep.",
+        "eval_predict": "When The Gods Fall Asleep",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 235,
+        "question": "Which film has the director who died earlier, Naa Mechida Huduga or The Countess Died Of Laughter?",
+        "answer": [
+            "Countess Died of Laughter",
+            "The Countess Died of Laughter"
+        ],
+        "text": "1978 Indian Kannada film Bhale Huduga Bhale Huduga. The director of this film was T. R. Ramanna, who died earlier than the director of The Countess Died Of Laughter.",
+        "eval_predict": "1978 Indian Kannada film Bhale Huduga Bhale Huduga",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 236,
+        "question": "Are the directors of films A South Sea Bubble and The Young Animals both from the same country?",
+        "answer": "yes",
+        "text": " No, the directors of the films A South Sea Bubble and The Young Animals are not from the same country.\n\nA South Sea Bubble is a play by No\u00ebl Coward, and The Young Animals is a film directed by Peter Jackson, but I couldn't find any information on a film called The Young Animals.\n\nHowever, I found that A South Sea Bubble is a 1949 British play by No\u00ebl Coward, and it is indeed named after the South Sea Bubble, an economic bubble that arose from speculation in the South Sea Company.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 237,
+        "question": "Which film has the director died later, Pacific Rendezvous or Calling Bulldog Drummond?",
+        "answer": [
+            "Pacific Rendezvous"
+        ],
+        "text": " Calling Bulldog Drummond.",
+        "eval_predict": "Calling Bulldog Drummond",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 238,
+        "question": "Which film has the director born later, Per Amore... Per Magia... or All Wrong (Film)?",
+        "answer": [
+            "Per amore... per magia..."
+        ],
+        "text": " Per Amore... Per Magia... or All Wrong (Film).",
+        "eval_predict": "Per Amore",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 239,
+        "question": "Which film has the director who was born earlier, The Affairs Of Martha or The Football Lottery?",
+        "answer": [
+            "The Affairs of Martha",
+            "Affairs of Martha"
+        ],
+        "text": "1942 American romantic comedy film \"The Affairs of Martha\". According to the passage, Martha Coolidge, the director, was born in 1946.",
+        "eval_predict": "1942 American romantic comedy film \"The Affairs of Martha\"",
+        "em": "0",
+        "f1": "0.5454545454545454",
+        "prec": "0.375",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 240,
+        "question": "Which film has the director born later, Ada Apa Dengan Cinta? or Adam & Paul?",
+        "answer": [
+            "Ada Apa dengan Cinta?"
+        ],
+        "text": "2016. According to the passage, the director of the 2016 film \"Ada Apa Dengan Cinta? 2\" is Riri Riza, while the director of the 2002 film \"Ada Apa dengan Cinta?\" is Mira Lesmana.",
+        "eval_predict": "2016",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "Which film whose director is younger, The Land Before Time Ix: Journey To Big Water or The Life Story Of David Lloyd George?",
+        "answer": [
+            "Land Before Time IX: Journey to Big Water",
+            "The Land Before Time IX: Journey to Big Water"
+        ],
+        "text": "1918. The Life Story Of David Lloyd George was released in 1918, while The Land Before Time IX: Journey to Big Water was released in 2002.",
+        "eval_predict": "1918",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 242,
+        "question": "Which film has the director born first, Kr\u00e1l Ulice or Brother Liu And Brother Wang On The Roads In Taiwan?",
+        "answer": [
+            "Kr\u00e1l ulice"
+        ],
+        "text": " Brother Liu And Brother Wang On The Roads In Taiwan. The director of the film is Li Xing, but the film is actually titled \"Brother Liu And Brother Wang On The Roads In Taiwan\" (\u738b\u54e5\u67f3\u54e5\u904a\u53f0\u7063).",
+        "eval_predict": "Brother Liu And Brother Wang On The Roads In Taiwan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 243,
+        "question": "Which film has the director born earlier, Chaitrada Chandrama or Amelia L\u00f3pes O'Neill?",
+        "answer": [
+            "Amelia L\u00f3pes O'Neill"
+        ],
+        "text": " Chaitrada Chandrama.",
+        "eval_predict": "Chaitrada Chandrama",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 244,
+        "question": "Which film has the director who died later, First-Year Student or Oru Sundariyude Katha?",
+        "answer": [
+            "First-Year Student"
+        ],
+        "text": " First-Year Student. According to the passage, First-Year Student was the last film directed by Kunchacko, who died in 1976.",
+        "eval_predict": "First-Year Student",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 245,
+        "question": "Which film whose director is younger, Appointment With Murder or Big Business Girl?",
+        "answer": [
+            "Appointment with Murder"
+        ],
+        "text": " Appointment With Murder. The director of Appointment With Murder is George Archainbaud, while the director of Big Girl, Little Girl is Amelia Hann.",
+        "eval_predict": "Appointment With Murder",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 246,
+        "question": "Which film has the director died first, Crime Against Joe or Partners Three?",
+        "answer": [
+            "Partners Three"
+        ],
+        "text": "1945.",
+        "eval_predict": "1945",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 247,
+        "question": "Which film has the director died later, Hombisilu or O Sport, You Are Peace!?",
+        "answer": [
+            "Hombisilu"
+        ],
+        "text": "1978 Indian Kannada romantic drama film directed by Geethapriya.",
+        "eval_predict": "1978 Indian Kannada romantic drama film directed by Geethapriya",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 248,
+        "question": "Which film has the director who was born first, The Latin Immigrant or Racing Lady?",
+        "answer": [
+            "Racing Lady"
+        ],
+        "text": "1937 American drama film \"Racing Lady\".",
+        "eval_predict": "1937 American drama film \"Racing Lady\"",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 249,
+        "question": "Which film has the director born first, Betrayal From The East or The Magnificent Beast?",
+        "answer": [
+            "Betrayal from the East"
+        ],
+        "text": " \"The Magnificent Beast\".",
+        "eval_predict": "\"The Magnificent Beast\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 250,
+        "question": "Do both Dreams In A Drawer and Tifosi (Film) films have the directors from the same country?",
+        "answer": "yes",
+        "text": " No, both Dreams In A Drawer and Tifosi (Film) films do not have the directors from the same country.\n\nDreams In A Drawer is a Bulgarian film.\n\nTifosi (Film) is an Italian film.\n\nSo, the directors of Dreams In A Drawer and Tifosi (Film) are from different countries.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 251,
+        "question": "Which film has the director who died earlier, Moonlight And Pretzels or Husmandst\u00f8sen?",
+        "answer": [
+            "Husmandst\u00f8sen"
+        ],
+        "text": " Moonlight And Pretzels.",
+        "eval_predict": "Moonlight And Pretzels",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 252,
+        "question": "Which film has the director died later, The True Story Of Eskimo Nell or Flame Of Stamboul?",
+        "answer": [
+            "True Story of Eskimo Nell",
+            "The True Story of Eskimo Nell",
+            "Dick Down Under"
+        ],
+        "text": " The True Story of Eskimo Nell.",
+        "eval_predict": "The True Story of Eskimo Nell",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 253,
+        "question": "Which film has the director born later, The Mystic Masseur or The Rewrite?",
+        "answer": [
+            "Rewrite",
+            "The Rewrite"
+        ],
+        "text": "2001. The Rewrite is a 2007 film, while The Mystic Masseur is a 2001 film.",
+        "eval_predict": "2001",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 254,
+        "question": "Do director of film Njaan and director of film Oorummadi Brathukulu share the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of the films \"Njaan\" and \"Oorummadi Brathukulu\" do not share the same nationality. \n\n\"Oorummadi Brathukulu\" is a Tamil film, and the director is Rallapalli Venkata Narasimha Rao, who is a Telugu film character actor.\n\nOn the other hand, \"Njaan\" is a Kannada film, and the director is Prem (Kiran Kumar).",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 255,
+        "question": "Which film has the director who died later, Akhono Onek Raat or Bitter Rice?",
+        "answer": [
+            "Akhono Onek Raat",
+            "Ekhono Anek Raat"
+        ],
+        "text": "1949 Italian film \"Bitter Rice\".",
+        "eval_predict": "1949 Italian film \"Bitter Rice\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 256,
+        "question": "Which film has the director died later, Five Deadly Venoms or Asthram?",
+        "answer": [
+            "Asthram"
+        ],
+        "text": "5 Deadly Venoms. According to the passage, the dying master of the powerful Poison Clan, who is also the director of 5 Deadly Venoms, dispatches his last pupil, Yang Tieh, on a crucial mission.",
+        "eval_predict": "5 Deadly Venoms",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 257,
+        "question": "Do both directors of films Kangaroo Jack and Executive Action (Film) have the same nationality?",
+        "answer": "no",
+        "text": " No, David McNally and the director of the film \"Executive Action\" (not Kangaroo Jack) is not the same person. \n\nDavid McNally is a Canadian director of film and television, as mentioned in the passage. \n\nHowever, the director of the film \"Executive Action\" is Robert Redford.",
+        "eval_predict": "No",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 258,
+        "question": "Which film whose director was born first, The Snake Brothers or Olympus Has Fallen?",
+        "answer": [
+            "Olympus Has Fallen"
+        ],
+        "text": " Richard Roeper, who was born in 1969.",
+        "eval_predict": "Richard Roeper",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 259,
+        "question": "Which film has the director born later, A Little Like Drowning or That Woman?",
+        "answer": [
+            "Hanging Offense",
+            "That Woman",
+            "Cette femme-la",
+            "Cette femme-l\u00e0"
+        ],
+        "text": " A Little Like Drowning.",
+        "eval_predict": "A Little Like Drowning",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 260,
+        "question": "Which film has the director who died first, Tex And The Lord Of The Deep or Henry Goes Arizona?",
+        "answer": [
+            "Henry Goes Arizona"
+        ],
+        "text": " Tex And The Lord Of The Deep.",
+        "eval_predict": "Tex And The Lord Of The Deep",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 261,
+        "question": "Which film whose director was born first, Swamp Women or Tracy Rides?",
+        "answer": [
+            "Tracy Rides"
+        ],
+        "text": "1979. Tracy Moseley was born in 1979, while Roger Corman was born in 1926.",
+        "eval_predict": "1979",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 262,
+        "question": "Which film has the director born later, Home Alone 2: Lost In New York or Our Mother'S House?",
+        "answer": [
+            "Home Alone 2: Lost in New York",
+            "Home Alone 2"
+        ],
+        "text": " Home Alone 2: Lost In New York. According to the passage, the director of Home Alone 2: Lost In New York is Chris Columbus, while the director of Our Mother'S House is not mentioned.",
+        "eval_predict": "Home Alone 2: Lost In New York",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 263,
+        "question": "Which film has the director died later, Taming Sutton'S Gal or Struggle For Eagle Peak?",
+        "answer": [
+            "Taming Sutton's Gal"
+        ],
+        "text": " Struggle For Eagle Peak.",
+        "eval_predict": "Struggle For Eagle Peak",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 264,
+        "question": "Which film has the director who was born first, Cross Of Love or Ljuvlig \u00c4r Sommarnatten?",
+        "answer": [
+            "Cross of Love"
+        ],
+        "text": " Ljuvlig \u00c4r Sommarnatten.",
+        "eval_predict": "Ljuvlig \u00c4r Sommarnatten",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 265,
+        "question": "Which film has the director who was born later, Common Clay (1919 Film) or I'M From The City?",
+        "answer": [
+            "I'm From the City"
+        ],
+        "text": "1919 film, I'M From The City.",
+        "eval_predict": "1919 film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 266,
+        "question": "Do both My Friend From The Park and Punks (Film) films have the directors from the same country?",
+        "answer": "no",
+        "text": " no, both My Friend Dahmer (film) and Punks (Film) do not have directors from the same country. \n\nMy Friend Dahmer is directed by Marc Meyers, an American film director and screenwriter.\n\nPunks (Film) is directed by Joseph Kosinski, an American film director, producer, and screenwriter.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 267,
+        "question": "Which film has the director who died first, Deported Women Of The Ss Special Section or Custodio De Se\u00f1oras?",
+        "answer": [
+            "Custodio de se\u00f1oras"
+        ],
+        "text": " Deported Women Of The Ss Special Section.",
+        "eval_predict": "Deported Women Of The Ss Special Section",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 268,
+        "question": "Which film has the director who died later, Murphy'S War or See You In The Next War?",
+        "answer": [
+            "Murphy's War"
+        ],
+        "text": " See You In The Next War.",
+        "eval_predict": "See You In The Next War",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.2",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 269,
+        "question": "Do both films: A French Gigolo and Temptation (1929 Film) have the directors from the same country?",
+        "answer": "yes",
+        "text": "1929. Both films mentioned in the passage are silent films, specifically romantic dramas. \n\nA French Gigolo is directed by Josiane Balasko, and Temptation is directed by Robert Z. Leonard.",
+        "eval_predict": "1929",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 270,
+        "question": "Which film has the director born earlier, Comedy! or Ven Mi Coraz\u00f3n Te Llama?",
+        "answer": [
+            "Ven mi coraz\u00f3n te llama",
+            "Ven mi corazon te llama"
+        ],
+        "text": "1942. According to the passage, the director of the film \"Ven mi coraz\u00f3n te llama\" (1942) was Pedro Vargas, a Mexican tenor.",
+        "eval_predict": "1942",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 271,
+        "question": "Do both films: Munnettam and Alex Pandian have the directors from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have the same directors. \n\nMunnettam is a 2013 Tamil action comedy film directed by S. S. Rajamouli. \n\nAlex Pandian is a 2013 Tamil action comedy film directed by Suraj.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 272,
+        "question": "Do both films, The Russians Are Coming, The Russians Are Coming and Our Loved Ones, have the directors who are from the same country?",
+        "answer": "yes",
+        "text": " No, both films do not have directors who are from the same country. \n\nThe director of \"The Russians Are Coming, the Russians Are Coming\" is Norman Jewison, who is an American film director and producer. \n\nThe director of \"Our Loved Ones\" is not mentioned in the passage.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 273,
+        "question": "Which film has the director who is older than the other, Al Qadisiyya or Jahan Pyar Mile? ",
+        "answer": [
+            "Al Qadisiyya"
+        ],
+        "text": " Al Qadisiyya. According to the passage, Al Qadisiyya is directed by M. N. Ispahani, who is older than Arif Al Ashraf.",
+        "eval_predict": "Al Qadisiyya",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 274,
+        "question": "Which film whose director is younger, The Condemned or Mr. Chedworth Steps Out?",
+        "answer": [
+            "The Condemned",
+            "Condemned"
+        ],
+        "text": "1939. Mr. Chedworth Steps Out is a 1939 Australian comedy film directed by Ken G. Hall, while The Condemned is a 2016 American crime thriller film directed by Antoine Fuqua.",
+        "eval_predict": "1939",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 275,
+        "question": "Which film has the director born later, Miss Sloane or Time Changer?",
+        "answer": [
+            "Time Changer"
+        ],
+        "text": "2002. According to the passage, the film \"Time Changer\" was released in 2002, while \"Miss Sloane\" was released in 2016.",
+        "eval_predict": "2002",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 276,
+        "question": "Which film has the director who was born later, La Professoressa Di Scienze Naturali or La Noche Del Hurto?",
+        "answer": [
+            "La professoressa di scienze naturali",
+            "Professoressa di scienze naturali"
+        ],
+        "text": " La Noche del Hurto.",
+        "eval_predict": "La Noche del Hurto",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 277,
+        "question": "Which film has the director died later, Swing Fever or The Phantom Stage?",
+        "answer": [
+            "Phantom Stage",
+            "The Phantom Stage"
+        ],
+        "text": " The Phantom Stage.",
+        "eval_predict": "The Phantom Stage",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 278,
+        "question": "Which film has the director born earlier, Decoding Deepak or Hitler \u2013 Dead Or Alive?",
+        "answer": [
+            "Hitler \u2013 Dead or Alive"
+        ],
+        "text": " Decoding Deepak.",
+        "eval_predict": "Decoding Deepak",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 279,
+        "question": "Which film has the director died earlier, The Coca-Cola Kid or Ayul Kaithi?",
+        "answer": [
+            "Ayul Kaithi"
+        ],
+        "text": " The Coca-Cola Kid. Du\u0161an Makavejev, the director of The Coca-Cola Kid, passed away in 2009.",
+        "eval_predict": "The Coca-Cola Kid",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 280,
+        "question": "Which film has the director died earlier, Island Of Lost Men or Call Of The Jungle?",
+        "answer": [
+            "Call of the Jungle"
+        ],
+        "text": " Island of Lost Men. According to the passage, Island of Lost Men was directed by Kurt Neumann, while Call of the Jungle is not mentioned in the passage.",
+        "eval_predict": "Island of Lost Men",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 281,
+        "question": "Are both director of film Any Man'S Death and director of film The House Opposite (1931 Film) from the same country?",
+        "answer": "yes",
+        "text": " No, both director of film \"Any Man'S Death\" and director of film \"The House Opposite\" (1931 Film) are from Germany.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 282,
+        "question": "Which film has the director who was born later, Wild Boys Of The Road or That Royle Girl?",
+        "answer": [
+            "Wild Boys of the Road"
+        ],
+        "text": " That Royle Girl. According to the passage, D. W. Griffith was born in 1875, while Wild Boys of the Road was released in 1933.",
+        "eval_predict": "That Royle Girl",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 283,
+        "question": "Which film has the director who died earlier, The Moment To Kill or Harrison And Barrison?",
+        "answer": [
+            "Harrison es Barrison",
+            "Harrison and Barrison",
+            "Harrison \u00e9s Barrison"
+        ],
+        "text": "1912.",
+        "eval_predict": "1912",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 284,
+        "question": "Which film has the director who died later, The World Gone Mad or The Raft Of The Dead?",
+        "answer": [
+            "The Raft of the Dead",
+            "Raft of the Dead"
+        ],
+        "text": " The Raft Of The Dead.",
+        "eval_predict": "The Raft Of The Dead",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 285,
+        "question": "Do director of film Born American and director of film The White Raven (1998 Film) share the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors of the films \"Born American\" (1998) and \"The White Raven\" (1998) do not share the same nationality. \n\n\"Born American\" is a 1998 American drama film directed by John Irvin, and \"The White Raven\" is a 1998 German fantasy film directed by Michael Hupf.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 286,
+        "question": "Which film has the director who is older, Divorce In Montevideo or The Western Whirlwind?",
+        "answer": [
+            "Divorcio en Montevideo",
+            "Divorce in Montevideo"
+        ],
+        "text": " The Western Whirlwind.",
+        "eval_predict": "The Western Whirlwind",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 287,
+        "question": "Which film has the director who died first, Poonthenaruvi or Fun In The Barracks?",
+        "answer": [
+            "Fun in the Barracks",
+            "Les Gaiet\u00e9s de l'escadron"
+        ],
+        "text": " Poonthenaruvi.",
+        "eval_predict": "Poonthenaruvi",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 288,
+        "question": "Which film has the director died later, Make Way For Tomorrow or Stay Away, Joe?",
+        "answer": [
+            "Stay Away, Joe"
+        ],
+        "text": " \"Stay Away, Joe\".",
+        "eval_predict": "\"Stay Away",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "1.0",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 289,
+        "question": "Which film whose director was born first, Wedding In Paris or Twists Of Fate?",
+        "answer": [
+            "Twists of Fate"
+        ],
+        "text": " Twists of Fate. According to the passage, Twists of Fate was released in 2003, while Wedding In Paris was released in 1992.",
+        "eval_predict": "Twists of Fate",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 290,
+        "question": "Which film has the director who was born earlier, The Rack Pack or Without A Clue?",
+        "answer": [
+            "Without a Clue"
+        ],
+        "text": "1988. Thom Eberhardt was born in 1954, while Brian Welsh was born in 1956.",
+        "eval_predict": "1988",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 291,
+        "question": "Which film has the director who was born earlier, Father And The Boys or Valerie Inside Outside?",
+        "answer": [
+            "Father and the Boys"
+        ],
+        "text": " \"Carry On\" series. The director born earlier, Valerie Leon, was born on November 12, 1943.",
+        "eval_predict": "\"Carry On\" series",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 292,
+        "question": "Which film has the director who was born later, He Knows You'Re Alone or The Twilight Saga: Breaking Dawn \u2013 Part 2?",
+        "answer": [
+            "Breaking Dawn Part Two",
+            "The Twilight Saga: Breaking Dawn \u2013 Part 2",
+            "Breaking Dawn: Part Two",
+            "Twilight Saga: Breaking Dawn \u2013 Part 2",
+            "Breaking Dawn Part 2",
+            "Twilight Breaking Dawn Part 2",
+            "Breaking Dawn: Part 2"
+        ],
+        "text": " The Twilight Saga: Breaking Dawn \u2013 Part 2. The director of this film is Bill Condon, who was born in 1959.",
+        "eval_predict": "The Twilight Saga: Breaking Dawn \u2013 Part 2",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 293,
+        "question": "Which film has the director died later, The Rebellion Of The Brides or Arizona Gang Busters?",
+        "answer": [
+            "Kelinlar qo\u02bbzg\u02bboloni",
+            "Bunt nevestok",
+            "The Rebellion of the Brides"
+        ],
+        "text": " Arizona Gang Busters.",
+        "eval_predict": "Arizona Gang Busters",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 294,
+        "question": "Which film has the director who is older than the other, Adieu Bonaparte or Naked Harbour? ",
+        "answer": [
+            "Adieu Bonaparte"
+        ],
+        "text": "2009 French film \"Adieu Gary Adieu Gary\" (also known as \"Goodbye Gary Cooper\") directed by Nassim Amaouche. \n\nIn the passage, it is mentioned that \"Adieu Gary Adieu Gary\" is the first feature-film director who was brought over to the International Week of criticism at the 2009 Cannes Film Festival and was awarded the Grand Prix. \n\nThe passage also mentions that \"Naked Harbour\" is a 2016 film directed by Yorgos Lanthimos. \n\nTherefore, the director who is older than the other is Nassim Amaouche, who is older than Y",
+        "eval_predict": "2009 French film \"Adieu Gary Adieu Gary\" (also known as \"Goodbye Gary Cooper\") directed by Nassim Amaouche",
+        "em": "0",
+        "f1": "0.10526315789473684",
+        "prec": "0.058823529411764705",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 295,
+        "question": "Do director of film The Case Of The Stuttering Bishop and director of film 3096 Days share the same nationality?",
+        "answer": "yes",
+        "text": " No, the directors do not share the same nationality. \n\nThe Case of the Stuttering Bishop is American, directed by William Clemens. \n\n3096 Days is a 2000 British drama film directed by Peter Cattaneo.",
+        "eval_predict": "No",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 296,
+        "question": "Which film has the director died later, God'S Will Be Done or Riding On Air?",
+        "answer": [
+            "Riding on Air"
+        ],
+        "text": " \"Riding On Air\".",
+        "eval_predict": "\"Riding On Air\"",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 297,
+        "question": "Which film has the director who was born first, God'S Will Be Done or Riding On Air?",
+        "answer": [
+            "Fiat voluntas dei",
+            "God's Will Be Done"
+        ],
+        "text": " \"Riding On Air\".",
+        "eval_predict": "\"Riding On Air\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 298,
+        "question": "Which film has the director who was born earlier, Posl\u00ed\u010dek L\u00e1sky or John Meade'S Woman?",
+        "answer": [
+            "John Meade's Woman"
+        ],
+        "text": " Posl\u00ed\u010dek L\u00e1sky.",
+        "eval_predict": "Posl\u00ed\u010dek L\u00e1sky",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 299,
+        "question": "Which film has the director who is older, Det \u00c6'Kke Te \u00c5 Tru or Symphony Of Silence?",
+        "answer": [
+            "Det \u00e6'kke te \u00e5 tru"
+        ],
+        "text": " Symphony Of Silence. According to the passage, Ernst Diesen (the director) was born in 1913, while Det \u00c6'Kke Te \u00c5 Tru (the director) was born in 1918.",
+        "eval_predict": "Symphony Of Silence",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    }
+]

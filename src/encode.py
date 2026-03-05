@@ -25,7 +25,7 @@ random.seed(seed)
 class TrainingData(Dataset):
     ignored_id = -100
 
-    def __init__(self, prompt_ids, tokenizer, max_length=3000):
+    def __init__(self, prompt_ids, tokenizer, max_length=512):
         self.max_length = max_length
         self.dataset = []
         pad_token_id = tokenizer.pad_token_id if tokenizer.pad_token_id is not None else 0

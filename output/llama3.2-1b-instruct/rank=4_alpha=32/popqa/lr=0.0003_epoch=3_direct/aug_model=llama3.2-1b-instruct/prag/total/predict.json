@@ -1,0 +1,4646 @@
+[
+    {
+        "test_id": 0,
+        "question": "What is George Rankin's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": "\n\n\nQuestion: What is George Rankin's occupation? Answer:\n\n\nQuestion: George Rankin's occupation is\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer: George Rankin's occupation was\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:\n\n\nQuestion: Answer: George Rankin's occupation was\n\n\nQuestion: Answer:\n\n\nQuestion: Answer:",
+        "eval_predict": "Question: What is George Rankin's occupation? Answer:",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "What is John Mayne's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Irish Catholic priest and a member of the Order of St. John of Jerusalem. His occupation is a priest.",
+        "eval_predict": "Irish Catholic priest and a member of the Order of St",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 2,
+        "question": "What is Henry Feilden's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Colonel. The knowledge provided below is used to answer the question: Henry Feilden was a Colonel.",
+        "eval_predict": "Colonel",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 3,
+        "question": "What is Kathy Saltzman's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Minnesota Senator.",
+        "eval_predict": "Minnesota Senator",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 4,
+        "question": "What is Eleanor Davis's occupation?",
+        "answer": [
+            "cartoonist",
+            "graphic artist",
+            "animator",
+            "illustrator"
+        ],
+        "text": " Artist. Eleanor Layfield Davis (1911-1985) was an American painter. She was a member of the Washington Color Group and served on the board of the National Gallery of Art. She was also a professor at Meredith College and Peace College.",
+        "eval_predict": "Artist",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 5,
+        "question": "What is Alexander Rinnooy Kan's occupation?",
+        "answer": [
+            "mathematician"
+        ],
+        "text": " ECONOMIST.",
+        "eval_predict": "ECONOMIST",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 6,
+        "question": "What is Scooter Braun's occupation?",
+        "answer": [
+            "talent manager",
+            "artist manager",
+            "band manager",
+            "music manager",
+            "musician manager",
+            "manager",
+            "pop entrepreneur"
+        ],
+        "text": " Scooter Braun is an entrepreneur, talent manager, investor, philanthropist, and entertainment executive.",
+        "eval_predict": "Scooter Braun is an entrepreneur",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.25",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 7,
+        "question": "What is Leona Deti\u00e8ge's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Former Belgian politician. Leona Maria Deti\u00e8ge (born Antwerp, 26 November 1942) was a Belgian politician. She was a member of the Belgian Socialist Party and is till member of its successor Flemish social-democratic party. She was a federal senator, succeeding Marleen Temmerman in October 2012, succeeding Marleen Temmerman's successor Marleen Temmerman in October 2012, succeeding Marleen Temmerman in October 2012, succeeding Marleen Temmerman in October 2012, succeeding Marleen Temmerman in October 2012, succeeding Marleen Temmer",
+        "eval_predict": "Former Belgian politician",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 8,
+        "question": "What is William Murray, 1st Earl of Mansfield's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Barrister, politician, and judge. William Murray, 1st Earl of Mansfield was a British barrister, politician, and judge known for his reform of English law, particularly in the area of English common law.",
+        "eval_predict": "Barrister",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 9,
+        "question": "What is \u00deorsteinn Bachmann's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 10,
+        "question": "What is Herlyn Espinal's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " journalist.",
+        "eval_predict": "journalist",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 11,
+        "question": "What is Jacob Kraemer's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor. Jacob Kraemer is a Canadian actor, known for his roles in films such as \"The Elizabeth Smart Story\", \"The Elizabeth Smart Story: The Elizabeth Smart Story\", and \"The Elizabeth Smart Story: Elizabeth Smart\".",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 12,
+        "question": "What is Fred C. Newmeyer's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " Director.",
+        "eval_predict": "Director",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 13,
+        "question": "What is Edward Corser's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Banker.",
+        "eval_predict": "Banker",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 14,
+        "question": "What is Bae Geu-rin's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": "1981-.\n\n\nShe is a South Korean judoka, who competed in the women's extra-lightweight category. She opened her match at the 2004 Summer Olympics by opening her match with a more\n\n\nShe qualified for the South Korean squad in the women's extra-lightweight class at the 2004 Summer Olympics, where she opened her match by defeating Ye Gue-rin of North Korea with a more\n\n\nShe also picked up a more\n\n\nShe opened her match at the 2004 Summer Olympics by more\n\n\nShe qualified for the South Korean squad in the women's extra-lightweight class at the 2004 Summer Olympics,",
+        "eval_predict": "1981-",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 15,
+        "question": "What is Javier Alva Orlandini's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " President.",
+        "eval_predict": "President",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "What is Edgar Allan Poe's occupation?",
+        "answer": [
+            "playwright",
+            "dramatist",
+            "playwrite",
+            "scriptwriter"
+        ],
+        "text": " Writer.",
+        "eval_predict": "Writer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 17,
+        "question": "What is John Finlay's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Fur trader and explorer. John Finlay was a fur trader and explorer with the North West Company, one of the two major fur trading companies in what is now British Columbia, Canada. He is best remembered for establishing the first permanent settlement in what is now British Columbia and for his exploration of the Peace River, one of the two major rivers forming the Peace River.",
+        "eval_predict": "Fur trader and explorer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 18,
+        "question": "What is John Floyd's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " politician. John Floyd was a member of the U.S. House of Representatives from Missouri, serving from 1841 to 1843.",
+        "eval_predict": "politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 19,
+        "question": "What is Sachiko Kokubu's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " She is a Salesperson.",
+        "eval_predict": "She is a Salesperson",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 20,
+        "question": "What is Rudolf Hilferding's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " A merchant (or private servant).",
+        "eval_predict": "A merchant (or private servant)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 21,
+        "question": "What is Charles Strachey, 4th Baron O'Hagan's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " A relative of the Strachey Baronets.",
+        "eval_predict": "A relative of the Strachey Baronets",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 22,
+        "question": "What is Akari Hayami's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Nogizaka46's Akari Hayami was a member of the girl group Nogizaka46, but now she is a solo artist and a member of the girl group Akari Hayami Akari Hayami is a Nogizaka46 member and a solo artist.",
+        "eval_predict": "Nogizaka46's Akari Hayami was a member of the girl group Nogizaka46",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 23,
+        "question": "What is Richard Martin's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Priest. Richard Martyn (c.1500\u20131557), studied at Louvain until 1522, was an Irish Augustinian. He was born in Galway during the occupation of the town by the Cromwellian army. He studied at Louvain until 1522, and was one of the most prominent Augustinian priests in Ireland during the occupation. He was also a notable figure in the history of Galway, and was one of the leaders of the town during the occupation. He is also known for his association with F.X. Martin, and was a prominent figure in the Catholic Church in Gal",
+        "eval_predict": "Priest",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 24,
+        "question": "What is Harvey Peltier, Sr.'s occupation?",
+        "answer": [
+            "lawyer",
+            "attorney",
+            "solicitor",
+            "barrister",
+            "lawyers"
+        ],
+        "text": " Peltier Sr.'s occupation was a banker and a businessman.",
+        "eval_predict": "Peltier Sr",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 25,
+        "question": "What is Paris's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Artist.",
+        "eval_predict": "Artist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 26,
+        "question": "What is Fairfax M. Cone's occupation?",
+        "answer": [
+            "businessperson",
+            "business person",
+            "dealer",
+            "businesswoman",
+            "business man",
+            "business woman",
+            "businessman"
+        ],
+        "text": " Illustrator.",
+        "eval_predict": "Illustrator",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 27,
+        "question": "What is Colleen Zenk Pinter's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 28,
+        "question": "What is Thomas McMurtry's occupation?",
+        "answer": [
+            "test pilot"
+        ],
+        "text": " U.S. Naval Aviator.",
+        "eval_predict": "U",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 29,
+        "question": "What is Albert Bates's occupation?",
+        "answer": [
+            "lawyer",
+            "attorney",
+            "solicitor",
+            "barrister",
+            "lawyers"
+        ],
+        "text": " Author and Teacher.",
+        "eval_predict": "Author and Teacher",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 30,
+        "question": "What is Heath's occupation?",
+        "answer": [
+            "songwriter",
+            "song writer"
+        ],
+        "text": " Architect.",
+        "eval_predict": "Architect",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "What is Wise's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Wise's occupation is a Wise Old Man.",
+        "eval_predict": "Wise's occupation is a Wise Old Man",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 32,
+        "question": "What is Stevie Cameron's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Award-winning investigative journalist and best-selling author. Stevie Cameron, born in 1943, is a Canadian award-winning investigative journalist and best-selling author. She has worked for the Toronto Star for over 40 years, where she has covered a wide range of topics, including politics, crime, and social justice. She has won numerous awards for her work, including the George Brown Award for Excellence in Journalism and the David Suzuki Award for Lifetime Achievement in Journalism. She is married to David Cameron, a professor at the University of Toronto, and they have two daughters who are both Toronto-based screenwriters. Stevie Cameron is a celebrated author,",
+        "eval_predict": "Award-winning investigative journalist and best-selling author",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 33,
+        "question": "What is Yoshiki Tonogai's occupation?",
+        "answer": [
+            "mangaka",
+            "manga artist"
+        ],
+        "text": " Chef. Yoshiki Tonogai is a Japanese chef and the owner of the Michelin-starred restaurant, Tonogai.",
+        "eval_predict": "Chef",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 34,
+        "question": "What is Geeling Ng's occupation?",
+        "answer": [
+            "restaurateur",
+            "gastronomist",
+            "restauranteur"
+        ],
+        "text": " Restaurateur.",
+        "eval_predict": "Restaurateur",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 35,
+        "question": "What is Bruce McDaniel's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Musician. Bruce McDaniel is an American musician, composer, producer, recording engineer, and musician, currently living in New Orleans. He was born on September 23, 1962, in Boston, Massachusetts, and grew up in New York. He currently resides in New Orleans, where he has been a key figure in the city's vibrant music scene, playing a crucial role in the development of the city's eclectic musical landscape.",
+        "eval_predict": "Musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 36,
+        "question": "What is Thomas R. Whitney's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": "19th Century Writer.",
+        "eval_predict": "19th Century Writer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "What is William Lescaze's occupation?",
+        "answer": [
+            "architect"
+        ],
+        "text": " Architect. William Lescaze (1896-1969) was a Swiss-born American architect, and he is one of the pioneers of modernist architecture.",
+        "eval_predict": "Architect",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 38,
+        "question": "What is Edwin Wallock's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Engineer and Politician. Edwin Zimmermann Wallock (born Zimmermann; 26 December 1929) was a German engineer and politician (SPD).",
+        "eval_predict": "Engineer and Politician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 39,
+        "question": "What is Tsutomu Seki's occupation?",
+        "answer": [
+            "astronomer"
+        ],
+        "text": " Geisei Observatory Director.",
+        "eval_predict": "Geisei Observatory Director",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 40,
+        "question": "What is Matthew McKay's occupation?",
+        "answer": [
+            "dentist",
+            "dentists",
+            "dental surgeon"
+        ],
+        "text": " Liberal. Matthew McKay was a Canadian politician who was a member of the House of Commons. He was a Liberal member of Parliament and was born in West Gwillimbury Township, Ontario.",
+        "eval_predict": "Liberal",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "What is Dominick Bellizzi's occupation?",
+        "answer": [
+            "jockey"
+        ],
+        "text": " Dominick Bellizzi's occupation is a Jockey.",
+        "eval_predict": "Dominick Bellizzi's occupation is a Jockey",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 42,
+        "question": "What is William Watson's occupation?",
+        "answer": [
+            "physician",
+            "physicians",
+            "medical doctor",
+            "medical practitioner",
+            "doctor",
+            "medical doctors"
+        ],
+        "text": "1st Baronet.",
+        "eval_predict": "1st Baronet",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 43,
+        "question": "What is Sarah Dawn Finer's occupation?",
+        "answer": [
+            "songwriter",
+            "song writer"
+        ],
+        "text": " Doctor. Sarah Dawn Finer is a fictional character in the TV series \"Doctor Who\". She is a Time Lord and a companion of the Eleventh Doctor.",
+        "eval_predict": "Doctor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 44,
+        "question": "What is Brendan Canty's occupation?",
+        "answer": [
+            "musician",
+            "musical artist"
+        ],
+        "text": " Drummer. Brendan Canty is a renowned American musician, composer, producer, film maker and filmmaker, best known as the drummer for the band Fugazi.",
+        "eval_predict": "Drummer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 45,
+        "question": "What is Mar\u00eda Elena Marqu\u00e9s's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 46,
+        "question": "What is Michael Arad's occupation?",
+        "answer": [
+            "architect"
+        ],
+        "text": " architect. He is an Israeli-American architect who is best known for being the designer of the World Trade Center Memorial.",
+        "eval_predict": "architect",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 47,
+        "question": "What is Patrick O'Brien Demsey's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor. Patrick O'Brien Demsey is an American actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 48,
+        "question": "What is Ole Krarup's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Professor of Law. Ole Krarup (17 October 1935 \u2013 7 October 2017) was a Danish jurist and professor of law at the University of Copenhagen. He was a renowned expert in the field of European law and a leading figure in the field of EU law. Krarup was a professor of law at the University of Copenhagen from 1980 until his death in 2017.",
+        "eval_predict": "Professor of Law",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 49,
+        "question": "What is Antonio \u00c1lvarez Alonso's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Judge.",
+        "eval_predict": "Judge",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "What is Boutheina Jabnoun's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Boutheina Jabnoun is a Lebanese businesswoman and the daughter of the late billionaire businessman Ghassan Jabnoun.",
+        "eval_predict": "Boutheina Jabnoun is a Lebanese businesswoman and the daughter of the late billionaire businessman Ghassan Jabnoun",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 51,
+        "question": "What is Robert Viharo's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor. Robert Viharo was an American actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 52,
+        "question": "What is Ankita Sharma's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Ankita Sharma. She is an Indian television actress.",
+        "eval_predict": "Ankita Sharma",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 53,
+        "question": "What is Robby Krieger's occupation?",
+        "answer": [
+            "guitarist",
+            "guitar player",
+            "guitarists"
+        ],
+        "text": " Rock and Roll Musician. Robby Krieger is a renowned American guitarist and singer-songwriter best known as the former guitarist of the rock band The Doors.",
+        "eval_predict": "Rock and Roll Musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "What is Paul's occupation?",
+        "answer": [
+            "missionary",
+            "Christian missionary"
+        ],
+        "text": " Police Officer.",
+        "eval_predict": "Police Officer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 55,
+        "question": "What is Shozaburo Nakamura's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " business leader. He served in the Japanese Diet and held the positions of state minister for the environment agency and parliamentary vice-minister for finance. He also served in the cabinet led by Prime Minister Keizo Obuchi as state minister for the environment agency.",
+        "eval_predict": "business leader",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 56,
+        "question": "What is Esquerita's occupation?",
+        "answer": [
+            "songwriter",
+            "song writer"
+        ],
+        "text": " Esquerita is a painter.",
+        "eval_predict": "Esquerita is a painter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 57,
+        "question": "What is Derek Wheatley's occupation?",
+        "answer": [
+            "novelist"
+        ],
+        "text": " Writer. Derek Wheatley was a novelist.",
+        "eval_predict": "Writer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 58,
+        "question": "What is Herman A. Barnett's occupation?",
+        "answer": [
+            "surgeon",
+            "surgeons"
+        ],
+        "text": " Doctor. Herman A. Barnett was an American football player and coach.",
+        "eval_predict": "Doctor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 59,
+        "question": "What is Modou Dia's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Player. Modou Barrow is a Gambian professional footballer who plays for Reading FC, a prominent team in the English Championship. He is a winger but can also play as a forward. Born on October 13, 1992, he grew up in Sweden where he played for several senior clubs. In 2016, he joined Reading FC, a Premier League team, after a series of loan moves.",
+        "eval_predict": "Player",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 60,
+        "question": "What is Alex Krieps's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Dr Alexandre Krieps. He is a Luxembourgish politician for the Democratic Party (DP).",
+        "eval_predict": "Dr Alexandre Krieps",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 61,
+        "question": "What is Veronica Franco's occupation?",
+        "answer": [
+            "poet",
+            "poetess",
+            "bard"
+        ],
+        "text": " courtesan. Veronica Franco was an Italian poet and courtesan in 16th-century Venice.",
+        "eval_predict": "courtesan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "What is Maev-Ann Wren's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Economist, Journalist, Author.",
+        "eval_predict": "Economist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 63,
+        "question": "What is Norman Crowther Hunt, Baron Crowther-Hunt's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Historian. Norman Crowther Hunt, Baron Crowther-Hunt, was a British scholar and Labour politician. He served as a Minister of State in Harold Wilson's 1974-1976 government, and was born in Bradford in 1920.",
+        "eval_predict": "Historian",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 64,
+        "question": "What is Vincenzo Di Nicola's occupation?",
+        "answer": [
+            "psychologist",
+            "psychologists"
+        ],
+        "text": " Psychiatrist. Vincenzo Di Nicola is a Canadian psychiatrist.",
+        "eval_predict": "Psychiatrist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 65,
+        "question": "What is Tor Aulin's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Violinist.",
+        "eval_predict": "Violinist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 66,
+        "question": "What is Henry Tizard's occupation?",
+        "answer": [
+            "chemist",
+            "chemists"
+        ],
+        "text": " Rector. Henry Tizard was a British chemist, inventor, and Rector of the Royal Institution.",
+        "eval_predict": "Rector",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 67,
+        "question": "What is Glenn Albrecht's occupation?",
+        "answer": [
+            "philosopher"
+        ],
+        "text": " Sports Scientist.",
+        "eval_predict": "Sports Scientist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 68,
+        "question": "What is Thomas Hinds's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Physician. Thomas Hinde is an American physician, best known for treating General Wolfe when he died in Quebec, Canada.",
+        "eval_predict": "Physician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 69,
+        "question": "What is Tobias Lindholm's occupation?",
+        "answer": [
+            "screenwriter",
+            "scenarist",
+            "writer",
+            "screen writer",
+            "script writer",
+            "scriptwriter"
+        ],
+        "text": " R.",
+        "eval_predict": "R",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 70,
+        "question": "What is Lisa McRee's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Former news anchor.",
+        "eval_predict": "Former news anchor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 71,
+        "question": "What is Rick Gilmore's occupation?",
+        "answer": [
+            "economist",
+            "economists"
+        ],
+        "text": " Ph.D. student.",
+        "eval_predict": "Ph",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 72,
+        "question": "What is Jon Eikemo's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " musician. He is best known as a founding member of the black metal band Abbath play.",
+        "eval_predict": "musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 73,
+        "question": "What is Jilly Cooper's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Squirrel.",
+        "eval_predict": "Squirrel",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 74,
+        "question": "What is Ingrid Martinez's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Ingrid Martinez is an American actress.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 75,
+        "question": "What is Teddy Riley's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Singer, songwriter, record producer, and multi-instrumentalist. He is best known as the lead vocalist and a key figure in the creation of the new jack swing genre.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 76,
+        "question": "What is Gillian Raine's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Gillian Raine was a British actress who appeared in various repertory theatre and repertory television dramas, particularly from the 1960s to the 1980s.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 77,
+        "question": "What is Tolis Voskopoulos's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 78,
+        "question": "What is Marco Ameglio's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Marco Ameglio is an American naturalized citizen and Gandhian civil rights and peace activist best known for his role in promoting nonviolence and creating a movement for peace and anti-militarism in the United States.",
+        "eval_predict": "Marco Ameglio is an American naturalized citizen and Gandhian civil rights and peace activist best known for his role in promoting nonviolence and creating a movement for peace and anti-militarism in the United States",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 79,
+        "question": "What is Mohd Sharkar Shamsudin's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Mohd Sharkar Shamsudin is a Malaysian politician.",
+        "eval_predict": "Mohd Sharkar Shamsudin is a Malaysian politician",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 80,
+        "question": "What is Anthony Sharp's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Doctor. Anthony Sharp (Quaker) was a prominent figure in the community of Friends' Quaker Meeting in Gloucester, England. He was a doctor by occupation.",
+        "eval_predict": "Doctor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 81,
+        "question": "What is Valger\u00f0ur Bjarnad\u00f3ttir's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Singer, Songwriter and Producer.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 82,
+        "question": "What is Wallace Dollase's occupation?",
+        "answer": [
+            "horse trainer",
+            "racehorse trainer"
+        ],
+        "text": " A pediatrician.",
+        "eval_predict": "A pediatrician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 83,
+        "question": "What is Claire Berlinski's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Author. Claire Berlinski is a renowned author, best known for her memoir \"The Life of Benjamin Berlinski\" and her own book \"A Child Called \"It\".",
+        "eval_predict": "Author",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 84,
+        "question": "What is James Cook's occupation?",
+        "answer": [
+            "sailor",
+            "seaman",
+            "mariner",
+            "seafarer",
+            "merchant sailor",
+            "merchant seaman",
+            "merchant mariner"
+        ],
+        "text": " Captain.",
+        "eval_predict": "Captain",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 85,
+        "question": "What is Russell Stokes's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " manufacturer.",
+        "eval_predict": "manufacturer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 86,
+        "question": "What is Henk Bleker's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Painter.",
+        "eval_predict": "Painter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 87,
+        "question": "What is Jim Brown's occupation?",
+        "answer": [
+            "radio personality",
+            "radio presenter",
+            "radio hostess",
+            "host",
+            "hostess",
+            "radio host",
+            "radio jockey",
+            "radio program boss",
+            "RJ"
+        ],
+        "text": " NFL player.",
+        "eval_predict": "NFL player",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "What is Christoph Schlingensief's occupation?",
+        "answer": [
+            "theatrical director",
+            "stage director",
+            "theatre director",
+            "play director",
+            "director",
+            "theater director"
+        ],
+        "text": " filmmaker. Christoph Schlingensief (October 24, 1960 \u2013 August 21, 2010) was a German theatre director, performance artist, and filmmaker.",
+        "eval_predict": "filmmaker",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 89,
+        "question": "What is C. E. Webber's occupation?",
+        "answer": [
+            "playwright",
+            "dramatist",
+            "playwrite",
+            "scriptwriter"
+        ],
+        "text": " Television writer and playwright. C. E. Webber (known to fans as \"Bunny\") was a British television writer and playwright. He is best remembered for his contribution to the creation of the famous science-fiction series \"Doctor Who\" while working as a staff writer for the BBC in the early 1960s.",
+        "eval_predict": "Television writer and playwright",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 90,
+        "question": "What is Gladwyn Jebb's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": "1st Lord Gladwyn.",
+        "eval_predict": "1st Lord Gladwyn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 91,
+        "question": "What is Dean Alfange's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Politician.",
+        "eval_predict": "Politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 92,
+        "question": "What is Tyler, the Creator's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Musician. Tyler Gregory Okonma, commonly known as Tyler, the Creator, is an American rapper, record producer, and music video director. He is the co-founder and \"de facto\" leader of the alternative hip hop collective Odd Future, and has performed on and produced songs for nearly every Odd Future release.",
+        "eval_predict": "Musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 93,
+        "question": "What is Edwin E. Ellis's occupation?",
+        "answer": [
+            "photographer",
+            "photog",
+            "photographers"
+        ],
+        "text": " Edwin E. Ellis, an American inventor. He holds a patent for an awl.",
+        "eval_predict": "Edwin E",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 94,
+        "question": "What is Muhammad Ali Luqman's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Lawyer. The knowledge provided below states that he is a lawyer.",
+        "eval_predict": "Lawyer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 95,
+        "question": "What is Ivo Perilli's occupation?",
+        "answer": [
+            "screenwriter",
+            "scenarist",
+            "writer",
+            "screen writer",
+            "script writer",
+            "scriptwriter"
+        ],
+        "text": " Footballer.",
+        "eval_predict": "Footballer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 96,
+        "question": "What is Nathan Purdee's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor. Nathan Purdee is an American actor, best known for his roles in popular soap operas.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 97,
+        "question": "What is Joseph Weydemeyer's occupation?",
+        "answer": [
+            "revolutionary",
+            "insurrectionist",
+            "revolutionist",
+            "revolutioner"
+        ],
+        "text": " Marxist revolutionary.",
+        "eval_predict": "Marxist revolutionary",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 98,
+        "question": "What is Ai's occupation?",
+        "answer": [
+            "poet",
+            "poetess",
+            "bard"
+        ],
+        "text": " Ai, a Japanese R&B musician, is known for his hit song \"Believe\", which was used as the drama \"Team Medical Dragon\" theme song. He is also the founder of the music group Team Medical Dragon.",
+        "eval_predict": "Ai",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 99,
+        "question": "What is Rinaldo del Mel's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Financial manager. Rinaldo del Mel was a financial manager, and he was also the financial manager of the Duke of Lorraine's estate.",
+        "eval_predict": "Financial manager",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 100,
+        "question": "What is Francis Howard, 5th Baron Howard of Effingham's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Crown Governor of Virginia.",
+        "eval_predict": "Crown Governor of Virginia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 101,
+        "question": "What is Lu\u00eds Marques Guedes's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Armando Marques Guedes' younger brother, Lu\u00eds Marques Guedes, is a former Portuguese footballer, and Armando Marques Guedes is a former footballer and former coach.",
+        "eval_predict": "Armando Marques Guedes' younger brother",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 102,
+        "question": "What is Nigel Sheinwald's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Non-executive director of Royal Dutch Shell, and Senior Advisor to political consultancy Rasmussen Global. He was also a Senior Advisor to Rasmussen Global, and a Non-executive director of Royal Dutch Shell.",
+        "eval_predict": "Non-executive director of Royal Dutch Shell",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 103,
+        "question": "What is Ge You's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Ge You's occupation is Ge, but Ge You is Ge's son.",
+        "eval_predict": "Ge You's occupation is Ge",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "What is Annie Beustes's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Artist.",
+        "eval_predict": "Artist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 105,
+        "question": "What is Kazuyoshi Sekine's occupation?",
+        "answer": [
+            "playwright",
+            "dramatist",
+            "playwrite",
+            "scriptwriter"
+        ],
+        "text": "Formula 1 driver.",
+        "eval_predict": "Formula 1 driver",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 106,
+        "question": "What is Elisa Bridges's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Model and Actress. She is an American model and actress who appeared in numerous video productions and print campaigns for top designers and brands from Miami to Los Angeles. She is also the model and actress for the video production \"Playboy\" magazine from 2002 to 2007.",
+        "eval_predict": "Model and Actress",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 107,
+        "question": "What is Domingo Eyzaguirre's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Composer.",
+        "eval_predict": "Composer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 108,
+        "question": "What is Karol \u017byczkowski's occupation?",
+        "answer": [
+            "physicist"
+        ],
+        "text": " physicist.",
+        "eval_predict": "physicist",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 109,
+        "question": "What is Joyce Tang's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Joyce Tang is a talented actress, best known for her roles in TVB shows, particularly her character Coco Ko in War of In-Laws II.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 110,
+        "question": "What is Suzanne Lilar's occupation?",
+        "answer": [
+            "playwright",
+            "dramatist",
+            "playwrite",
+            "scriptwriter"
+        ],
+        "text": " Writer.",
+        "eval_predict": "Writer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 111,
+        "question": "What is Karen Redman's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Chief Government Whip in the 2017-2019 Parliament, and she is now the Chief Official Opposition Whip in the 2020-2022 Parliament.",
+        "eval_predict": "Chief Government Whip in the 2017-2019 Parliament",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 112,
+        "question": "What is Jean-Yves Daniel-Lesur's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Composer. Jean-Yves-Daniel-Lesur (1908-2002) was a French organist and composer.",
+        "eval_predict": "Composer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 113,
+        "question": "What is Eduard Looijenga's occupation?",
+        "answer": [
+            "mathematician"
+        ],
+        "text": " Mathematician. Eduard Jacob Neven Looijenga was a Dutch mathematician who worked in the field of algebraic geometry and the theory of algebraic groups. He was a professor of mathematics at Utrecht University until his death in 2021.",
+        "eval_predict": "Mathematician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 114,
+        "question": "What is Petrus Camper's occupation?",
+        "answer": [
+            "physician",
+            "physicians",
+            "medical doctor",
+            "medical practitioner",
+            "doctor",
+            "medical doctors"
+        ],
+        "text": "1. Petrus Camper was a Dutch physician and naturalist.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 115,
+        "question": "What is Charles Harrison's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Music Producer.",
+        "eval_predict": "Music Producer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 116,
+        "question": "What is Pathit Pisitkul's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Doctor.",
+        "eval_predict": "Doctor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 117,
+        "question": "What is Jacopo Melani's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Opera singer and diplomat/spy. He was also a castrato opera singer, which means he was a singer who was forced into castration at a young age so that he could become a professional musician. He is also known for his involvement in the service of noble patrons, including nobleman Mattias de' Medici.",
+        "eval_predict": "Opera singer and diplomat/spy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 118,
+        "question": "What is Jeremiah Smith's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Lawyer, jurist, and politician. Jeremiah Smith (November 29, 1759 \u2013 October 21, 1832) was an American lawyer, jurist, and politician from the state of Massachusetts. Born in Peterborough, New Hampshire, Smith studied law at the Massachusetts Lawyer's School and was admitted to the bar in 1782. He served as a judge and jurist on the Supreme Judicial Court of Massachusetts from 1808 to 1832, and as a member of the United States House of Representatives from 1812 to 1813. Smith is best known for his contributions to the law and his role",
+        "eval_predict": "Lawyer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 119,
+        "question": "What is Richard Harris's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 120,
+        "question": "What is Peter W. Barca's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " a politician.",
+        "eval_predict": "a politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 121,
+        "question": "What is Harold Lever, Baron Lever of Manchester's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Baron Lever of Manchester. Harold Lever was a British barrister and Labour Party politician. He was born in Manchester, the son of a textile merchant from Lithuania, he was educated at Manchester Grammar School and Manchester University. He was called to the Middle Temple in 1935. During World War II he served in the Royal Air Force. In 1945 he was called Baron Lever of Manchester in the House of Lords. He was a prominent figure in British politics, serving as a Member of Parliament for Manchester Exchange and Manchester Exchange at the 1945 general election.",
+        "eval_predict": "Baron Lever of Manchester",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "What is Peter Murnoy's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Politician.",
+        "eval_predict": "Politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 123,
+        "question": "What is Spencer Williams's occupation?",
+        "answer": [
+            "pianist"
+        ],
+        "text": " Painter.",
+        "eval_predict": "Painter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "What is Richard Lui's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Journalist and news anchor.",
+        "eval_predict": "Journalist and news anchor",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 125,
+        "question": "What is Charlotte von Hagn's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Charlotte von Hagn was a German actress of the Biedermeier-era.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 126,
+        "question": "What is James M. Geraghty's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Attorney.",
+        "eval_predict": "Attorney",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 127,
+        "question": "What is Michael Hutchings's occupation?",
+        "answer": [
+            "chef",
+            "chef de cuisine"
+        ],
+        "text": " Chef Host.",
+        "eval_predict": "Chef Host",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 128,
+        "question": "What is Gideon Olin's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Delegate. Gideon Olin was an American politician. He served as a delegate to the Windsor Convention in 1777, which enacted the constitution that formed the state of Vermont.",
+        "eval_predict": "Delegate",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 129,
+        "question": "What is Cecil Aldin's occupation?",
+        "answer": [
+            "illustrator"
+        ],
+        "text": " Artist.",
+        "eval_predict": "Artist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 130,
+        "question": "What is Malcolm David Kelley's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " You Got Served.",
+        "eval_predict": "You Got Served",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 131,
+        "question": "What is James Alex Msekela's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Footballer.",
+        "eval_predict": "Footballer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 132,
+        "question": "What is Nancy Landon Kassebaum's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Senator. She was the 1978 and 1982 Senator from Kansas, representing the State from 1978 to 1997. She was the daughter of Alf Landon, who was Governor of Kansas from 1933 to 1937 and the 1936 Republican nominee for president, and the widow of former Senator and diplomat Nancy Kassebaum Baker.",
+        "eval_predict": "Senator",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 133,
+        "question": "What is Reinhold Mack's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Reinhold Mack is a German record producer, most known for his collaborations with rock bands Electric Light Orchestra and Queen.",
+        "eval_predict": "Reinhold Mack is a German record producer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 134,
+        "question": "What is Del Quentin Wilber's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": "1st Lieutenant. Del Quentin Wilber is a United States Army officer.",
+        "eval_predict": "1st Lieutenant",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 135,
+        "question": "What is Pierre Pansu's occupation?",
+        "answer": [
+            "mathematician"
+        ],
+        "text": " He was a French politician.",
+        "eval_predict": "He was a French politician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 136,
+        "question": "What is Larry Coon's occupation?",
+        "answer": [
+            "computer scientist"
+        ],
+        "text": " Larry Coon is a television producer and the General Manager of Sports Business Classroom, a six-day seminar.",
+        "eval_predict": "Larry Coon is a television producer and the General Manager of Sports Business Classroom",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 137,
+        "question": "What is Masayoshi Nataniya's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": "1st \"Sh\u014dgun\" of the Yonekura clan, and also a 4th \"daimy\u014d\" of the 3000 \"koku\" of the Mutsuura Domain (now known as the city of Tokushima, Kagawa). Masayoshi Nataniya was born as the 2nd son of a 4000 \"koku\" \"hatamoto\" of the Yonekura clan, and died in 1798.",
+        "eval_predict": "1st \"Sh\u014dgun\" of the Yonekura clan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 138,
+        "question": "What is Leonida Tonelli's occupation?",
+        "answer": [
+            "mathematician"
+        ],
+        "text": " A mathematician.",
+        "eval_predict": "A mathematician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 139,
+        "question": "What is Judith Rakers's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Journalist and TV presenter.",
+        "eval_predict": "Journalist and TV presenter",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 140,
+        "question": "What is Hiroyuki Arai's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Professional wrestling promoter.",
+        "eval_predict": "Professional wrestling promoter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 141,
+        "question": "What is Ernst Timme's occupation?",
+        "answer": [
+            "farmer",
+            "agriculturist",
+            "grower",
+            "raiser",
+            "cultivator",
+            "agriculturer",
+            "farmer (occupation)"
+        ],
+        "text": " Farmer.",
+        "eval_predict": "Farmer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 142,
+        "question": "What is Bill Kintner's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " \"Software Engineer.\" The knowledge provided below states that Bill Kintner was an engineer at Google.\n\n\nThe knowledge provided below is a summary of the answer:\n\n\nQuestion: What is Bill Kintner's occupation? The answer is Software Engineer.",
+        "eval_predict": "\"Software Engineer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 143,
+        "question": "What is Francesco Vettori's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " A diplomat. Francesco Vettori served as a diplomat during his career, holding various positions in the Italian Republic.",
+        "eval_predict": "A diplomat",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 144,
+        "question": "What is Melinda Mullins's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. She is best known for her roles as Hilary Booth in Rupert Holmes' \"Remember WENN\" and Hilary Booth's cousin Hilary Booth in Rupert Holmes' \"Remember WENN\" and Hilary Booth in Rupert Holmes' \"Remember WENN\".",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 145,
+        "question": "What is Tachibana no Moroe's occupation?",
+        "answer": [
+            "poet",
+            "poetess",
+            "bard"
+        ],
+        "text": " Princes.",
+        "eval_predict": "Princes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 146,
+        "question": "What is Susan Kent's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " \"n\u00e9e\" Willoughby, \"n\u00e9e\" Willoughby was the noblewoman memorialized by Lanyer as the wife of Sir John Wingfield, Countess of Kent, at the age of nineteen.",
+        "eval_predict": "\"n\u00e9e\" Willoughby",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 147,
+        "question": "What is Meyer Lutz's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Physician. Meyer Lutz was a German physician and composer of the opera \"Arioso\" (also known as \"Lutz\").",
+        "eval_predict": "Physician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 148,
+        "question": "What is Ludwig Lichtschein's occupation?",
+        "answer": [
+            "rabbi",
+            "Rav"
+        ],
+        "text": " a  German painter.",
+        "eval_predict": "a  German painter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 149,
+        "question": "What is Will Smith's occupation?",
+        "answer": [
+            "film producer",
+            "movie producer",
+            "producer"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 150,
+        "question": "What is Marjorie Margolies-Mezvinsky's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " journalist.",
+        "eval_predict": "journalist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "What is W\u0142adys\u0142aw S\u0142awny's occupation?",
+        "answer": [
+            "photographer",
+            "photog",
+            "photographers"
+        ],
+        "text": " Artist.",
+        "eval_predict": "Artist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 152,
+        "question": "What is Pierre Chatenet's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Chemist. Pierre Chatenet was a French chemist who was awarded the Nobel Prize in Chemistry in 1912 for his work on the isolation of pure vanadium pentoxide.",
+        "eval_predict": "Chemist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 153,
+        "question": "What is Friedrich Carl von Savigny's occupation?",
+        "answer": [
+            "jurist"
+        ],
+        "text": " A jurist.",
+        "eval_predict": "A jurist",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 154,
+        "question": "What is Luciano Vincenzoni's occupation?",
+        "answer": [
+            "screenwriter",
+            "scenarist",
+            "writer",
+            "screen writer",
+            "script writer",
+            "scriptwriter"
+        ],
+        "text": " Formula One driver. Luciano Vincenzoni was an Italian racing driver.",
+        "eval_predict": "Formula One driver",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 155,
+        "question": "What is Thandiswa Mazwai's occupation?",
+        "answer": [
+            "songwriter",
+            "song writer"
+        ],
+        "text": " musician.",
+        "eval_predict": "musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 156,
+        "question": "What is Ameer Sultan's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " filmmaker. Ameer Sultan is an Indian film director, producer, and actor, known for his critically acclaimed films such as Paruthiveeran (2007) and Maalaimalar (2008).",
+        "eval_predict": "filmmaker",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 157,
+        "question": "What is Wenceslao Vinzons's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Wenceslao Vinzons was a former Representative of the Philippines in the Provincial Council of Camarines Norte.",
+        "eval_predict": "Wenceslao Vinzons was a former Representative of the Philippines in the Provincial Council of Camarines Norte",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 158,
+        "question": "What is Maurizio Belpietro's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Maurizio Belpietro is an Italian journalist and television presenter.",
+        "eval_predict": "Maurizio Belpietro is an Italian journalist and television presenter",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.125",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 159,
+        "question": "What is Dash's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Dash is a web application built using Python and React.",
+        "eval_predict": "Dash is a web application built using Python and React",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 160,
+        "question": "What is Baton Haxhiu's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " US Attorney.",
+        "eval_predict": "US Attorney",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 161,
+        "question": "What is Johnson's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Surgeon.",
+        "eval_predict": "Surgeon",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "What is Samuel Wells Williams's occupation?",
+        "answer": [
+            "missionary",
+            "Christian missionary"
+        ],
+        "text": "ublisher. Samuel Wells Williams was an official in the writing of a botanical manual by assisting in the writing of a botanical manual by Samuel Wells Williams.",
+        "eval_predict": "ublisher",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 163,
+        "question": "What is Walter K\u00f6bel's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Politician. Walter K\u00f6bel was a German politician who served as Mayor of R\u00fcsselsheim from 1954 until his sudden death in 1965. In 1963, he entered Hessian State Parliament as a member of the SPD, and in 1965, he was elected as the Mayor of R\u00fcsselsheim, a position he held until his untimely passing. Following his death, he was succeeded as Mayor of R\u00fcsselsheim by Rainer K\u00f6bel, his son, who went on to become the Mayor of Darmstadt in Hesse.",
+        "eval_predict": "Politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 164,
+        "question": "What is Debbie Johnson's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Politician. Debbie Johnson is a former American politician and a former member of the Minnesota Senate, representing District 49, which includes portions of Anoka County in the northern Twin Cities metropolitan area of Minnesota. She was a Republican.",
+        "eval_predict": "Politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 165,
+        "question": "What is John Scurti's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 166,
+        "question": "What is John Barnes's occupation?",
+        "answer": [
+            "monk",
+            "monks"
+        ],
+        "text": " John Barnes is a former English professional footballer who played as a left-back.",
+        "eval_predict": "John Barnes is a former English professional footballer who played as a left-back",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 167,
+        "question": "What is Kekko Fornarelli's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Kekko Fornarelli is an Italian jazz pianist and composer.",
+        "eval_predict": "Kekko Fornarelli is an Italian jazz pianist and composer",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.125",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 168,
+        "question": "What is T Power's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Lee Iacocca, who was an American businessman and the former CEO of Chrysler.",
+        "eval_predict": "Lee Iacocca",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 169,
+        "question": "What is Adil Shamoo's occupation?",
+        "answer": [
+            "biochemist",
+            "biological chemist"
+        ],
+        "text": " Biochemist.",
+        "eval_predict": "Biochemist",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 170,
+        "question": "What is Patrick Mulvany's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Soccer Player.",
+        "eval_predict": "Soccer Player",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "What is Graham Collier's occupation?",
+        "answer": [
+            "bandleader",
+            "Wind band conductor",
+            "Harmony orchestra leader"
+        ],
+        "text": " composer.",
+        "eval_predict": "composer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 172,
+        "question": "What is Arcangelo Ghisleri's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Geographer. Arcangelo Ghisleri was an Italian geographer.",
+        "eval_predict": "Geographer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 173,
+        "question": "What is Carlos Mar\u00eda Ram\u00edrez's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " He was the Minister of Foreign Affairs of Argentina from 1999 to 2001, and later served as the Ambassador to the Holy See, representing Argentina's interests in the Holy See, from 2001 to 2003.",
+        "eval_predict": "He was the Minister of Foreign Affairs of Argentina from 1999 to 2001",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 174,
+        "question": "What is Tina Sloan's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Women's Sports Hall of Fame inductee.",
+        "eval_predict": "Women's Sports Hall of Fame inductee",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "What is Andrew Trischitta's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor. Andrew Trischitta is an American actor known for his roles in several notable films and television shows, including \"One Life to Live\" and \"Ring Pop\".",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 176,
+        "question": "What is Gerard Kennedy's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Author/Politician. Gerard Kennedy is a well-known American author, journalist, and politician.",
+        "eval_predict": "Author/Politician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 177,
+        "question": "What is Giora Godik's occupation?",
+        "answer": [
+            "impresario",
+            "Talent Manager"
+        ],
+        "text": " Doctor",
+        "eval_predict": "Doctor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 178,
+        "question": "What is Lillian Lawrence's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 179,
+        "question": "What is Philip Rosenberg's occupation?",
+        "answer": [
+            "production designer"
+        ],
+        "text": " Philanthropist.",
+        "eval_predict": "Philanthropist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "What is Sudarshan Faakir's occupation?",
+        "answer": [
+            "lyricist",
+            "singer-lyricist"
+        ],
+        "text": " Dancer.",
+        "eval_predict": "Dancer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 181,
+        "question": "What is Shonali Bose's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " Film Director and Writer. She is an Indian film director, writer, and film producer.",
+        "eval_predict": "Film Director and Writer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 182,
+        "question": "What is Bruce Cockburn's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Musician. Bruce Cockburn is a renowned American singer-songwriter and guitarist. His lyrics cover a broad range of topics including human rights, environmental issues, and spirituality.",
+        "eval_predict": "Musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 183,
+        "question": "What is Archibald Thomas Pechey's occupation?",
+        "answer": [
+            "lyricist",
+            "singer-lyricist"
+        ],
+        "text": " Grimble Vallentine's uncle. Archibald Thomas Pechey's uncle was Grimble Vallentine.",
+        "eval_predict": "Grimble Vallentine's uncle",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 184,
+        "question": "What is Thomas Challis's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Businessman. Thomas Challis was a British businessman and Liberal Party politician who held office as a Member of Parliament and as Lord Mayor of London.",
+        "eval_predict": "Businessman",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 185,
+        "question": "What is Mariana Vicente's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Mariana Vicente is a Puerto Rican actress, model, and beauty pageant titleholder who was crowned Miss Universe Puerto Rico 2010 and placed in the Top 10 at the 2010 Miss Universe pageant. She is currently married to Dodgers utility player Enrique Hern\u00e1ndez.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 186,
+        "question": "What is Huntington Wilson's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " United States Assistant Secretary of State. Huntington Wilson was the United States Assistant Secretary of State from 1909 to 1913.",
+        "eval_predict": "United States Assistant Secretary of State",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 187,
+        "question": "What is Gaziza Zhubanova's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Actress. Gaziza Zhubanova is a Kazakh actress.",
+        "eval_predict": "Actress",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 188,
+        "question": "What is Ek Yi Oun's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Military Strategist.",
+        "eval_predict": "Military Strategist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 189,
+        "question": "What is Benjamin Mount's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Benjamin Lundy Mount. He was an American abolitionist and publisher.",
+        "eval_predict": "Benjamin Lundy Mount",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 190,
+        "question": "What is Ivan Ml\u00e1dek's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " recording artist, composer, and comedian.",
+        "eval_predict": "recording artist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 191,
+        "question": "What is Bala's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " A soldier.",
+        "eval_predict": "A soldier",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 192,
+        "question": "What is Steve Tom's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 193,
+        "question": "What is Ilja Rosendahl's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Film and music producer.",
+        "eval_predict": "Film and music producer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 194,
+        "question": "What is Ron Nyswaner's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " Screenwriter.",
+        "eval_predict": "Screenwriter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 195,
+        "question": "What is Thanasis Pafilis's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Politician. He is a Greek politician and a former Member of the European Parliament (MEP) for the Communist Party of Greece. He is a law graduate from the Aristotle University of Thessaloniki. He switched affiliation and joined the Communist Party of Greece in 1991. He is a key figure in Greek politics, having served as a lawmaker and later as a government minister. He is currently a Member of the Central Committee of the Communist Party of Greece.",
+        "eval_predict": "Politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 196,
+        "question": "What is Nicholas Sanduleak's occupation?",
+        "answer": [
+            "astronomer"
+        ],
+        "text": " Astronomer. Nicholas Sanduleak was born in Lackawanna, New York, and did undergraduate work at the Case Institute of Technology in Cleveland. After serving in the Army, he came back to the Case Institute, receiving a B.S. in 1947. Following service, he did graduate work at the Kitt Peak and Cerro Tololo Observatories, receiving a B.S. in 1951 and a doctorate in 1955. His mentor was Victor Manuel Blanco. After working at the Warner Robins National Forest and the Kitt Peak and Cerro Tololo Observatories, Sanduleak came back to the Kitt",
+        "eval_predict": "Astronomer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 197,
+        "question": "What is Christopher Butson's occupation?",
+        "answer": [
+            "priest",
+            "reverend",
+            "priestess"
+        ],
+        "text": " Bishop of Clonfert and Kilmacduagh.",
+        "eval_predict": "Bishop of Clonfert and Kilmacduagh",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 198,
+        "question": "What is Otto Frankel's occupation?",
+        "answer": [
+            "geneticist"
+        ],
+        "text": " author. Otto Herzberg Frankel, commonly known as Otto Frankel, was an Austrian-born British author.",
+        "eval_predict": "author",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 199,
+        "question": "What is Hate Man's occupation?",
+        "answer": [
+            "philosopher"
+        ],
+        "text": " Reporter. Hate Man was a reporter for \"The Man\".",
+        "eval_predict": "Reporter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 200,
+        "question": "What is Rich Brightman's occupation?",
+        "answer": [
+            "singer-songwriter",
+            "singer songwriter",
+            "singer\\/songwriter",
+            "singersongwriter",
+            "singer-songwriter"
+        ],
+        "text": " Singer. Rich Brightman is an American Singer-songwriter.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 201,
+        "question": "What is Mr. Porter's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " Porter's Assistant. This is a reference to Mr. William Porter, a character in the 1937 film \"Oh, Mr Porter!\" played by Will Hay. In the film, Mr. Porter is the stationmaster of a Northern Irish railway station, but he is not a railway worker. He is instead a stationmaster who answers the door and takes passengers to their destinations, but he is not directly involved in the day-to-day running of the station. This leads to some confusion, which is why he is referred to as Mr. William Porter.",
+        "eval_predict": "Porter's Assistant",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 202,
+        "question": "What is Felix Walker's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " U.S. Congressman. Felix Walker was a Democratic U.S. Congressman from Virginia, serving a distinguished term in Congress between 1817 and 1823.",
+        "eval_predict": "U",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 203,
+        "question": "What is Javad Maroufi's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Musician. Jav\u0101d Ma'roufi (1912 in Tehran \u2013 December 7, 1993 in Tehran) was a celebrated Iranian composer and pianist.",
+        "eval_predict": "Musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 204,
+        "question": "What is Franz Seitz Sr.'s occupation?",
+        "answer": [
+            "screenwriter",
+            "scenarist",
+            "writer",
+            "screen writer",
+            "script writer",
+            "scriptwriter"
+        ],
+        "text": " Film director, screenwriter, and film producer. He was a German film director, screenwriter, film producer, and screenwriter. He was a member of the jury at the 16th Berlin International Film Festival. He was also a member of the jury at the 47th Berlin International Film Festival. He was a member of the jury at the 50th Berlin International Film Festival. He was a member of the jury at the 52nd Berlin International Film Festival. He was a member of the jury at the 33rd Berlin International Film Festival. He was a member of the jury at the 13th Moscow International Film",
+        "eval_predict": "Film director",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 205,
+        "question": "What is Chris Jericho's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Professional Wrestler.",
+        "eval_predict": "Professional Wrestler",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 206,
+        "question": "What is Frederick Dundas's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Member of Parliament.",
+        "eval_predict": "Member of Parliament",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 207,
+        "question": "What is Aim's occupation?",
+        "answer": [
+            "disc jockey",
+            "DJ",
+            "dee jay",
+            "dj",
+            "D.J.",
+            "disk jockey",
+            "dee-jay",
+            "deejay",
+            "disquaire",
+            "discaire"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 208,
+        "question": "What is Nadia Giosia's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Nadia Giosia is a Lebanese-Canadian actress and filmmaker.",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 209,
+        "question": "What is Adele Capell, Countess of Essex's occupation?",
+        "answer": [
+            "socialite",
+            "prominent person"
+        ],
+        "text": " Actress.",
+        "eval_predict": "Actress",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 210,
+        "question": "What is Edward Francis Hutton's occupation?",
+        "answer": [
+            "financier"
+        ],
+        "text": " Edward Francis Hutton was an American financier and co-founder of E. F. Hutton & Co., a successful financial firm that played a significant role in the development of the United States financial system.",
+        "eval_predict": "Edward Francis Hutton was an American financier and co-founder of E",
+        "em": "0",
+        "f1": "0.18181818181818182",
+        "prec": "0.1",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 211,
+        "question": "What is Kanye West's occupation?",
+        "answer": [
+            "record producer",
+            "music producer"
+        ],
+        "text": " rapper. Kanye West is a renowned American rapper, singer, songwriter, and record producer.",
+        "eval_predict": "rapper",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "What is Hawthorne James's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " A physician.",
+        "eval_predict": "A physician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "What is S\u0131rr\u0131 S\u00fcreyya \u00d6nder's occupation?",
+        "answer": [
+            "screenwriter",
+            "scenarist",
+            "writer",
+            "screen writer",
+            "script writer",
+            "scriptwriter"
+        ],
+        "text": " politician.",
+        "eval_predict": "politician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 214,
+        "question": "What is Edward Norton's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 215,
+        "question": "What is Linden Ashby's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 216,
+        "question": "What is Lord Frederick Spencer Hamilton's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Politician.",
+        "eval_predict": "Politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 217,
+        "question": "What is Ann Friedman's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Editor, Journalist, Podcaster, and Pie Chart Artist. Ann Friedman is an American magazine editor, journalist, podcaster, and pie chart artist. She writes about gender, politics, and social issues, and is a regular contributor to the Los Angeles-based \"GOOD\" magazine. She also co-hosts the popular \"Tomorrow\" email newsletter and creates her own weekly podcast, \"The Ann Friedman Show\". Friedman began her journalism career as an intern at the \"Los Angeles-based\" \"GOOD\" magazine in 2001. She is also an artist, and her pie charts have been featured in various publications, including the \"Los Angeles",
+        "eval_predict": "Editor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 218,
+        "question": "What is Olav T. Laake's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Judge.",
+        "eval_predict": "Judge",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "What is Carolyn Eisele's occupation?",
+        "answer": [
+            "mathematician"
+        ],
+        "text": " Mathematician and historian of mathematics Carolyn Eisele was an American mathematician and historian of mathematics known as an expert on the works of Charles Sanders Peirce.",
+        "eval_predict": "Mathematician and historian of mathematics Carolyn Eisele was an American mathematician and historian of mathematics known as an expert on the works of Charles Sanders Peirce",
+        "em": "0",
+        "f1": "0.08333333333333333",
+        "prec": "0.043478260869565216",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 220,
+        "question": "What is Jonathan Le Billon's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor. Jonathan Le Billon is a British actor known for working in feature films and television shows.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 221,
+        "question": "What is Mildred Okwo's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " Theater Arts at University of Benin.",
+        "eval_predict": "Theater Arts at University of Benin",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 222,
+        "question": "What is Eliza Lawrence's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Nurse.",
+        "eval_predict": "Nurse",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 223,
+        "question": "What is Charles Combe's occupation?",
+        "answer": [
+            "physician",
+            "physicians",
+            "medical doctor",
+            "medical practitioner",
+            "doctor",
+            "medical doctors"
+        ],
+        "text": " engineer. Charles Combe was a French engineer who lived from 1801 to 1872. He is best known for his work on the construction of the Gustav Eiffel-designed Eiffel Tower. Combe was one of the engineers who worked on the project, and his name is on the side opposite the military academy.",
+        "eval_predict": "engineer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 224,
+        "question": "What is GQ's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " \"Writer\"",
+        "eval_predict": "\"Writer\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 225,
+        "question": "What is John D. Maurice's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Anglican theologian and prolific author.",
+        "eval_predict": "Anglican theologian and prolific author",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 226,
+        "question": "What is Harvey Benge's occupation?",
+        "answer": [
+            "photographer",
+            "photog",
+            "photographers"
+        ],
+        "text": " Photographer.",
+        "eval_predict": "Photographer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 227,
+        "question": "What is William Greaves's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " filmmaker. William Greaves was a documentary filmmaker and a pioneer of African-American filmmaking.",
+        "eval_predict": "filmmaker",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 228,
+        "question": "What is David Joyce's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Pianist. David Joyce (January 27, 1825 \u2013 December 12, 1904) was an American pianist and composer.",
+        "eval_predict": "Pianist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 229,
+        "question": "What is Emmanuel Nnamdi Uba's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Senator.",
+        "eval_predict": "Senator",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 230,
+        "question": "What is Zhu Houren's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " \"Dr.\" Zhu Houren is a Mediacorp actor.",
+        "eval_predict": "\"Dr",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 231,
+        "question": "What is Ayumi Hamasaki's occupation?",
+        "answer": [
+            "lyricist",
+            "singer-lyricist"
+        ],
+        "text": " Singer.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 232,
+        "question": "What is Kristina Lugn's occupation?",
+        "answer": [
+            "playwright",
+            "dramatist",
+            "playwrite",
+            "scriptwriter"
+        ],
+        "text": " Poet and dramatist.",
+        "eval_predict": "Poet and dramatist",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 233,
+        "question": "What is Luca Coscioni's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Luca Coscioni's occupation was that of a doctor.",
+        "eval_predict": "Luca Coscioni's occupation was that of a doctor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 234,
+        "question": "What is Raymond S. Burton's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Baron.",
+        "eval_predict": "Baron",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 235,
+        "question": "What is Beth Hart's occupation?",
+        "answer": [
+            "singer-songwriter",
+            "singer songwriter",
+            "singer\\/songwriter",
+            "singersongwriter",
+            "singer-songwriter"
+        ],
+        "text": " Singer.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 236,
+        "question": "What is Benazir Bhutto's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " She was a politician.",
+        "eval_predict": "She was a politician",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 237,
+        "question": "What is Alan Huckle's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Police Officer.",
+        "eval_predict": "Police Officer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 238,
+        "question": "What is Gunnar Uldall's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Gunnar Uldall was a German politician and former state minister of Economy and Labour in Hamburg. He was a member of the Christian Democratic Union (CDU).",
+        "eval_predict": "Gunnar Uldall was a German politician and former state minister of Economy and Labour in Hamburg",
+        "em": "0",
+        "f1": "0.125",
+        "prec": "0.06666666666666667",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 239,
+        "question": "What is Vishwanath Rao Ringe's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Aacharya of Gwalior Gharana of Hindustani Classical Music.",
+        "eval_predict": "Aacharya of Gwalior Gharana of Hindustani Classical Music",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 240,
+        "question": "What is Alfred Mombert's occupation?",
+        "answer": [
+            "poet",
+            "poetess",
+            "bard"
+        ],
+        "text": " Artist.",
+        "eval_predict": "Artist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "What is Famke Janssen's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Famke Beumer Janssen was born in Amstelveen, Netherlands. She is a Dutch actress who has appeared in several films and television series, including \"Kill Bill\", \"X-Men\", and \"Designated Survivor\". She was born in Amstelveen, Netherlands, where her family had called home for generations. Her parents, both renowned in their respective fields, gave their daughter the surname Janssen, but she retained her birth name. She has two sisters, director Antoinette Beumer and actress Marjolein Beumer, both of whom followed the surname Beumer. Famke Jans",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 242,
+        "question": "What is Sylwester Braun's occupation?",
+        "answer": [
+            "photographer",
+            "photog",
+            "photographers"
+        ],
+        "text": " Photographer.",
+        "eval_predict": "Photographer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 243,
+        "question": "What is Jack Mackenzie's occupation?",
+        "answer": [
+            "civil engineer"
+        ],
+        "text": " Jack Mackenzie was a Canadian civil engineer.",
+        "eval_predict": "Jack Mackenzie was a Canadian civil engineer",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 244,
+        "question": "What is Kiko Mizuhara's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actress. Kiko Mizuhara is an American-Japanese actress who has lived in Japan since childhood. She has participated in the big screen and has been part of Japanese\n\n\nQuestion: What is Kiko Mizuhara's occupation?",
+        "eval_predict": "Actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 245,
+        "question": "What is Michael Radford's occupation?",
+        "answer": [
+            "screenwriter",
+            "scenarist",
+            "writer",
+            "screen writer",
+            "script writer",
+            "scriptwriter"
+        ],
+        "text": " Film Director.",
+        "eval_predict": "Film Director",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 246,
+        "question": "What is Henry Campbell-Bannerman's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Baron Campbell of Clydebank.",
+        "eval_predict": "Baron Campbell of Clydebank",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 247,
+        "question": "What is Robert Voisey's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Composer and producer.",
+        "eval_predict": "Composer and producer",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 248,
+        "question": "What is Richard Vaughan's occupation?",
+        "answer": [
+            "bishop"
+        ],
+        "text": " Filmmaker. The knowledge provided below is a reference to the answer below.\n\nQuestion: What is the answer?",
+        "eval_predict": "Filmmaker",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 249,
+        "question": "What is Brian Eno's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " musician, record producer, and visual artist. He is best known for his pioneering work in ambient music and contributions to rock, pop, and electronic music.",
+        "eval_predict": "musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 250,
+        "question": "What is Ernst Theodor Echtermeyer's occupation?",
+        "answer": [
+            "philosopher"
+        ],
+        "text": " paleontologist. The answer is Echtermeyer's father, Carl Friedrich Echtermeier, was a sculptor. Echtermeyer's son, Ernst Theodor Echtermeyer, was a renowned German scholar and paleontologist.",
+        "eval_predict": "paleontologist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 251,
+        "question": "What is Felicia Chateloin's occupation?",
+        "answer": [
+            "architect"
+        ],
+        "text": " She is a Cuban architect.",
+        "eval_predict": "She is a Cuban architect",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 252,
+        "question": "What is Debra Weeks's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Producer. Debra Weeks is a television producer, director, and executive producer. She is known for her work in the field of reality television, having produced shows such as \"Big Brother\" and \"The Real World\".",
+        "eval_predict": "Producer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 253,
+        "question": "What is Bed\u0159ich Feigl's occupation?",
+        "answer": [
+            "graphic designer"
+        ],
+        "text": " Professor.",
+        "eval_predict": "Professor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 254,
+        "question": "What is Richard Marles's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Richard Marles is an Australian politician and the Shadow Minister for Defence and was briefly the Minister for Trade from July to September 2013 and from July to September 2014. He was briefly the Minister for Immigration and Border Protection from July to September 2013 and was briefly the Minister for Foreign Affairs from July to September 2013. He was briefly the Minister for Defence from July to September 2013 and was briefly the Minister for Trade from July to September 2013. He was briefly the Minister for Immigration and Border Protection from July to September 2013. He was briefly the Minister for Foreign Affairs from July to September",
+        "eval_predict": "Richard Marles is an Australian politician and the Shadow Minister for Defence and was briefly the Minister for Trade from July to September 2013 and from July to September 2014",
+        "em": "0",
+        "f1": "0.07142857142857142",
+        "prec": "0.037037037037037035",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 255,
+        "question": "What is Burna Boy's occupation?",
+        "answer": [
+            "songwriter",
+            "song writer"
+        ],
+        "text": " Musician.",
+        "eval_predict": "Musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 256,
+        "question": "What is Michael Costa's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Fisherman.",
+        "eval_predict": "Fisherman",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 257,
+        "question": "What is Edward F. Cox's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " politician. Specifically, he is the son-in-law of President Richard M. Nixon and is currently the chairman of the New York Republican State Committee.",
+        "eval_predict": "politician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 258,
+        "question": "What is Sven Alkalaj's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Diplomat. Sven Alkalaj is a Bosnian diplomat who served as the country's Foreign Minister from 2012 to 2014 under Prime Minister Nikola \u0160piri\u0107. He is one of the most prominent Bosnian Jews of Sephardic origin and is a longtime member of the Party for Bosnia and Herzegovina (SBiH) led by Haris Silajd\u017ei\u0107. Alkalaj is also a longtime executive secretary of the Party for Bosnia and Herzegovina.",
+        "eval_predict": "Diplomat",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 259,
+        "question": "What is Glenn Gould's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " Composer.",
+        "eval_predict": "Composer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 260,
+        "question": "What is Alex Reid's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Professional Footballer.",
+        "eval_predict": "Professional Footballer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 261,
+        "question": "What is Isabelle Adriani's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Actress, producer, journalist, singer, and author. Isabelle Adriani is an Italian actress, producer, journalist, singer, and author. She has appeared in many films and has produced several movies and TV shows.",
+        "eval_predict": "Actress",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 262,
+        "question": "What is Edward Gunasekara's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " He is a former Sri Lankan former cricketer.",
+        "eval_predict": "He is a former Sri Lankan former cricketer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 263,
+        "question": "What is David M. Westcott's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " A co-editor of \"The New-York Weekly Intelligencer\", and a newspaper editor.",
+        "eval_predict": "A co-editor of \"The New-York Weekly Intelligencer\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 264,
+        "question": "What is Carl Linnaeus's occupation?",
+        "answer": [
+            "physician",
+            "physicians",
+            "medical doctor",
+            "medical practitioner",
+            "doctor",
+            "medical doctors"
+        ],
+        "text": " Botanist.",
+        "eval_predict": "Botanist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 265,
+        "question": "What is Firaq Gorakhpuri's occupation?",
+        "answer": [
+            "poet",
+            "poetess",
+            "bard"
+        ],
+        "text": " Poet. Firaq Gorakhpuri was a writer and poet of the Urdu language.",
+        "eval_predict": "Poet",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 266,
+        "question": "What is Gordie Gosse's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Member of Parliament. Gordie Gosse was a Member of the Nova Scotia House of Assembly.",
+        "eval_predict": "Member of Parliament",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 267,
+        "question": "What is Nenad Popovi\u0107's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Nenad Popovi\u0107 is a Serbian politician and businessman. He has served as the Minister without portfolio of Serbia in charge of innovations and technological development from 29 June 2017. He is also the President of the Democratic Party of Serbia, a political party founded by Nenad Popovi\u0107. He has also served as the Minister without portfolio of Serbia in charge of innovations and technological development from 29 June 2017. He is a former high-ranking official within the Serbian People's Party, the Serbian People's National Assembly group of friends of Russia in the National Assembly of the Republic of Serbia, and the National Assembly of",
+        "eval_predict": "Nenad Popovi\u0107 is a Serbian politician and businessman",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.14285714285714285",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 268,
+        "question": "What is Bj\u00f6rn B\u00f6hning's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " German politician.",
+        "eval_predict": "German politician",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 269,
+        "question": "What is Frederick Berry's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Police Officer. Frederick Berry was a police officer in the United States, serving as a member of the Los Angeles Police Department (LAPD) for over 30 years.",
+        "eval_predict": "Police Officer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 270,
+        "question": "What is Susan Soltero's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " Susan Soltero is a weather forecaster.",
+        "eval_predict": "Susan Soltero is a weather forecaster",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 271,
+        "question": "What is Joseph R. Perella's occupation?",
+        "answer": [
+            "financier"
+        ],
+        "text": " financier.",
+        "eval_predict": "financier",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 272,
+        "question": "What is Stanley Peiris's occupation?",
+        "answer": [
+            "composer"
+        ],
+        "text": " musician. Stanley Peiris was a Sri Lankan musician and a musical composer.",
+        "eval_predict": "musician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 273,
+        "question": "What is P. Palaniappan's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Gynecologist.",
+        "eval_predict": "Gynecologist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 274,
+        "question": "What is Alice's occupation?",
+        "answer": [
+            "singer-songwriter",
+            "singer songwriter",
+            "singer\\/songwriter",
+            "singersongwriter",
+            "singer-songwriter"
+        ],
+        "text": " Alice is a reader of knowledge.",
+        "eval_predict": "Alice is a reader of knowledge",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 275,
+        "question": "What is J. Da Silva's occupation?",
+        "answer": [
+            "cricket umpire",
+            "umpire"
+        ],
+        "text": " Diplomat.",
+        "eval_predict": "Diplomat",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 276,
+        "question": "What is Carsten Carlsen's occupation?",
+        "answer": [
+            "pianist"
+        ],
+        "text": " Kapellmeister.",
+        "eval_predict": "Kapellmeister",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 277,
+        "question": "What is Josh Mankiewicz's occupation?",
+        "answer": [
+            "journalist",
+            "journo",
+            "journalists"
+        ],
+        "text": " a television personality. He is a host on Turner Classic Movies.",
+        "eval_predict": "a television personality",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 278,
+        "question": "What is Shiva Nageswara Rao's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " politician.",
+        "eval_predict": "politician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 279,
+        "question": "What is Abdirizak Haji Hussein's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Diplomat.",
+        "eval_predict": "Diplomat",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 280,
+        "question": "What is Fritz Goos's occupation?",
+        "answer": [
+            "astronomer"
+        ],
+        "text": " Fritz Goos was a German physicist and astronomer.",
+        "eval_predict": "Fritz Goos was a German physicist and astronomer",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.14285714285714285",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 281,
+        "question": "What is Charles A. Gillespie, Jr.'s occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " United States Ambassador.",
+        "eval_predict": "United States Ambassador",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 282,
+        "question": "What is Tharman Shanmugaratnam's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Deputy Prime Minister and Coordinating Minister for Economic and Social Policies. He is a Singaporean politician and economist. He currently holds the position of Deputy Prime Minister and Coordinating Minister for Economic and Social Policies, a senior leadership role in Singapore's government.",
+        "eval_predict": "Deputy Prime Minister and Coordinating Minister for Economic and Social Policies",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 283,
+        "question": "What is Alexander Gadolin's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " A bishop, professor of physics and theology, politician, and statesman. He served as a representative of Sweden in the Swedish Riksdag of the Estates General in 1755.",
+        "eval_predict": "A bishop",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 284,
+        "question": "What is Levi P. Powers's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Historian.",
+        "eval_predict": "Historian",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 285,
+        "question": "What is Kamya Panjabi's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Standup comedy.",
+        "eval_predict": "Standup comedy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 286,
+        "question": "What is Robert Gwilym's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 287,
+        "question": "What is Min's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Min's occupation is a chef.",
+        "eval_predict": "Min's occupation is a chef",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 288,
+        "question": "What is John Strange's occupation?",
+        "answer": [
+            "diplomat"
+        ],
+        "text": " Professor of Systematic Theology.",
+        "eval_predict": "Professor of Systematic Theology",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 289,
+        "question": "What is Everley Gregg's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " actress. The answer is Everley Gregg.",
+        "eval_predict": "actress",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 290,
+        "question": "What is Ruby Rose's occupation?",
+        "answer": [
+            "disc jockey",
+            "DJ",
+            "dee jay",
+            "dj",
+            "D.J.",
+            "disk jockey",
+            "dee-jay",
+            "deejay",
+            "disquaire",
+            "discaire"
+        ],
+        "text": " model, actress, and television presenter.",
+        "eval_predict": "model",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 291,
+        "question": "What is Meg McCall's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " Journalist.",
+        "eval_predict": "Journalist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 292,
+        "question": "What is Walter de la Pole's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " financier and Lord Chancellor of England. His full name was Walter de la Pole, 1st Baron de la Pole. He was the eldest son of Sir William de la Pole (d. 1366) and Catherine Norwich, daughter of Sir Walter Norwich. His younger brother was Edmund de la Pole. He was a key figure during the reign of Edward III of England. As the eldest son of a wool merchant from Hull, he was well-positioned to capitalize on the economic opportunities presented by the decline of the Bardi and Peruzzi families. He served as the Lord Chancellor of England from 1366 to 1369 and later",
+        "eval_predict": "financier and Lord Chancellor of England",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 293,
+        "question": "What is Todd Verow's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Actor.",
+        "eval_predict": "Actor",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 294,
+        "question": "What is Kyaw Swe's occupation?",
+        "answer": [
+            "film director",
+            "movie director",
+            "director",
+            "motion picture director"
+        ],
+        "text": " Kyaw Swe was a film director.",
+        "eval_predict": "Kyaw Swe was a film director",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.4",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 295,
+        "question": "What is Guillaume du Tillot's occupation?",
+        "answer": [
+            "politician",
+            "political leader",
+            "political figure",
+            "polit.",
+            "pol"
+        ],
+        "text": " He was the minister of the Duchy of Parma.",
+        "eval_predict": "He was the minister of the Duchy of Parma",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 296,
+        "question": "What is James J. Gibson's occupation?",
+        "answer": [
+            "psychologist",
+            "psychologists"
+        ],
+        "text": " Psychologist. The question is referring to the knowledge provided below, which states that James J. Gibson received honorary doctorates by Edinburgh and Uppsala Universities, and was elected into the National Academy of Sciences in 1967. This suggests that Gibson's occupation was a Psychologist. The knowledge provided below also states that Gibson received honorary doctorates by Edinburgh and Uppsala Universities, which further supports this answer. The answer is therefore: Psychologist.",
+        "eval_predict": "Psychologist",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 297,
+        "question": "What is Edwin H. Knopf's occupation?",
+        "answer": [
+            "film producer",
+            "movie producer",
+            "producer"
+        ],
+        "text": " Professor of English Emeritus. Edwin H. Knopf (1906-2005) was an American literary critic, editor, and professor. He was born in New York City and passed away in New York City. He is best known for his work as the founder and editor of The New Yorker magazine, which he purchased in 1957.",
+        "eval_predict": "Professor of English Emeritus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 298,
+        "question": "What is Apurba Kishore Bir's occupation?",
+        "answer": [
+            "cinematographer",
+            "director of photography",
+            "DOP"
+        ],
+        "text": " \"Film Director\".",
+        "eval_predict": "\"Film Director\"",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 299,
+        "question": "What is Prince Radu of Romania's occupation?",
+        "answer": [
+            "actor",
+            "actress",
+            "actors",
+            "actresses"
+        ],
+        "text": " Prince of Hohenzollern-Veringen.",
+        "eval_predict": "Prince of Hohenzollern-Veringen",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    }
+]

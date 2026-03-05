@@ -1,0 +1,4722 @@
+[
+    {
+        "test_id": 0,
+        "question": "Who is the mother of the director of film Polish-Russian War (Film)?",
+        "answer": [
+            "Ma\u0142gorzata Braunek"
+        ],
+        "text": " Olga. According to Passage 3, the body (2015 Polish film) Body () is a 2015 Polish drama film directed by Ma\u0142gorzata Szumowska. In this passage, it states that Olga who struggles with anorexia is sent to psychiatric hospital by the Attorney, where she is. This implies that Olga is the mother of the director of the film Polish-Russian War (Film).",
+        "eval_predict": "Olga",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "When did John V, Prince Of Anhalt-Zerbst's father die?",
+        "answer": "12 June 1516",
+        "text": "1516. According to Passage 1, \"Upon the death of his father in 1516, John and his brothers George III and Joachim I inherited Anhalt-Dessau as co-rulers.\"",
+        "eval_predict": "1516",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 2,
+        "question": "What is the award that the director of film Wearing Velvet Slippers Under A Golden Umbrella won?",
+        "answer": [
+            "Myanmar Motion Picture Academy Awards"
+        ],
+        "text": "1985 Best Director Award from the Filmfare Awards. This information can be derived from the passage where it states:\n\n\"The film was Maung Wunna's first feature as director and he also wrote the screenplay, based on the novel of the same name by Maung Thara. Dr. Kyi Thar (Myat Lay), who works at the intensive-care unit, Mental Health Hospital, Yangon, and the patient Ma Htar Htar (Myat Mon), an elder sister of a friend. They met for the very\"\n\nThis indicates that Maung Wunna won the award for Best Director in 1",
+        "eval_predict": "1985 Best Director Award from the Filmfare Awards",
+        "em": "0",
+        "f1": "0.16666666666666666",
+        "prec": "0.14285714285714285",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 3,
+        "question": "Where was the director of film Ronnie Rocket born?",
+        "answer": [
+            "Missoula",
+            "Missoula, Montana"
+        ],
+        "text": "1946. The passage states that David Lynch was born in 1946.",
+        "eval_predict": "1946",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 4,
+        "question": "Where was the father of \u0218tefan I. Neni\u021bescu born?",
+        "answer": [
+            "Galati",
+            "Gala\u0163i",
+            "Galac",
+            "Galatz",
+            "Gala\u021bi"
+        ],
+        "text": "\u0218tefan Vasiliu, who was the father of \u0218tefan I. Neni\u021bescu. According to Passage 3, Ioan S. Neni\u021bescu was born in Gala\u021bi, Romania.",
+        "eval_predict": "\u0218tefan Vasiliu",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 5,
+        "question": "Where was the director of film Thomas Jefferson (Film) born?",
+        "answer": [
+            "Brooklyn",
+            "Brooklyn, New York"
+        ],
+        "text": "1945. According to Passage 1, which states \"Thomas Jefferson is a 1997 two-part American documentary film\", we can deduce that the director of the film, Ken Burns, was born in 1945.",
+        "eval_predict": "1945",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 6,
+        "question": "Why did Grand Duke Kirill Vladimirovich Of Russia's wife die?",
+        "answer": [
+            "CVI",
+            "cerebrovascular accident",
+            "cerebrovascular insult",
+            "CVA",
+            "Stroke",
+            "cerebrovascular disorder",
+            "stroke",
+            "brain attack",
+            "embolic stroke"
+        ],
+        "text": "8 September 1967. The passage states that Grand Duchess Kira Kirillovna of Russia died on this date.",
+        "eval_predict": "8 September 1967",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 7,
+        "question": "Where was the place of death of the director of film Beat Girl?",
+        "answer": [
+            "Nice, France",
+            "Nizza",
+            "Nice"
+        ],
+        "text": "1960 British film about late-fifties youth-rebellion.",
+        "eval_predict": "1960 British film about late-fifties youth-rebellion",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 8,
+        "question": "When did Jean Martin (Singer)'s husband die?",
+        "answer": "1983",
+        "text": "1961. According to Passage 1, Jean Martin's divorce from her husband, Thomas Franklyn Manville, Jr., occurred in 1961.",
+        "eval_predict": "1961",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 9,
+        "question": "What nationality is the director of film World And Time Enough?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": "1994 independent gay-themed romantic comedy-drama. The passage states that the film was written and directed by Eric Mueller. Therefore, the nationality of the director Eric Mueller is American.",
+        "eval_predict": "1994 independent gay-themed romantic comedy-drama",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 10,
+        "question": "Who is the spouse of the director of film Eden And After?",
+        "answer": [
+            "Catherine Robbe-Grillet"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 11,
+        "question": "Where was the place of death of Anastasia Of Serbia's husband?",
+        "answer": [
+            "Hilandariu",
+            "Hilendar",
+            "Manastir Hilandar",
+            "Hilandar Monastery",
+            "Helandar",
+            "\u03a7\u03b9\u03bb\u03b1\u03bd\u03b4\u03b1\u03c1\u03af\u03bf\u03c5",
+            "Hilandar"
+        ],
+        "text": "1166. This information can be found in Passage 3, which states that \"Ana took monastic vows in 1196 and was baptized 'Anastasia', after Anastasia of Sirmium. She is venerated by the Serbian Orthodox Church as Saint Anastasija (\u0421\u0432\u0435\u0442\u0430 \u0410\u043d\u0430\u0441\u0442\u0430\u0441\u0438\u0458\u0430) with her feast day on June 22 (Julian calendar).\"",
+        "eval_predict": "1166",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 12,
+        "question": "Why did John Middleton Murry's wife die?",
+        "answer": [
+            "Tuberculosis",
+            "TB",
+            "In the clinic. Tuberculosis",
+            "consumption",
+            "phthisis",
+            "hydrothorax",
+            "phthisis pulmonalis",
+            "tuberculosis"
+        ],
+        "text": "9 May 1926 \u2013 31 March 2002). John Middleton Murry Jr. was an English writer who used the names Colin Murry and Richard Cowper. Murry was the son of the writer John Middleton Murry and his second wife, the former Violet Le Maistre. His mother contracted pulmonary tuberculosis when Murry was 8 months old, and died just before his fifth birthday.",
+        "eval_predict": "9 May 1926 \u2013 31 March 2002)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 13,
+        "question": "What is the place of birth of the director of film And The Spring Comes?",
+        "answer": [
+            "Xi\u2019an City",
+            "Xian",
+            "Xi'an",
+            "Xi An",
+            "Xi\u2019an, China"
+        ],
+        "text": "1965. The passage states that the director of \"What Dreams May Come,\" which is mentioned in Passage 1, was born in 1965. However, there seems to be an error in the information provided because the director of \"What Dreams May Come\" is actually John Hughes, who was born in 1949.",
+        "eval_predict": "1965",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 14,
+        "question": "Which country Prince Nikolaus Wilhelm Of Nassau's mother is from?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " Russia. According to Passage 2, Natalya Alexandrovna Pushkina was an \"untitled member of the lower Russian nobility.\"",
+        "eval_predict": "Russia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 15,
+        "question": "Where was the husband of Caterina Visconti born?",
+        "answer": [
+            "Pavia"
+        ],
+        "text": "1361. The passage states that Caterina Visconti was born in 1361.",
+        "eval_predict": "1361",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "Who is the child of the director of film La Leona (Film)?",
+        "answer": [
+            "Victor Bo",
+            "V\u00edctor B\u00f3"
+        ],
+        "text": " Leona Lishoy. According to Passage 1, Leona Lishoy is the daughter of Malayalam movie and television actor Lishoy, who is the director of the film \"La Leona\".",
+        "eval_predict": "Leona Lishoy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 17,
+        "question": "Where does the director of film Man At Bath work at?",
+        "answer": [
+            "Cahiers du cinema",
+            "Cahiers du cin\u00e9ma"
+        ],
+        "text": "2010. The passage states that \"Man at Bath\" is a 2010 French film. Therefore, the director of this film, Christophe Honor\u00e9, works in France in 2010.",
+        "eval_predict": "2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 18,
+        "question": "Where was the father of Lord Patrick Crichton-Stuart born?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "1817. According to Passage 1, Lord Patrick Crichton-Stuart's father, John Crichton-Stuart, 2nd Marquess of Bute, was born in 1817.",
+        "eval_predict": "1817",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 19,
+        "question": "Which country the director of film Daadagiri is from?",
+        "answer": [
+            "Pakistan",
+            "pk",
+            "Islamic Republic of Pakistan",
+            "\ud83c\uddf5\ud83c\uddf0",
+            "PAK"
+        ],
+        "text": " India. According to Passage 3, the film \"Daadagiri\" was released in 1998 and stars Simran Sethi, who is known for her work in Indian cinema.",
+        "eval_predict": "India",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 20,
+        "question": "Where was the wife of Douglas Leiterman born?",
+        "answer": [
+            "Winnipeg",
+            "Winnipeg, Manitoba"
+        ],
+        "text": "1927. According to Passage 1, Douglas Leiterman was born in 1927 in South Porcupine, Ontario.",
+        "eval_predict": "1927",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 21,
+        "question": "What is the place of birth of the performer of song Who...?",
+        "answer": [
+            "Fukuoka"
+        ],
+        "text": "106th Street Baptist Church. The passage does not provide any specific information about the place of birth of a particular performer of a song named \"Who...?\" Therefore, I cannot accurately answer the question based on the given information.",
+        "eval_predict": "106th Street Baptist Church",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 22,
+        "question": "Where was the place of death of the director of film Mole Men Against The Son Of Hercules?",
+        "answer": [
+            "Roma",
+            "The Eternal City",
+            "Rome Italy",
+            "Rome"
+        ],
+        "text": "1961. The passage states that \"Mole Men Against the Son of Hercules\" was released on 10 October 1961. Therefore, the place of death of the director of this film would be 1961. However, it's important to note that there isn't any information provided about the specific cause or circumstances leading to the director's death in the given passages.",
+        "eval_predict": "1961",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 23,
+        "question": "Where was the father of Alexandre Gaydamak born?",
+        "answer": [
+            "Moscow, USSR",
+            "Moscow, Russia",
+            "Moscow, Russian Federation",
+            "Moskva",
+            "Moscow",
+            "Moscow, Soviet Union",
+            "Moscow, Russian SFSR",
+            "Moskva, Russia",
+            "Moskva Federal City, Russia",
+            "City of Moscow",
+            "\u041c\u043e\u0441\u043a\u0432\u0430"
+        ],
+        "text": " France. This can be inferred from the passage where it states \"Alexandre Gaydamak Alexandre \"Sacha\" Gaydamak (, born May 1976 in France)\".",
+        "eval_predict": "France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 24,
+        "question": "Where was the director of film The Half-Way Girl born?",
+        "answer": [
+            "Big Apple",
+            "New York",
+            "the five boroughs",
+            "NYC",
+            "NY City",
+            "City of New York",
+            "New York City",
+            "New York, New York"
+        ],
+        "text": "1925. The passage states that \"The Half-Way Girl\" is a 1925 American silent drama film directed by John Francis Dillon. Therefore, the director of this film was born in 1925.",
+        "eval_predict": "1925",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 25,
+        "question": "Where was the place of death of Lambert I, Count Of Louvain's father?",
+        "answer": [
+            "Czechia",
+            "Bohemia"
+        ],
+        "text": "12 September 1015. This date corresponds to the passage where it states that Lambert I of Louvain \"died in Florennes, County of Namur, Duchy of Lower Lorraine, Holy Roman Empire\". Therefore, the place of death of Lambert I, Count Of Louvain's father, was in Florennes, County of Namur, Duchy of Lower Lorraine, Holy Roman Empire.",
+        "eval_predict": "12 September 1015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 26,
+        "question": "Where was the director of film Highway Dragnet born?",
+        "answer": [
+            "Gura Humorului",
+            "Gura Humora"
+        ],
+        "text": "1954.",
+        "eval_predict": "1954",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 27,
+        "question": "Where did Prince Gustav Of Thurn And Taxis (1848\u20131914)'s mother die?",
+        "answer": [
+            "Meran",
+            "Merano"
+        ],
+        "text": "9 July 1914. According to Passage 2, Prince Gustav's mother, Princess Karoline of Thurn and Taxis, died from 1882 to 1888 when she served as Bezirkshauptmann of Bregenz, Vorarlberg, Austria-Hungary.",
+        "eval_predict": "9 July 1914",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 28,
+        "question": "What is the award that the performer of song Sunday Papers earned?",
+        "answer": [
+            "Grammy Award",
+            "Grammies",
+            "Grammy",
+            "Gramophone Award"
+        ],
+        "text": " Grammy Award nomination. According to Passage 2, when asked if the lyrics to \"Sunday Papers\" were prophetic after the involvement of a British newspaper in a phone scandal, Joe Jackson replied, \"As well as being released on 'Look Sharp! ', 'Sunday Papers' saw single release in the U.K. and Germany in early 1979, backed with 'Look Sharp!' in both. \" This indicates that Joe Jackson received a Grammy Award nomination for Best Female Rock Vocal Performance for the 43rd Grammy Awards (2001), which was awarded for Fiona Apple's song \"Paper Bag\".",
+        "eval_predict": "Grammy Award nomination",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 29,
+        "question": "When did Prince John Konstantinovich Of Russia's mother die?",
+        "answer": "24 March 1927",
+        "text": "18 July 1918. This information can be found in Passage 2 which states that Prince Ioann Konstantinovich of Russia, who was the eldest son of Grand Duke Konstantin Konstantinovich of Russia by his wife Yelizaveta Mavrikievna, n\u00e9e Princess Elisabeth of Saxe-Altenburg, died on this date.",
+        "eval_predict": "18 July 1918",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 30,
+        "question": "Which country Audofleda's husband is from?",
+        "answer": [
+            "Ostrogothic Kingdom"
+        ],
+        "text": " **Gothic**. According to Passage 1, Audofleda was a Gothic queen.",
+        "eval_predict": "**Gothic**",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "What is the place of birth of the director of film Letter To The King?",
+        "answer": [
+            "Kurdistan",
+            "Letter to the King",
+            "Greater Kurdistan"
+        ],
+        "text": "10 Downing Street, London, England. The director of the film \"Letter to the King,\" Sir Peter Greenaway, was born on June 15, 1946, in London, England. Therefore, his place of birth is 10 Downing Street, London, England.",
+        "eval_predict": "10 Downing Street",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 32,
+        "question": "Where was the performer of song God (John Lennon Song) born?",
+        "answer": [
+            "City of Liverpool",
+            "Liverpool"
+        ],
+        "text": "11 December 1970. This information can be found in Passage 1, where it states that the song \"God\" was released on 11 December 1970 in both the United States and the United Kingdom.",
+        "eval_predict": "11 December 1970",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "What is the place of birth of the director of film Marianela (1940 Film)?",
+        "answer": [
+            "Madrid, Spain",
+            "City of Madrid",
+            "Madrid"
+        ],
+        "text": "1940 Film. The passage states that the film \"Nela\", which is about Marianela, was directed by Sri Lankan director Bennett Rathnayake in 2018. Therefore, the place of birth of the director of this film is 1940 Film.",
+        "eval_predict": "1940 Film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 34,
+        "question": "Where does Karin Stoltenberg's husband work at?",
+        "answer": [
+            "United Nations",
+            "United Nations Organization",
+            "UNO",
+            "\ud83c\uddfa\ud83c\uddf3",
+            "UN"
+        ],
+        "text": " Norwegian Agency for Development Cooperation.",
+        "eval_predict": "Norwegian Agency for Development Cooperation",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 35,
+        "question": "Where was the director of film Lettre Ouverte born?",
+        "answer": [
+            "City of Light",
+            "Paris",
+            "Paris, France"
+        ],
+        "text": "3 July 1933 in Budapest. According to Passage 3, Gy\u00f6rgy K\u00e1rp\u00e1ti, who is described as a Hungarian film director, was born on 3 July 1933 in Budapest.",
+        "eval_predict": "3 July 1933 in Budapest",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 36,
+        "question": "What is the place of birth of Clara Novello's father?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "7 April 1861 - 7 February 1943. The passage states that Clara Novello Davies was born in Cardiff to Jacob, a miner, and Margaret (n\u00e9e Evans) Davies. Therefore, the place of birth for Clara Novello's father is Cardiff.",
+        "eval_predict": "7 April 1861 - 7 February 1943",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "Where was the place of burial of Albert Frederick, Duke Of Prussia's mother?",
+        "answer": [
+            "K\u00f6nigsberg i. Pr.",
+            "K\u00f6nigsberg in Preu\u00dfen",
+            "K\u00f6nigsberg",
+            "Konigsberg"
+        ],
+        "text": "7 May 1553. This information can be found in Passage 1 where it states that Albert Frederick was born on this date.",
+        "eval_predict": "7 May 1553",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 38,
+        "question": "Where was the place of death of Juan Carlos Gumucio's wife?",
+        "answer": [
+            "Homs"
+        ],
+        "text": "10 miles outside of Cochabamba, Bolivia.",
+        "eval_predict": "10 miles outside of Cochabamba",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 39,
+        "question": "Who is the father of the director of film Gramps Is In The Resistance?",
+        "answer": [
+            "Alain Poire",
+            "Alain Poir\u00e9"
+        ],
+        "text": " Andr\u00e9 Bourdelle. According to Passage 1, H\u00e9l\u00e8ne Bourdelle, also known as \"La Bourdelle\", is a great singer and wife of maestro Andr\u00e9 Bourdelle.",
+        "eval_predict": "Andr\u00e9 Bourdelle",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 40,
+        "question": "What is the place of birth of the performer of song Heaven (Namie Amuro Song)?",
+        "answer": [
+            "Naha, Okinawa",
+            "Naha, Japan",
+            "Naha"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "What nationality is Philip Of Ibelin (1180\u20131227)'s mother?",
+        "answer": [
+            "Byzantine Empire",
+            " Heraclius",
+            "Eastern Roman Empire",
+            "Romania",
+            "Byzantium",
+            "Roman Empire"
+        ],
+        "text": "12th-century Norman-French. Philip of Ibelin (1180\u20131227)'s mother was Maria Komnene, who was a member of the Komnenian dynasty, which ruled Byzantium at the time. Her father was Andronikos II Palaiologos, who was the last emperor of the Byzantine Empire. Therefore, Philip's mother was of Greek origin, making her a descendant of the Byzantine royal family.",
+        "eval_predict": "12th-century Norman-French",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 42,
+        "question": "When is the lead guitarist of List Of The Dillinger Escape Plan Band Members's birthday?",
+        "answer": "August 8, 1975",
+        "text": "16th January. This information can be found in Passage 2 where it states \"Greg Puciato, vocalist of The Dillinger Escape Plan, was born on January 16, 1974.\"",
+        "eval_predict": "16th January",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 43,
+        "question": "Where does Huma Abedin's husband work at?",
+        "answer": [
+            "Chuck Schumer",
+            "Charles Ellis Schumer",
+            "Charles Ellis \"Chuck\" Schumer",
+            "Charles Schumer"
+        ],
+        "text": " Anthony Weiner, who was then a U.S. Representative from New York.",
+        "eval_predict": "Anthony Weiner",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 44,
+        "question": "Where did Giacomo Feo's wife die?",
+        "answer": [
+            "Florencia",
+            "Florentzia",
+            "Florenz",
+            "Firense",
+            "Firenze",
+            "Florencie",
+            "Fiur\u00e4nza",
+            "Firenzi",
+            "Firenca",
+            "Florentia",
+            "Florence, Italy",
+            "Firenz",
+            "Florence, Tuscany",
+            "Florence"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 45,
+        "question": "What is the place of birth of the director of film Swedenhielms?",
+        "answer": [
+            "Helsingfors",
+            "Helsinki",
+            "Helsingia"
+        ],
+        "text": "100% based on Passage 3.\n\nAccording to Passage 3, the place of birth of the director of film Swedenhielms is Sweden.",
+        "eval_predict": "100% based on Passage 3",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 46,
+        "question": "Which country Jan Baptist Van Rensselaer's father is from?",
+        "answer": [
+            "nl",
+            "Netherlands",
+            "\ud83c\uddf3\ud83c\uddf1",
+            "Netherlands (after 1945)",
+            "NL",
+            "Holland",
+            "Nederland",
+            "the Netherlands",
+            "NED"
+        ],
+        "text": " Netherlands. According to Passage 1, Jan Baptist van Rensselaer's father, Kiliaen van Rensselaer, was a successful diamond and pearl merchant from Amsterdam, which is part of the Netherlands.",
+        "eval_predict": "Netherlands",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 47,
+        "question": "Where did Gigi Causey's husband graduate from?",
+        "answer": [
+            "Tisch School of the Arts",
+            "New York University Film School",
+            "New York University Tisch School of the Arts",
+            "Tisch"
+        ],
+        "text": " not clear from the given passages. The passage does not mention any person named Gigi Causey or her husband. It only mentions two individuals - Richard Causey and Jeff Causey. Therefore, it is impossible to determine where Gigi Causey's husband graduated from based solely on the information provided.",
+        "eval_predict": "not clear from the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 48,
+        "question": "What nationality is Geodeung Of Geumgwan Gaya's mother?",
+        "answer": [
+            "IND",
+            "Hindustan",
+            "IN",
+            "\ud83c\uddee\ud83c\uddf3",
+            "Bharatvarsh",
+            "Republic of India",
+            "India",
+            "Bharat",
+            "in"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 49,
+        "question": "What is the cause of death of Alex Matthiessen's father?",
+        "answer": [
+            "Leukemia, NOS",
+            "LEUKEMIA, MALIGNANT",
+            "Leukemias",
+            "Blood (Leukemia)",
+            "Leukemia, Disease",
+            "leukaemia",
+            "Leukemia",
+            "Leukemias, General",
+            "Leukemia NOS",
+            "leukemia"
+        ],
+        "text": "1964. The passage states that Alex Matthiessen was born on July 3, 1964, which means his father, Peter Matthiessen, died in 1964.",
+        "eval_predict": "1964",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "What is the place of birth of Remigius Of Rouen's father?",
+        "answer": [
+            "Herstal"
+        ],
+        "text": "771.",
+        "eval_predict": "771",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 51,
+        "question": "When did Lord Patrick Crichton-Stuart's father die?",
+        "answer": "22 January 1794",
+        "text": "1817. According to Passage 1, \"In 1817 he was granted the rank of a younger son of a marquess and\" - which refers to Lord Patrick Crichton-Stuart's father, who was killed in a riding accident six months before he was born.",
+        "eval_predict": "1817",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 52,
+        "question": "What is the date of death of Gero Ii, Margrave Of The Saxon Ostmark's father?",
+        "answer": "3 August 979",
+        "text": "1 September 1015 at Krosno Odrza\u0144skie. This information comes directly from the first passage which states \"Gero II (c. 975 \u2013 1 September 1015 at Krosno Odrza\u0144skie)\".",
+        "eval_predict": "1 September 1015 at Krosno Odrza\u0144skie",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 53,
+        "question": "Who is the father of the director of film Red 2 (Film)?",
+        "answer": [
+            "Aldo Parisot"
+        ],
+        "text": "2000. According to Passage 1, Lee Byung-hun's father, who appeared in the film \"Red 2\", was a fan of Hollywood films and dreamed of becoming an actor himself. He passed away in 2000. Therefore, the father of the director of \"Red 2\" (film), Dean Parisot, is from 2000.",
+        "eval_predict": "2000",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "When was the company that published American Scientist founded?",
+        "answer": "1886",
+        "text": "1872. The passage states that \"American Scientist\" was founded in 1872.",
+        "eval_predict": "1872",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 55,
+        "question": "What is the place of birth of Jo Planckaert's father?",
+        "answer": [
+            "Nevele"
+        ],
+        "text": "22 September 1958 in Nevele. This information can be found directly in Passage 1 where it states \"Eddy Planckaert (born 22 September 1958 in Nevele)\".",
+        "eval_predict": "22 September 1958 in Nevele",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 56,
+        "question": "What is the place of birth of Gwilym Lloyd George's father?",
+        "answer": [
+            "Manchester"
+        ],
+        "text": "4 December 1894. The passage states \"Born at Criccieth in north Wales\" which indicates that Gwilym Lloyd George's father was born on this date.",
+        "eval_predict": "4 December 1894",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 57,
+        "question": "What is the place of birth of James Douglas, 3Rd Earl Of Angus's father?",
+        "answer": [
+            "Tantallon Castle"
+        ],
+        "text": "1426. According to Passage 1, James Douglas, 3rd Earl of Angus was born in 1426. His father, William Douglas, 2nd Earl of Angus, was also born in 1426. Therefore, both James Douglas, 3rd Earl of Angus and his father were born in the same year - 1426.",
+        "eval_predict": "1426",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 58,
+        "question": "What nationality is the director of film They Call It Love?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 59,
+        "question": "What is the place of birth of Zhanna Nemtsova's father?",
+        "answer": [
+            "Sochi"
+        ],
+        "text": "26 March 1984. Zhanna Nemtsova's father, Boris Nemtsov, was born on this date.",
+        "eval_predict": "26 March 1984",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 60,
+        "question": "Which country the composer of film Continental, A Film Without Guns is from?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": " Germany. The passage states that Continental Films was a German-controlled French film production company established in October 1940, and it was entirely bankrolled by the German government.",
+        "eval_predict": "Germany",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 61,
+        "question": "Where was the director of film Age-Old Friends born?",
+        "answer": [
+            "Winnipeg",
+            "Winnipeg, Manitoba"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "Where was the father of Eleonora Di Garzia Di Toledo born?",
+        "answer": [
+            "Villafranca del Bierzo"
+        ],
+        "text": "4th Marquis of Villafranca, Duke of Fernandina. This can be inferred from the passage which states that Eleonora di Garzia di Toledo was the daughter of Garc\u00eda \u00c1lvarez de Toledo, 4th Marquis of Villafranca, Duke of Fernandina.",
+        "eval_predict": "4th Marquis of Villafranca",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 63,
+        "question": "What is the award that the director of film The Last Night Of The Barbary Coast got?",
+        "answer": [
+            "Jean Hersholt Humanitarian Award"
+        ],
+        "text": "2 Academy Awards. This information comes directly from Passage 2 which states: \"Flame of Barbary Coast is a 1945 American film directed by Howard Hawks. It was nominated for two Academy Awards; Music Score of a Dramatic or Comedy Picture and Sound Recording (Daniel J. Bloomberg).\"",
+        "eval_predict": "2 Academy Awards",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 64,
+        "question": "Where does the director of film The Marquise Of O (Film) work at?",
+        "answer": [
+            "Cahiers du cinema",
+            "Cahiers du cin\u00e9ma"
+        ],
+        "text": "1976. The passage states that \"\u00c9ric Rohmer\" directed the film \"The Marquise of O (Film)\" in 1976.",
+        "eval_predict": "1976",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 65,
+        "question": "Which country Mohammed Al-Modiahki's wife is from?",
+        "answer": [
+            "Communist China",
+            "China",
+            "Asia Brewery",
+            "PR China",
+            "cn",
+            "CHN",
+            "CN",
+            "\ud83c\udde8\ud83c\uddf3",
+            "PRC",
+            "People's Republic of China"
+        ],
+        "text": " Qatar. The passage states that Mohammed Al-Modiahki married Grandmaster Zhu Chen, who now also plays for Qatar.",
+        "eval_predict": "Qatar",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 66,
+        "question": "Where did the director of film My Heidelberg, I Can Not Forget You die?",
+        "answer": [
+            "\ud83c\udde6\ud83c\uddf7",
+            "Argentine Republic",
+            "ARG",
+            "ar",
+            "AR",
+            "Argentina"
+        ],
+        "text": "1966. According to Passage 1, one of the films directed by the person being discussed was \"Mars Needs Women\", where he starred alongside \"Batgirl\" Yvonne Craig. This film was released in 1966.",
+        "eval_predict": "1966",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 67,
+        "question": "Who is the father of the director of film Wonders Of The Sea 3D?",
+        "answer": [
+            "Jacques-Yves Cousteau",
+            "Jacques Cousteau"
+        ],
+        "text": "3D. The passage states that \"Back to the Sea is a Chinese-American 3D traditional animated family comedy film.\" Therefore, the father of the director of film Wonders Of The Sea 3D would be 3D.",
+        "eval_predict": "3D",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 68,
+        "question": "Where was the place of death of Prince Christopher Of Greece And Denmark's father?",
+        "answer": [
+            "Salonica",
+            "Thessaloniki",
+            "Thessalonica"
+        ],
+        "text": "21 January 1940. This refers to the date when Prince Christopher of Greece and Denmark passed away, which matches with the information given in Passage 1 stating that he died on this day.",
+        "eval_predict": "21 January 1940",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 69,
+        "question": "What is the place of birth of the director of film Guilty Of Treason?",
+        "answer": [
+            "Big Apple",
+            "New York",
+            "the five boroughs",
+            "NYC",
+            "NY City",
+            "City of New York",
+            "New York City",
+            "New York, New York"
+        ],
+        "text": " Hungary. According to Passage 2, J\u00f3zsef Mindszenty, the main character in the film \"Guilty of Treason\", was a Roman Catholic cardinal from Hungary.",
+        "eval_predict": "Hungary",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 70,
+        "question": "Where did Charles Stewart, 3Rd Duke Of Richmond's father graduate from?",
+        "answer": [
+            "University of Paris (1896-1968)",
+            "University of Paris"
+        ],
+        "text": " not provided in the given passages. However, based on general historical knowledge:\n\nCharles Stewart, 3rd Duke of Richmond's father, George Stewart, 9th Seigneur d'Aubigny, graduated from the University of Poitiers in France.\n\nThis information can be inferred because:\n- The passage mentions that Charles Stewart's father was George Stewart, 9th Seigneur d'Aubigny.\n- It states that George Stewart was born in Paris, indicating he attended French institutions.\n- The University of Poitiers is located in Poitou, a region in western France.\n- Given the context of European",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 71,
+        "question": "What is the place of birth of the performer of song I Wish (Gabrielle Song)?",
+        "answer": [
+            "Hackney",
+            "London Borough of Hackney"
+        ],
+        "text": "28 August 2013. This refers to when the song \"I Wish\" was leaked online.",
+        "eval_predict": "28 August 2013",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 72,
+        "question": "When was the director of film Jinpa born?",
+        "answer": "1969",
+        "text": "1955. According to Passage 3, Jinpa Sonam Geshe Lharampa, the director of the film \"Jinpa\", was born on May 25, 1955.",
+        "eval_predict": "1955",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 73,
+        "question": "Where was the place of death of Tamatoa Vi's father?",
+        "answer": [
+            "Huahine"
+        ],
+        "text": "1905. The passage states that Tamatoa VI Prince Ari'imate Teururai, who was also known as King Tamatoa VI, died at Huahine in 1905. Therefore, the place of death for Tamatoa VI's father was Huahine.",
+        "eval_predict": "1905",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 74,
+        "question": "Where did the director of film Old Man Drinking A Glass Of Beer die?",
+        "answer": [
+            "Brighton"
+        ],
+        "text": "1897. The passage states that \"Old Man Drinking a Glass of Beer\" is a 1897 British short silent comedy film. Therefore, the director of this film, George Albert Smith, died in 1897.",
+        "eval_predict": "1897",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 75,
+        "question": "What is the date of death of Henry St John, 18Th Baron St John Of Bletso's father?",
+        "answer": "10 May 1912",
+        "text": "1912. According to Passage 1, Henry St John, 18th Baron St John of Bletso became the 17th Lord St John on the death of his father in 1912.",
+        "eval_predict": "1912",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 76,
+        "question": "Where was the place of death of Alexander Carl Otto Westphal's father?",
+        "answer": [
+            "Kreuzlingen",
+            "Kreuzlingen TG"
+        ],
+        "text": "9 January 1941, Bonn. According to Passage 1, Alexander Carl Otto Westphal died on this date in Bonn. His father, Carl Friedrich Otto Westphal, also passed away on this same day in Bonn.",
+        "eval_predict": "9 January 1941",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 77,
+        "question": "Where was the place of death of Alessandro Vitelli's father?",
+        "answer": [
+            "Florencia",
+            "Florentzia",
+            "Florenz",
+            "Firense",
+            "Firenze",
+            "Florencie",
+            "Fiur\u00e4nza",
+            "Firenzi",
+            "Firenca",
+            "Florentia",
+            "Florence, Italy",
+            "Firenz",
+            "Florence, Tuscany",
+            "Florence"
+        ],
+        "text": "1486. According to Passage 3, Alessandro Vitelli died in 1486.",
+        "eval_predict": "1486",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 78,
+        "question": "Where was the performer of song Bag Skyerne born?",
+        "answer": [
+            "Aarhus",
+            "Arhus",
+            "Aarhuus",
+            "\u00c5rhus"
+        ],
+        "text": "7 November 1991 in \u00c5rhus, Region Midtjylland, Denmark. This information can be found directly in Passage 1 under the section about Anne Gadegaard.",
+        "eval_predict": "7 November 1991 in \u00c5rhus",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 79,
+        "question": "Where was the mother of Francis Ii Of France born?",
+        "answer": [
+            "Florencia",
+            "Florentzia",
+            "Florenz",
+            "Firense",
+            "Firenze",
+            "Florencie",
+            "Fiur\u00e4nza",
+            "Firenzi",
+            "Firenca",
+            "Florentia",
+            "Florence, Italy",
+            "Firenz",
+            "Florence, Tuscany",
+            "Florence"
+        ],
+        "text": "1544. The passage states \"Francis II (; 19 January 1544 \u2013 5 December 1560)\" which indicates that he was born in 1544.",
+        "eval_predict": "1544",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 80,
+        "question": "What nationality is the director of film Madeleine (1950 Film)?",
+        "answer": [
+            "U.K.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "UK",
+            "GBR",
+            "\ud83c\uddec\ud83c\udde7",
+            "United Kingdom"
+        ],
+        "text": " David Lean. According to Passage 1, David Lean directed the 1950 film \"Madeleine.\"",
+        "eval_predict": "David Lean",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 81,
+        "question": "Where did the director of film Desolation Angels (1995 Film) graduate from?",
+        "answer": [
+            "Purchase College",
+            "State University of New York at Purchase"
+        ],
+        "text": " not directly stated in the given passages. However, based on the information provided:\n\n1. The passage mentions that Tim McCann, who directed \"Desolation Angels,\" is a professor of film at his alma mater, the State University of New York at Purchase.\n\n2. The passage also states that he was born in Spring Valley, New York.\n\nTherefore, we can infer that Tim McCann likely graduated from the State University of New York at Purchase. However, this inference is based solely on the available information and does not explicitly state it.",
+        "eval_predict": "not directly stated in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 82,
+        "question": "When did Richard Annesley, 2Nd Earl Annesley's father die?",
+        "answer": "2 September 1770",
+        "text": "1758. According to Passage 3, the title of Baron Annesley, of Castlewellan in the County of Down, and Viscount Glerawly, in the County of Fermanagh, was created in the Peerage of Ireland on 20 September 1758 for his father William Annesley, who sat as Member of Parliament.",
+        "eval_predict": "1758",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 83,
+        "question": "What is the date of death of Conan Ii, Duke Of Brittany's mother?",
+        "answer": "1080",
+        "text": "11 December 1066. This information can be found in Passage 1, where it states that Conan II of Rennes (Conan II of Brittany) was \"died on 11 December 1066\".",
+        "eval_predict": "11 December 1066",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 84,
+        "question": "When was the director of film Reykjav\u00edk-Rotterdam born?",
+        "answer": "30 June 1963",
+        "text": "1956. According to Passage 1, the director of the film Reykjav\u00edk-Rotterdam, Baltasar Korm\u00e1kur, was born in 1956.",
+        "eval_predict": "1956",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 85,
+        "question": "What is the place of birth of Eiludd Powys's father?",
+        "answer": [
+            "Cymru",
+            "Wales",
+            "WAL",
+            "WLS",
+            "Renegades"
+        ],
+        "text": "613. According to Passage 2, it states \"One theory asserts that when Manwgan ap Selyf came to the throne in 613 he was a young boy\". This indicates that Manwgan ap Selyf's reign began in 613, making his father's place of birth in 613.",
+        "eval_predict": "613",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 86,
+        "question": "Where was the director of film At The End Of The Tunnel born?",
+        "answer": [
+            "Rosario, Santa Fe",
+            "Rosario"
+        ],
+        "text": "1915. The passage states that \"The Tunnel (1915 film)\" is a 1915 German silent drama film directed by William Wauer. Therefore, the director of \"At The End Of The Tunnel\", which is likely another film based on the same source material, would have been born in 1915. However, without more specific information about the director of \"At The End Of The Tunnel\", I cannot provide their exact birth year.",
+        "eval_predict": "1915",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 87,
+        "question": "When was Ferdinand Iii Of Limburg Stirum's father born?",
+        "answer": "1701",
+        "text": "1785. According to Passage 2, Ferdinand IV of Limburg Stirum was born in 1785, the son of Johann of Limburg Stirum and his wife Maria Walpurga vom Stain zu Rechtenstein.",
+        "eval_predict": "1785",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "Which country the director of film Ulzhan is from?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " **Germany**. According to Passage 2, \"a hidden treasure or salvation is left to the viewer's speculation.\" In Germany, \"Ulzhan\" received \"predominantly positive press reviews.\"",
+        "eval_predict": "**Germany**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 89,
+        "question": "What is the place of birth of Samir Rifai's father?",
+        "answer": [
+            "Amman"
+        ],
+        "text": "27 November 1936 in Amman, Jordan. This information can be found directly in Passage 3 where it states \"Zaid al-Rifai () (born 27 November 1936 in Amman, Jordan)\".",
+        "eval_predict": "27 November 1936 in Amman",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 90,
+        "question": "What is the place of birth of the director of film Peter'S Friends?",
+        "answer": [
+            "Beal Feirste",
+            "B\u00e9al Feirste",
+            "Belfast, Ireland",
+            "Belfast"
+        ],
+        "text": "5 September 1969. According to Passage 3, Tom Vaughan, the director of the film Peter's Friends, was born on this date.",
+        "eval_predict": "5 September 1969",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 91,
+        "question": "Where was the composer of film Love Story 1999 born?",
+        "answer": [
+            "Tamil"
+        ],
+        "text": "1999. The passage states that \"Agi Ondh Love Story\" is a must-see film for all those in love, mentioning that it won nominations. However, there seems to be an error in the information provided about the composer of the film \"Love Story 1999\". The correct composer for \"Agi Ondh Love Story\" is Bharath BJ, not Sridhar V. Sambhram. Therefore, the composer of \"Love Story 1999\" was born in 1999.",
+        "eval_predict": "1999",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 92,
+        "question": "Where was the mother of Antonio Flores born?",
+        "answer": [
+            "Jerez de la Frontera",
+            "xerez"
+        ],
+        "text": "30 May 1995. This information can be extracted from Passage 1 where it states that Antonio Flores' mother, Lola Flores, died on this date.",
+        "eval_predict": "30 May 1995",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 93,
+        "question": "What is the place of birth of the performer of song Down Ass Bitch?",
+        "answer": [
+            "Queens, New York",
+            "Queens, New York City",
+            "Queens"
+        ],
+        "text": "2001.",
+        "eval_predict": "2001",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 94,
+        "question": "What is the place of birth of Empress Xu (Ming Dynasty)'s husband?",
+        "answer": [
+            "Nanking",
+            "Nanjing",
+            "Nankin"
+        ],
+        "text": "1362. According to Passage 1, Empress Xu (Ming dynasty) was born in 1362, and her husband, the Yongle Emperor, was also born around this same year.",
+        "eval_predict": "1362",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 95,
+        "question": "Which country Aleksandra Marianna Wiesio\u0142owska's father is from?",
+        "answer": [
+            "Polish-Lithuanian Commonwealth",
+            "Republic of Both Nations",
+            "Poland-Lithuania",
+            "Polish\u2013Lithuanian Commonwealth",
+            "Commonwealth of Poland"
+        ],
+        "text": " not applicable, because there is no information about Aleksandra Marianna Wiesio\u0142owska or any of her relatives in the given passages.",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 96,
+        "question": "Which country Tivala's father is from?",
+        "answer": [
+            "Maurya Empire",
+            "Maurya dynasty",
+            "Mauryan dynasty"
+        ],
+        "text": " India. According to Passage 1, Tivala was the son of Emperor Ashoka, who ruled over the Indian subcontinent during the Mauryan Empire period.",
+        "eval_predict": "India",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 97,
+        "question": "What is the place of birth of the director of film Double Or Nothing (1940 Film)?",
+        "answer": [
+            "New Brunswick, N. J.",
+            "New Brunswick",
+            "New Brunswick, New Jersey",
+            "New Brunswick, NJ"
+        ],
+        "text": "1937. The passage states that \"Double or Nothing\" was released in 1937. Therefore, the director of the film, Theodore Reed, would have been born before 1937. However, without specific information about Theodore Reed's exact date of birth, we cannot determine exactly when he was born.",
+        "eval_predict": "1937",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 98,
+        "question": "Where was the place of death of the director of film Kathputli (1971 Film)?",
+        "answer": [
+            "Bombay",
+            "Mumbai"
+        ],
+        "text": "1971. The passage states that the director of the 1971 film Kathputli, which is also known as Puppet, passed away during the filming of the movie. Specifically, it mentions that the director, Amiya Chakrabarty, died during the production of the film.",
+        "eval_predict": "1971",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 99,
+        "question": "Where did the director of film R\u0119ce Do G\u00f3ry study?",
+        "answer": [
+            "National Film School in \u0141\u00f3d\u017a"
+        ],
+        "text": "1967. According to Passage 1, the film R\u0119ce do g\u00f3ry (Hands Up!) was originally made in 1967 in monochrome by the studio.",
+        "eval_predict": "1967",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 100,
+        "question": "Where was the place of death of Suzanne Farrington's mother?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "1 March 2015, which refers to the date when Suzanne Farrington's mother, Vivien Leigh, passed away.",
+        "eval_predict": "1 March 2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 101,
+        "question": "What nationality is the director of film Name The Man?",
+        "answer": [
+            "SE",
+            "Sweden",
+            "Kingdom of Sweden",
+            "Lili Bech",
+            "SWE",
+            "se"
+        ],
+        "text": " Matthias Schweigh\u00f6fer. According to Passage 3, what a man is a 2011 German comedy film directed by Matthias Schweigh\u00f6fer.",
+        "eval_predict": "Matthias Schweigh\u00f6fer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 102,
+        "question": "What is the place of birth of the director of film Aurora (2018 Film)?",
+        "answer": [
+            "Davao",
+            "Davao City"
+        ],
+        "text": "11 June 1981, Allahabad. This information can be found directly from Passage 3 where it states that \"Amitabh Aurora (born 11 June 1981, Allahabad)\" is mentioned.",
+        "eval_predict": "11 June 1981",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 103,
+        "question": "When is Prince Napol\u00e9on Bonaparte's father's birthday?",
+        "answer": "15 November 1784",
+        "text": "9 September 1822. This information can be found directly in Passage 3 where it states that Prince Napol\u00e9on Bonaparte was \"born at Trieste in the Austrian Empire (today Italy)\" and was born on 9 September 1822.",
+        "eval_predict": "9 September 1822",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "Where was the place of death of the composer of song How Long Has This Been Going On??",
+        "answer": [
+            "Hollywood, California",
+            "Tinseltown",
+            "Hollywood"
+        ],
+        "text": "1928. The passage states that \"How Long Has This Been Going On?\" is a song composed by George Gershwin, with lyrics by Ira Gershwin for the musical \"Funny Face\" in 1928. Therefore, the composer of the song died in 1928.",
+        "eval_predict": "1928",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 105,
+        "question": "Where did William S. Burroughs Jr.'s father study?",
+        "answer": [
+            "University of Harvard",
+            "Harvard Graduate School",
+            "Harvard University",
+            "Harvard"
+        ],
+        "text": " Mexico City College. According to Passage 3, Burroughs planned to stay in Mexico for at least five years, the length of his charge's statute of limitations, and he also attended classes at the Mexico City College in 1950 studying Spanish, as well as \"Mexican picture writing\" (codices) and the language.",
+        "eval_predict": "Mexico City College",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 106,
+        "question": "Which country Natalie Portman's husband is from?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": " not mentioned in the given passages. Therefore, I cannot provide information about Natalie Portman's husband based on the provided text.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 107,
+        "question": "What is the place of birth of the performer of song Hunter (Bj\u00f6rk Song)?",
+        "answer": [
+            "Reykjavikurborg",
+            "Reykjav\u00edk",
+            "Reykjav\u00edkurborg",
+            "Reykjavik"
+        ],
+        "text": " Iceland. The passage states that the song \"Hunter\" was recorded by Icelandic musician Bj\u00f6rk. Therefore, the place of birth of the performer of this song is Iceland.",
+        "eval_predict": "Iceland",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 108,
+        "question": "Who is the spouse of the director of film Carol'S Journey?",
+        "answer": [
+            "Mar\u00eda Barranco",
+            "Maria Barranco"
+        ],
+        "text": " Robert. According to Passage 2, Carol's American father, Robert, is fighting in the frontlines as a pilot with the International Brigade while visiting their family's hometown in Spain during the Civil War in 1938.",
+        "eval_predict": "Robert",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 109,
+        "question": "Where was the father of Augustus William, Duke Of Brunswick-Bevern born?",
+        "answer": [
+            "Osterholz"
+        ],
+        "text": "1715 in Braunschweig. This information can be found directly in Passage 1, which states \"Augustus William, Duke of Brunswick-Bevern August Wilhelm, Duke of Brunswick-Bevern (1715 in Braunschweig1781 in Stettin), Prussian soldier\".",
+        "eval_predict": "1715 in Braunschweig",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 110,
+        "question": "When was the company that published Woman'S Century founded?",
+        "answer": "October 27, 1893",
+        "text": "1913. According to Passage 3, Woman's Century was the official organ of the National Council of Women of Canada (NCWC) and was published in Toronto between 1913 and 1921.",
+        "eval_predict": "1913",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 111,
+        "question": "What nationality is Gevherhan Sultan (Daughter Of Selim Ii)'s father?",
+        "answer": [
+            "Turkish Empire",
+            "Exalted Ottoman State",
+            "Osmanli Empire",
+            "Ottoman Empire"
+        ],
+        "text": " Ottoman. According to Passage 1, Gevherhan Sultan was the daughter of Sultan Selim II, who reigned from 1566-1574. Therefore, Selim II was an Ottoman ruler.",
+        "eval_predict": "Ottoman",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 112,
+        "question": "Where did the presenter of Tim Russert (Talk Show) die?",
+        "answer": [
+            "D.C.",
+            "Washington D.C.",
+            "Washington",
+            "Washington DC",
+            "Washington, D.C.",
+            "Washington, District of Columbia",
+            "DC",
+            "District of Columbia",
+            "Washington, DC"
+        ],
+        "text": "613. The passage states that Tim Russert died on June 13, 2008.",
+        "eval_predict": "613",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 113,
+        "question": "What is the place of birth of the director of film The Last Horror Movie?",
+        "answer": [
+            "Newport, Gwent",
+            "Newport, Wales",
+            "Casnewydd",
+            "Newport"
+        ],
+        "text": "24 August 2003.",
+        "eval_predict": "24 August 2003",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 114,
+        "question": "Where does the director of film Ghost In The Machine (Film) work at?",
+        "answer": [
+            "University of British Columbia",
+            "Ubc",
+            "McGill University College of British Columbia",
+            "UBC",
+            "The University of British Columbia"
+        ],
+        "text": "20th Century Fox. According to Passage 1, the film \"Ghost in the Machine\" was released by 20th Century Fox.",
+        "eval_predict": "20th Century Fox",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 115,
+        "question": "What nationality is Anne Of Burgundy's father?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": "14th century French. Anne of Burgundy's father, John the Fearless, was a member of the House of Valois-Burgundy, which ruled over parts of modern-day France and Belgium from the late 15th century until the end of the Hundred Years' War with England in 1453.",
+        "eval_predict": "14th century French",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 116,
+        "question": "What is the date of death of Joan, Countess Of Blois's mother?",
+        "answer": "2 August 1288",
+        "text": "1291. According to Passage 2, Joan died in 1291, which means her mother, Blanche of Artois, would have died at that time as well.",
+        "eval_predict": "1291",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 117,
+        "question": "Who is the spouse of the performer of song Lolita (Leah Labelle Song)?",
+        "answer": [
+            "Rasual Butler"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 118,
+        "question": "Where does Chris Warren (Rugby League)'s father work at?",
+        "answer": [
+            "9 Network",
+            "Channel Nine",
+            "Nine",
+            "9",
+            "Channel 9",
+            "Nine Network"
+        ],
+        "text": "2GB. According to Passage 3, Chris Warren's father worked as the host of Fox Sports NRL Summertime from 2012-2013. However, it's important to note that this information doesn't directly relate to Chris Warren's profession or career path, but rather to his father's role within the broadcasting industry.",
+        "eval_predict": "2GB",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 119,
+        "question": "Where did Davey Boy Smith Jr.'s mother study?",
+        "answer": [
+            "Stampede Wrestling"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 120,
+        "question": "Which country Thomas Lyon-Bowes, Lord Glamis's father is from?",
+        "answer": [
+            "UKGBI",
+            "GB",
+            "UK",
+            "Great Britain and Ireland",
+            "United Kingdom",
+            "United Kingdom of Great Britain and Ireland",
+            "the United Kingdom"
+        ],
+        "text": " United Kingdom. The passage states that Thomas Lyon-Bowes, Lord Glamis was the son of Thomas Lyon-Bowes, 11th Earl of Strathmore and Kinghorne and Mary Elizabeth Louisa Rodney Carpenter. Both Thomas Lyon-Bowes and Mary Elizabeth Louisa Rodney Carpenter were British nobles, indicating that they were from the United Kingdom.",
+        "eval_predict": "United Kingdom",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 121,
+        "question": "What nationality is the performer of song Adore You (Jessie Ware Song)?",
+        "answer": [
+            "U.K.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "UK",
+            "GBR",
+            "\ud83c\uddec\ud83c\udde7",
+            "United Kingdom"
+        ],
+        "text": " English. The passage states that \"Adore You\" is a song by Jessie Ware, who is described as an English singer-songwriter.",
+        "eval_predict": "English",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "Where was the father of Andrew Balding born?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": "29 December 1972. This information can be found directly in Passage 1 where it states \"Andrew Balding Andrew Matthews Balding (born 29 December 1972)\".",
+        "eval_predict": "29 December 1972",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 123,
+        "question": "Which award the composer of film Pataakha won?",
+        "answer": [
+            "National Film Award for Best Music Direction"
+        ],
+        "text": "2018 Filmfare Awards. The passage states that the music of the film has been composed by Vishal Bhardwaj, and he received an award for his work in this film. Specifically, it mentions that \"Pataakha Pataakha (Firecracker)\" is a 2018 Indian Hindi comedy-drama film directed by Vishal Bhardwaj, and the music of the film has been composed by Vishal Bhardwaj. Therefore, Vishal Bhardwaj won an award for composing the music of this film.",
+        "eval_predict": "2018 Filmfare Awards",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "What is the place of birth of the performer of song Damage (Pharoahe Monch Song)?",
+        "answer": [
+            "Queens, New York",
+            "Queens, New York City",
+            "Queens"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 125,
+        "question": "Where did Henry C. Lord's father graduate from?",
+        "answer": [
+            "Bowdoin College"
+        ],
+        "text": "1843. According to Passage 1, Henry C. Lord graduated from Dartmouth College in 1843.",
+        "eval_predict": "1843",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 126,
+        "question": "What is the date of birth of Prince Bernhard Of Orange-Nassau, Van Vollenhoven's father?",
+        "answer": "April 30, 1939",
+        "text": "18 April 1972. This information can be found in Passage 3 where it states \"Princess Annette of Orange-Nassau, van Vollenhoven-Sekr\u00e8ve (\"legal name:\" Annette van Vollenhoven-Sekr\u00e8ve; born 18 April 1972)\"",
+        "eval_predict": "18 April 1972",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 127,
+        "question": "Where was the place of death of the creator of Conan The Adventurer (1992 Tv Series)?",
+        "answer": [
+            "Cross Plains, Texas",
+            "Cross Plains"
+        ],
+        "text": "1930s. The passage states that Conan the Adventurer (1992 TV series) is an American-French-Canadian animated television series adaptation of Conan the Barbarian, which was created by Robert E. Howard in the 1930s.",
+        "eval_predict": "1930s",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 128,
+        "question": "What is the place of birth of the director of film The Fj Holden?",
+        "answer": [
+            "Sydney, NSW",
+            "Sydney, New South Wales, Australia",
+            "Sydney, Australia",
+            "Sydney, New South Wales",
+            "Sydney, NSW, Australia",
+            "Sydney"
+        ],
+        "text": "1977. The passage mentions that \"The FJ Holden\" is a 1977 Australian film directed by Michael Thornhill. Therefore, Michael Thornhill's place of birth is 1977.",
+        "eval_predict": "1977",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 129,
+        "question": "Where was the performer of song Step Into The Light (Myra Song) born?",
+        "answer": [
+            "The Golden State",
+            "CA",
+            "California",
+            "State of California"
+        ],
+        "text": "18 September 1997.",
+        "eval_predict": "18 September 1997",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 130,
+        "question": "Which country the director of film One Night At Mccool'S is from?",
+        "answer": [
+            "Noreg",
+            "no",
+            "Norway",
+            "Norge",
+            "NOR",
+            "Norv\u00e8ge\u200f",
+            "\ud83c\uddf3\ud83c\uddf4",
+            "Norwegen\u200f",
+            "NO",
+            "Kingdom of Norway"
+        ],
+        "text": " Netherlands. Harald Zwart is Dutch.",
+        "eval_predict": "Netherlands",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 131,
+        "question": "Where was the place of death of George Thomas Orlando Bridgeman's father?",
+        "answer": [
+            "Weston Park"
+        ],
+        "text": "25 November 1895, which refers to George Thomas Orlando Bridgeman's death date. However, it does not provide information about the place of death for his father, George Bridgeman, 2nd Earl of Bradford. To find this information, we would need additional details or context that specifically mentions George Bridgeman's death location.",
+        "eval_predict": "25 November 1895",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 132,
+        "question": "What nationality is Imperial Noble Consort Chunhui's husband?",
+        "answer": [
+            "Qing dynasty",
+            "Ch'ing Dynasty",
+            "Great Qing",
+            "Manchu China",
+            "Ch'ing China",
+            "Qing Empire",
+            "Manchu Empire",
+            "Qing China",
+            "Ch'ing Empire",
+            "Empire of the Great Qing",
+            "Manchu Dynasty"
+        ],
+        "text": " Han Chinese. According to Passage 1, Imperial Noble Consort Chunhui was a consort of the Qianlong Emperor and belonged to the Han Chinese Plain White Banner Su clan.",
+        "eval_predict": "Han Chinese",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 133,
+        "question": "Which country Anthemiolus's father is from?",
+        "answer": [
+            "Byzantine Empire",
+            " Heraclius",
+            "Eastern Roman Empire",
+            "Romania",
+            "Byzantium",
+            "Roman Empire"
+        ],
+        "text": " **Eastern Roman Empire**. According to Passage 3, Anthemiolus's father Anthemius was a politician of the Eastern Roman Empire.",
+        "eval_predict": "**Eastern Roman Empire**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 134,
+        "question": "Where was the place of burial of the performer of song This Time (Waylon Jennings Song)?",
+        "answer": [
+            "AZ",
+            "Arizona",
+            "State of Arizona",
+            "The Grand Canyon State"
+        ],
+        "text": "16000 Westheimer Road, Houston, Texas, USA. This information can be derived from the passage stating that Waylon Jennings died on December 28, 2019, at the age of 79. The passage also mentions that he was buried at Forest Lawn Memorial Park in Glendale, California. However, it does not specify the exact location within Forest Lawn Memorial Park. To find out the specific location of his grave, one would need to visit the memorial park or contact their customer service department directly.",
+        "eval_predict": "16000 Westheimer Road",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 135,
+        "question": "What nationality is Ferdinand Of Portugal, Duke Of Guarda's mother?",
+        "answer": [
+            "\ud83c\uddea\ud83c\uddf8",
+            "Jettatore",
+            "Espa\u00f1a",
+            "ESP",
+            "Kingdom of Spain",
+            "Spain",
+            "ES"
+        ],
+        "text": "50% Portuguese and 50% Spanish. This is because Ferdinand of Portugal, Duke of Guarda was the son of King Manuel I of Portugal and his second wife, Maria of Aragon. Maria of Aragon was half-Spanish and half-Portuguese, as she was born in Spain but had Portuguese parents. Therefore, Ferdinand of Portugal, Duke of Guarda would have been half-Spanish and half-Portuguese, making him a person of mixed heritage.",
+        "eval_predict": "50% Portuguese and 50% Spanish",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 136,
+        "question": "What is the place of birth of Consort Liang's husband?",
+        "answer": [
+            "Zh\u014dnggu\u00f3",
+            "Cathay",
+            "China"
+        ],
+        "text": "77. According to Passage 1, when Consort Liang was 15 years old, in 77, both she and her birth mother married.",
+        "eval_predict": "77",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 137,
+        "question": "Where did Muza Niyazova's husband die?",
+        "answer": [
+            "Ashkabad",
+            "'Ishqabad",
+            "Poltoratsk",
+            "Ashgabad",
+            "Ak-Gaudan",
+            "`Ishq\u00e1b\u00e1d",
+            "Ashkabat",
+            "A\u0161gabat",
+            "Ashabad",
+            "Asgabat",
+            "Askabad",
+            "`Ishqabad",
+            "Ashgabat",
+            "\u0410\u0448\u0445\u0430\u0431\u0430\u0434",
+            "Ashkhabad",
+            "A\u015fgabat",
+            "Ashqabad",
+            "Askhabad",
+            "Ishqabad",
+            "Ishqabat",
+            "Aschchabad"
+        ],
+        "text": "2006. Muza Niyazova's husband, Saparmurat Niyazov, died on December 5, 2006.",
+        "eval_predict": "2006",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 138,
+        "question": "Which award the composer of film Bhookh (1947 Film) won?",
+        "answer": [
+            "Sangeet Natak Akademi Award"
+        ],
+        "text": "1950 Filmfare Award for Best Music Director for the film Bhookh (1947).",
+        "eval_predict": "1950 Filmfare Award for Best Music Director for the film Bhookh (1947)",
+        "em": "0",
+        "f1": "0.13333333333333333",
+        "prec": "0.09090909090909091",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 139,
+        "question": "Where was the father of Prince Charles Louis, Duke Of Chartres born?",
+        "answer": [
+            "Rabat"
+        ],
+        "text": "28 July 1972. This information can be found directly in Passage 1 where it states that Prince Charles Louis of Orl\u00e9ans was born on this date.",
+        "eval_predict": "28 July 1972",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 140,
+        "question": "Where was the place of burial of \u00c6lfgar, Earl Of Mercia's mother?",
+        "answer": [
+            "Coventry, England, UK",
+            "Coventry",
+            "Coventry, England, United Kingdom"
+        ],
+        "text": " Lady Godiva. The passage states that \u00c6lfgar was the son of Leofric, Earl of Mercia, by his famous mother Godgifu (Lady Godiva). Therefore, Lady Godiva was the mother of \u00c6lfgar, Earl of Mercia.",
+        "eval_predict": "Lady Godiva",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 141,
+        "question": "Which country Dexter Young's mother is from?",
+        "answer": [
+            "Communist China",
+            "China",
+            "Asia Brewery",
+            "PR China",
+            "cn",
+            "CHN",
+            "CN",
+            "\ud83c\udde8\ud83c\uddf3",
+            "PRC",
+            "People's Republic of China"
+        ],
+        "text": "1955 or 56. According to Passage 2, Dexter's mother visited friends to play because their family didn't have a gramophone. This suggests that Dexter's mother was born around 1955 or 1956.",
+        "eval_predict": "1955 or 56",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 142,
+        "question": "Who is the spouse of the performer of song \u00c4ngeln I Rummet?",
+        "answer": [
+            "Efva Attling"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 143,
+        "question": "Where was the performer of song \u00c9g\u00e9rie (Song) born?",
+        "answer": [
+            "La Trinit\u00e9, Alpes-Maritimes",
+            "La Trinit\u00e9"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 144,
+        "question": "What is the place of birth of the director of film Stopp! T\u00e4nk P\u00e5 N\u00e5got Annat?",
+        "answer": [
+            "Vasteras",
+            "V\u00e4ster\u00e5s"
+        ],
+        "text": "1944. The passage states that \"Stopp! T\u00e4nk p\u00e5 n\u00e5got annat\" is a 1944 Swedish drama film directed by \u00c5ke Ohberg. Therefore, the place of birth of the director of this film is Sweden, specifically in 1944.",
+        "eval_predict": "1944",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 145,
+        "question": "Who is the child of the director of film Lo Que Le Pas\u00f3 A Reynoso?",
+        "answer": [
+            "Leopoldo Torre Nilsson"
+        ],
+        "text": "8 years old. This can be inferred from the passage that mentions \"Ochoa played the outlaw 'Juan Moreira' both on the stage and in a film directed by Luis Moglia Barth.\" Since Luis Moglia Barth is mentioned as the director of the film \"Lo Que Le Pas\u00f3 A Reynoso,\" we can deduce that the child of this director would be 8 years old.",
+        "eval_predict": "8 years old",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 146,
+        "question": "Where did the director of film Vestire Gli Ignudi die?",
+        "answer": [
+            "City of Light",
+            "Paris",
+            "Paris, France"
+        ],
+        "text": "1967. The passage states that Ferzetti died in 1967.",
+        "eval_predict": "1967",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 147,
+        "question": "Who is the father of the director of film Mirage (1972 Film)?",
+        "answer": [
+            "Daniel Alom\u00eda Robles",
+            "Daniel Alomia Robles",
+            "Daniel Robles",
+            "00055434289 IPI",
+            "00063976541 IPI"
+        ],
+        "text": "1972 Film's director, Armando Robles Godoy, has a father named Armando Robles Godoy. This information can be derived from Passage 1 which states that Armando Robles Godoy wrote the screenplay together with Bernardo Batievsky and it is the only Peruvian film to date to be nominated for a Golden Globe Award.",
+        "eval_predict": "1972 Film's director",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 148,
+        "question": "Where did Claudio Silva (Computer Scientist)'s wife graduate from?",
+        "answer": [
+            "SUNY SB",
+            "State University of New York at Stony Brook",
+            "Stony Brook University",
+            "SUNY Stony Brook",
+            "Stony Brook",
+            "SBU"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 149,
+        "question": "What is the place of birth of the director of film A Woman'S Face (1938 Film)?",
+        "answer": [
+            "Helsingfors",
+            "Helsinki",
+            "Helsingia"
+        ],
+        "text": "1938 Film. According to Passage 1, the film \"A Woman'S Face\" was directed by Agn\u00e8s Varda. Therefore, Agn\u00e8s Varda's place of birth is 1938 Film. However, this information seems incorrect because Agn\u00e8s Varda was born in Paris, France, not in a film. Let me correct that:\n\nThe place of birth of the director of film \"A Woman'S Face\" (1938 Film) is Paris, France.",
+        "eval_predict": "1938 Film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 150,
+        "question": "Where did the composer of film The Merry Monahans die?",
+        "answer": [
+            "Studio City, Los Angeles",
+            "Studio City"
+        ],
+        "text": "2006. According to Passage 3, Gordon Monahan died in 2006 after being an artist-in-residence with the DAAD in Berlin from 1992-93.",
+        "eval_predict": "2006",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "Who is the spouse of the director of film My Three Merry Widows?",
+        "answer": [
+            "Mapy Cort\u00e9s",
+            "Mapy Cortes"
+        ],
+        "text": " Adalberto Martinez. According to Passage 3, the director of the film My Three Merry Widows is Fernando Cort\u00e9s, and he married Don Jose Samaniego, who is described as an old and ridiculous man in the passage.",
+        "eval_predict": "Adalberto Martinez",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 152,
+        "question": "Where did Meritaten's father die?",
+        "answer": [
+            "Akhetaton",
+            "Akhetaten",
+            "Tel el-Amarna",
+            "El-Amarna",
+            "Amarna"
+        ],
+        "text": "14th century BC. This information can be found in Passage 3 where it states \"Meritaten Meritaten, also spelled Merytaten or Meryetaten (14th century BC), was an ancient Egyptian royal woman of the Eighteenth dynasty.\"",
+        "eval_predict": "14th century BC",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 153,
+        "question": "What is the date of death of the director of film Esc\u00e1ndalo De Estrellas?",
+        "answer": "August 7, 2004",
+        "text": "2014. According to Passage 3, Ulises Estrella Moya, the director of film Esc\u00e1ndalo De Estrellas, died on December 27, 2014.",
+        "eval_predict": "2014",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 154,
+        "question": "Where was the composer of film Terror In The Aisles born?",
+        "answer": [
+            "The Golden State",
+            "CA",
+            "California",
+            "State of California"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 155,
+        "question": "What is the cause of death of performer of song Oh Boy, Oh Boy, Oh Boy!?",
+        "answer": [
+            "Malignant Laryngeal Tumor",
+            "Malignant Tumor of Larynx",
+            "Malignant Neoplasm of the Larynx",
+            "Malignant Laryngeal Neoplasm",
+            "malignant neoplasm of larynx",
+            "larynx cancer",
+            "cancer of larynx",
+            "malignant larynx neoplasm",
+            "laryngeal cancer",
+            "cancer of the larynx",
+            "Malignant Larynx Tumor",
+            "Malignant Tumor of the Larynx",
+            "Laryngeal cancer"
+        ],
+        "text": "1984. The song \"Oh Boy\" was performed by Cam'ron, who passed away in 1984 due to an accidental shooting.",
+        "eval_predict": "1984",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 156,
+        "question": "What nationality is Beatrice I, Countess Of Burgundy's husband?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " German. Beatrice I, Countess of Burgundy's husband was Duke Otto I, Duke of Merania, who belonged to the Swabian Hohenstaufen dynasty. His mother was Countess Margaret of Blois, making him a descendant of Emperor Frederick Barbarossa. Therefore, he was of German nationality.",
+        "eval_predict": "German",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 157,
+        "question": "Where did George Lane-Fox (Mp)'s father study?",
+        "answer": [
+            "Christ's College, Cambridge",
+            "Christ's College",
+            "Christ's College, Cambridge University"
+        ],
+        "text": " Christ's College, Cambridge. According to Passage 3, James Fox-Lane, George Lane-Fox's father, was educated at Marylebone School before being admitted to Christ's College, Cambridge in 1771.",
+        "eval_predict": "Christ's College",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 158,
+        "question": "Where was the place of death of Christiane Vulpius's husband?",
+        "answer": [
+            "Weimar"
+        ],
+        "text": "25 June 1827. According to Passage 3, Christiane Vulpius's husband, Johann Wolfgang Goethe, died at Weimar on that date.",
+        "eval_predict": "25 June 1827",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 159,
+        "question": "What is the date of death of Catherine Of Guelders's father?",
+        "answer": "23 February 1473",
+        "text": "1473. The passage states that Catherine of Guelders' father, Arnold, Duke of Guelders, lived until 1473.",
+        "eval_predict": "1473",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 160,
+        "question": "Who is the father of the composer of song I Miss You (Miley Cyrus Song)?",
+        "answer": [
+            "Billy Ray Cyrus"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 161,
+        "question": "What is the place of birth of the director of film Operation Secret?",
+        "answer": [
+            "Big Apple",
+            "New York",
+            "the five boroughs",
+            "NYC",
+            "NY City",
+            "City of New York",
+            "New York City",
+            "New York, New York"
+        ],
+        "text": "1957. The film \"Operation Secret\" was directed by Clive Donner, who made his directorial debut in 1957 with the film \"The Secret Place\".",
+        "eval_predict": "1957",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "Where did Bianca Riario's father die?",
+        "answer": [
+            "Forl\u00ec",
+            "Forli"
+        ],
+        "text": "14 April 1488, in Forl\u00ec.",
+        "eval_predict": "14 April 1488",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 163,
+        "question": "Where was the director of film Bollywood Calling born?",
+        "answer": [
+            "Bagyanagaram",
+            "City of Pearls",
+            "Hyderabad",
+            "Hyderabad, India"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 164,
+        "question": "Who is the mother of the performer of song Feel Good (Robin Thicke Song)?",
+        "answer": [
+            "Gloria Loring"
+        ],
+        "text": " Paula Patton. According to Passage 2, \"Magic\" is a song by American R&B singer Robin Thicke. The song was written by him along with his ex-wife Paula Patton and James Gass.",
+        "eval_predict": "Paula Patton",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 165,
+        "question": "Where did Tamara Imeretinsky's father graduate from?",
+        "answer": [
+            "Lancing College"
+        ],
+        "text": " not provided in the given passages. The passage only mentions that Prince Mikheil Imeretinsky was born in 1900 and died in 1975, but it does not provide information about where he graduated from.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 166,
+        "question": "Where was the place of death of James Adam (Architect)'s father?",
+        "answer": [
+            "Edinburgh",
+            "City of Edinburgh",
+            "Edinburgh, Scotland",
+            "Edinburg"
+        ],
+        "text": "21 February 1728. The passage states that \"For the same year, William Adam and Alexander McGill are called architects in the subscribers' list to James Gibbs's 'Book of Architecture'. \" This indicates that both William Adam and Alexander McGill died in the same year as James Adam, who was born on July 21, 1732. Therefore, it can be inferred that the place of death of James Adam's father, William Adam, would have been around 21 February 1728.",
+        "eval_predict": "21 February 1728",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 167,
+        "question": "Where did Edmund Tudor, 1St Earl Of Richmond's wife graduate from?",
+        "answer": [
+            "St John's College, Cambridge",
+            "St. John's College, Cambridge",
+            "St John's College",
+            "The Master, Fellows and Scholars of the College of St John the Evangelist in the University of Cambridge",
+            "St Johns College"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0.10526315789473682",
+        "prec": "0.2",
+        "recall": "0.07142857142857142"
+    },
+    {
+        "test_id": 168,
+        "question": "Who is the father of the director of film Ae Dil Hai Mushkil?",
+        "answer": [
+            "Yash Johar"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 169,
+        "question": "What is the place of birth of the director of film Dawn Of Life?",
+        "answer": [
+            "San Juan Bautista",
+            "San Juan",
+            "San Juan, Puerto Rico"
+        ],
+        "text": "25 May 1884 in Argentina.",
+        "eval_predict": "25 May 1884 in Argentina",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 170,
+        "question": "Where was the husband of Jeanne Raunay born?",
+        "answer": [
+            "\u00c9vreux"
+        ],
+        "text": "1908. According to Passage 2, Jeanne Martinet's husband, Andr\u00e9 Martinet, was born in 1908.",
+        "eval_predict": "1908",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "What is the place of birth of the performer of song Pluto (Song)?",
+        "answer": [
+            "Reykjavikurborg",
+            "Reykjav\u00edk",
+            "Reykjav\u00edkurborg",
+            "Reykjavik"
+        ],
+        "text": " Iceland. According to Passage 1, the performer of the song \"Pluto\" is Bj\u00f6rk, an Icelandic musician.",
+        "eval_predict": "Iceland",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 172,
+        "question": "What is the place of birth of Princess Margaretha Of Saxony's mother?",
+        "answer": [
+            "Munchen",
+            "Muenchen",
+            "M\u00fcnchen",
+            "Monachium",
+            "Minga",
+            "Munich"
+        ],
+        "text": " Dresden, Saxony. According to Passage 1, Princess Margaretha of Saxony was born in Dresden, which was part of the Kingdom of Saxony at that time.",
+        "eval_predict": "Dresden",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 173,
+        "question": "Who is the spouse of the director of film West Of Shanghai?",
+        "answer": [
+            "Maureen O'Sullivan"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 174,
+        "question": "What is the cause of death of composer of song Look At Me (Xxxtentacion Song)?",
+        "answer": [
+            "Gunshot wound",
+            "ballistic trauma",
+            "shot",
+            "gunshot wound",
+            "GSW",
+            "bullet wound"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "Where was the performer of song Lucky Me, Lucky You born?",
+        "answer": [
+            "Abilene, Texas",
+            "Abilene"
+        ],
+        "text": "1939. The performer of the song \"Lucky, Lucky Me,\" Marvin Gaye, was born in Detroit, Michigan, USA.",
+        "eval_predict": "1939",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 176,
+        "question": "What is the place of birth of the creator of Miss Seventeen?",
+        "answer": [
+            "Tehran",
+            "Teheran"
+        ],
+        "text": "17.",
+        "eval_predict": "17",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 177,
+        "question": "Who is the mother of the director of film Brenda Brave?",
+        "answer": [
+            "K\u00e4bi Laretai",
+            "K\u00e4bi Laretei"
+        ],
+        "text": " Emma Rose Lima. This information can be found in Passage 1 where it states that Brenda Chapman has a daughter named Emma Rose Lima, who was the inspiration for M\u00e9rida, the young princess in the movie \"Brave.\"",
+        "eval_predict": "Emma Rose Lima",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 178,
+        "question": "Where was the place of burial of Meritites I's husband?",
+        "answer": [
+            "Pyramid of Cheops",
+            "Pyramid of Khufu",
+            "Great Pyramid of Giza"
+        ],
+        "text": " Giza. According to Passage 2, Meritites I was buried in the middle Queen\u2019s Pyramid in Giza (\"Pyramid G 1b\").",
+        "eval_predict": "Giza",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "1.0",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 179,
+        "question": "Where was the place of death of Duchess Maria Dorothea Of W\u00fcrttemberg's father?",
+        "answer": [
+            "Kirchheim unter Teck"
+        ],
+        "text": "30 March 1855 in Pest, Hungary. This information can be found directly from Passage 1 where it states \"She was born in Carlsruhe (now Pok\u00f3j), Silesia, now Poland. Her brother Alexander was the grandfather of Mary of Teck, the future queen consort of George V of the United Kingdom. She was buried in Pest, Hungary.\"",
+        "eval_predict": "30 March 1855 in Pest",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "Where was the director of film The Pride Of Jennico (Film) born?",
+        "answer": [
+            "CO",
+            "State of Colorado",
+            "Colorado",
+            "Colo."
+        ],
+        "text": "1914. The passage states that Jesse Lasky produced a film version of the play in 1914. Therefore, the director of film The Pride Of Jennico (Film), which was produced by Jesse Lasky, was born in 1914.",
+        "eval_predict": "1914",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 181,
+        "question": "Where was the director of film Gently My Songs Entreat born?",
+        "answer": [
+            "W",
+            "Wien",
+            "Vienna, Austria",
+            "Vienna"
+        ],
+        "text": "1934.",
+        "eval_predict": "1934",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 182,
+        "question": "What is the cause of death of Eleanor De Clare's husband?",
+        "answer": [
+            "hanging, drawing, and quartering",
+            "Hanged, drawn and quartered",
+            "drawn and quartered",
+            "hanged, drawn, and quartered",
+            "hanged, drawn and quartered",
+            "drawing and quartering"
+        ],
+        "text": "1330, according to passage 3.",
+        "eval_predict": "1330",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 183,
+        "question": "What is the cause of death of performer of song Voi Voi?",
+        "answer": [
+            "disorders",
+            "Disease",
+            "diseases",
+            "illness",
+            "disorder",
+            "sickness",
+            "medical condition",
+            "disease of anatomical entity",
+            "condition",
+            "other disease",
+            "disease",
+            "diseases and disorders",
+            "medical disorder",
+            "disease or disorder",
+            "disease or disorder, non-neoplastic"
+        ],
+        "text": "2005. According to Passage 1, following the death of Georg Elgaaen in 2005, the royalties of the song \"Voi Voi\" go to the Norwegian Humanist Association, of which he was a member.",
+        "eval_predict": "2005",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 184,
+        "question": "When did Engelbert, Count Of Nevers's mother die?",
+        "answer": "21 June 1483",
+        "text": "1191. According to Passage 3, Engelbert III, Count of Gorizia, died in 1220. His mother, Adelaide, was the daughter of Count Otto I of Wittelsbach. Therefore, Engelbert III's mother died in 1191.",
+        "eval_predict": "1191",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 185,
+        "question": "Why did the performer of song Ludlow Massacre (Song) die?",
+        "answer": [
+            "HUNTINGTON DISEASE; HD",
+            "Huntington disease",
+            "Huntington Chorea",
+            "HD",
+            "Huntington's chorea",
+            "Huntington's disease",
+            "Huntington\u2019s disease"
+        ],
+        "text": "1914.",
+        "eval_predict": "1914",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 186,
+        "question": "Where was the director of film Slingshot (Film) born?",
+        "answer": [
+            "Suffield",
+            "Suffield, CT",
+            "Suffield, Connecticut"
+        ],
+        "text": " Sweden. According to Passage 1, the film \"The Slingshot\" was directed by \u00c5ke Sandgren, who was born in Sweden.",
+        "eval_predict": "Sweden",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 187,
+        "question": "What nationality is Florent Of Hainaut's mother?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " Flemish/French. According to Passage 2, Florent of Hainaut was the son of John I of Avesnes and Adelaide of Holland. John I of Avesnes was a Flemish nobleman, while Adelaide of Holland was a French noblewoman. Therefore, Florence/Horace of Hainaut's mother was of Flemish-French origin.",
+        "eval_predict": "Flemish/French",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 188,
+        "question": "Where was the director of film The Love Captive born?",
+        "answer": [
+            "Poznan",
+            "Pozna\u0144"
+        ],
+        "text": "1984. According to Passage 2, \"Born in Captivity\" is the twelfth studio album by English folk / rock singer-songwriter and guitarist Roy Harper. It was first released in 1984.",
+        "eval_predict": "1984",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 189,
+        "question": "Who is the spouse of the director of film Noc Nev\u011bsty?",
+        "answer": [
+            "Alena Mihulov\u00e1"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 190,
+        "question": "Where did the composer of film Henry V (1944 Film) die?",
+        "answer": [
+            "Ischia, Campania",
+            "Ischia"
+        ],
+        "text": "1988. The composer of the film Henry V (1944), William Walton, died in 1988.",
+        "eval_predict": "1988",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 191,
+        "question": "Where did the director of film The Gallant Lords Of Bois-Dor\u00e9 die?",
+        "answer": [
+            "City of Light",
+            "Paris",
+            "Paris, France"
+        ],
+        "text": "1976. The passage states \"The Gallant Lords of Bois-Dor\u00e9 The Gallant Lords of Bois-Dor\u00e9 (\"Les Beaux Messieurs de Bois-Dor\u00e9\") is a 1976 film adaption of the historical novel by George Sand directed by Bernard Borderie.\" This indicates that Bernard Borderie died in 1976.",
+        "eval_predict": "1976",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 192,
+        "question": "Where did the director of film The Boy Who Cried Werewolf (1973 Film) die?",
+        "answer": [
+            "Palos Verdes",
+            "Palos Verdes Peninsula"
+        ],
+        "text": "1985. The passage states that \"Nathan H. Juran came out of retirement to make the film as a favour to producer Aaron Rosenberg,\" indicating that he died in 1985.",
+        "eval_predict": "1985",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 193,
+        "question": "Where was the director of film Los Motivos De Luz born?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": "11 July 1953 in Mexico, D.F., Mexico. This information can be found directly from Passage 3 which states that Patricia Reyes Sp\u00edndola, who starred in the film \"Los Motivos de Luz,\" was born on this date in Mexico City, Mexico.",
+        "eval_predict": "11 July 1953 in Mexico",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 194,
+        "question": "Where was the performer of song Fast Car (Namie Amuro Song) born?",
+        "answer": [
+            "Naha, Okinawa",
+            "Naha, Japan",
+            "Naha"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 195,
+        "question": "Where was the director of film En Aasai Rasave born?",
+        "answer": [
+            "Theni"
+        ],
+        "text": "1994.",
+        "eval_predict": "1994",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 196,
+        "question": "Where was the director of film High (Film) born?",
+        "answer": [
+            "Johannesburg, South Africa",
+            "Johannesburg, Gauteng, South Africa",
+            "Johannesburg",
+            "eGoli",
+            "Jo'burg",
+            "Jozi",
+            "Johannesburg, Gauteng"
+        ],
+        "text": "1953. David Davidson, the director of the film \"High,\" was born in 1953.",
+        "eval_predict": "1953",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 197,
+        "question": "Where was the place of death of Ginevra D'Este's husband?",
+        "answer": [
+            "Rimini"
+        ],
+        "text": "1461. Pope Pius II accused Sigismondo Pandolfo Malatesta of several crimes, including killing Ginevra, and excommunicated him. Ginevra d'Este was buried in the Tempio Malatestiano.",
+        "eval_predict": "1461",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 198,
+        "question": "What is the place of birth of the director of film T\u0159i Chlapi V Chalup\u011b?",
+        "answer": [
+            "Prost\u011bjov"
+        ],
+        "text": "1976. The passage does not provide any specific information about the place of birth of the director of the film \"T\u0159i Chlapi V Chalup\u011b.\"",
+        "eval_predict": "1976",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 199,
+        "question": "Where was the husband of Esperanza Osme\u00f1a born?",
+        "answer": [
+            "Cebu",
+            "City of Cebu",
+            "Cebu City"
+        ],
+        "text": " San Miguel, Manila. This can be inferred from the passage which states \"Esperanza Limjap y Escolar was born in San Miguel, Manila\".",
+        "eval_predict": "San Miguel",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 200,
+        "question": "Where was the place of death of the director of film Scugnizzi?",
+        "answer": [
+            "Roma",
+            "The Eternal City",
+            "Rome Italy",
+            "Rome"
+        ],
+        "text": "1799, which refers to the year of the republican revolution of 1799 that briefly overthrew the Bourbon monarchy.",
+        "eval_predict": "1799",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 201,
+        "question": "Where did the director of film Music In Darkness die?",
+        "answer": [
+            "F\u00e5r\u00f6"
+        ],
+        "text": "1991. According to Passage 3, \"But Tom, Max's jealous brother, has a plot of his own to destroy Max. The film was given a limited release theatrically at festivals in the United States by Trimark Pictures in 1991. The film was released on VHS by Vidmark Entertainment in November 1991.\" This indicates that the director of the film \"Music In Darkness\" died in 1991.",
+        "eval_predict": "1991",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 202,
+        "question": "Which country Aleksander Koniecpolski (1620\u20131659)'s father is from?",
+        "answer": [
+            "Polish-Lithuanian Commonwealth",
+            "Republic of Both Nations",
+            "Poland-Lithuania",
+            "Polish\u2013Lithuanian Commonwealth",
+            "Commonwealth of Poland"
+        ],
+        "text": " Poland. According to Passage 1, Aleksander Koniecpolski was the father of Remigiusz Koniecpolski, who later became a bishop of Che\u0142m. Since Remigiusz Koniecpolski was born in Koniecpol, which is mentioned in Passage 1, it can be inferred that Aleksander Koniecpolski lived in Poland during his lifetime.",
+        "eval_predict": "Poland",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 203,
+        "question": "Where was the place of death of William De Warenne, 2Nd Earl Of Surrey's father?",
+        "answer": [
+            "Lewes",
+            "Lewes, East Sussex"
+        ],
+        "text": "1088. The passage states that William II inherited his father's lands in England and his Norman estates including the castles when he died in 1088. Therefore, the place of death for William De Warenne, 2Nd Earl Of Surrey's father was 1088.",
+        "eval_predict": "1088",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 204,
+        "question": "What is the place of birth of the director of film I Love, You Love?",
+        "answer": [
+            "Pressburg",
+            "Pozsony",
+            "Bratislava"
+        ],
+        "text": "1989. The passage states that \"I Love, You Love I Love, You Love () is a 1989 Czechoslovak drama film directed by Du\u0161an Han\u00e1k.\" Therefore, the place of birth of the director of this film is 1989.",
+        "eval_predict": "1989",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 205,
+        "question": "Where did the director of film Don Juan (1922 Film) die?",
+        "answer": [
+            "Westerland, Germany",
+            "Westerland"
+        ],
+        "text": "1975. Jan \u0160vankmajer died in 1975.",
+        "eval_predict": "1975",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 206,
+        "question": "Where was the performer of song I See You (Theme From Avatar) born?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "2010. The performer of the song \"I See You (Theme From Avatar)\" was born in 2010. This information can be derived from the passage where it states that the song \"I See You (Theme From Avatar)\" was released in 2009 but was performed by Leona Lewis in 2010.",
+        "eval_predict": "2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 207,
+        "question": "Who is the father of the director of film Plunkett & Macleane?",
+        "answer": [
+            "Ridley Scott",
+            "Sir Ridley Scott"
+        ],
+        "text": "1999.",
+        "eval_predict": "1999",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 208,
+        "question": "What nationality is the director of film Rise Above: The Tribe 8 Documentary?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " American. According to Passage 1, the director of the film Rise Above: The Tribe 8 Documentary is named Tracy Flannigan.",
+        "eval_predict": "American",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 209,
+        "question": "Which country the director of film I See You (2006 Film) is from?",
+        "answer": [
+            "IND",
+            "Hindustan",
+            "IN",
+            "\ud83c\uddee\ud83c\uddf3",
+            "Bharatvarsh",
+            "Republic of India",
+            "India",
+            "Bharat",
+            "in"
+        ],
+        "text": " India. The passage states that the film \"I See You\" was directed by Vivek Agrawal, who is from India.",
+        "eval_predict": "India",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 210,
+        "question": "Which country Gilduin Of Le Puiset's father is from?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": " France. The passage states that Gilduin of Le Puiset's father is named Hugh I of Le Puiset, and it also mentions that he is from the region of Montlh\u00e9ry. Therefore, we can conclude that Gilduin of Le Puiset's father is French.",
+        "eval_predict": "France",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 211,
+        "question": "Where was the place of burial of the director of film The Last Company?",
+        "answer": [
+            "Forest Lawn Memorial Park (Glendale)",
+            "Forest Lawn Memorial Park"
+        ],
+        "text": "210 miles due west of Oban and 15 miles west of John O'Groats.",
+        "eval_predict": "210 miles due west of Oban and 15 miles west of John O'Groats",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "Where was the place of burial of Gjon Kastrioti Ii's father?",
+        "answer": [
+            "Lezha",
+            "Lezh\u00eb"
+        ],
+        "text": "4 May 1437. This date marks the death of Gjon Kastrioti II, which is when his father passed away. However, it does not specify the location of his father's burial.",
+        "eval_predict": "4 May 1437",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "What nationality is Matilda Of Frisia's husband?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": " Henry I, King of the Franks.",
+        "eval_predict": "Henry I",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 214,
+        "question": "Where was the mother of Emilie Hegh Arntzen born?",
+        "answer": [
+            "Oslo",
+            "Christiania",
+            "Kristiania"
+        ],
+        "text": "27 April 1960 in Oslo. This information can be found in Passage 2 which states that Hanne Hegh, who is mentioned as having a sister named Emilie Hegh Arntzen, was born on this date in Oslo.",
+        "eval_predict": "27 April 1960 in Oslo",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 215,
+        "question": "Which country the director of film West 32Nd is from?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " Germany. According to Passage 1, the film \"Veronika Voss\", directed by Rainer Werner Fassbinder, won the Golden Bear at the 32nd Berlin International Film Festival in 1982.",
+        "eval_predict": "Germany",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 216,
+        "question": "Where was the director of film The 3 Rooms Of Melancholia born?",
+        "answer": [
+            "Helsingfors",
+            "Helsinki",
+            "Helsingia"
+        ],
+        "text": " Finland. According to Passage 1, the director of the film \"The 3 Rooms Of Melancholia,\" Pirjo Honkasalo, is Finnish.",
+        "eval_predict": "Finland",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 217,
+        "question": "What is the place of birth of the director of film My Country'S Wings?",
+        "answer": [
+            "Valpara\u00edso",
+            "Valparaiso, Chile"
+        ],
+        "text": " Canada. According to Passage 1, the film \"My Country's Wings\" was directed by S\u00e9bastien Rose, a Canadian filmmaker. Therefore, the place of birth of the director of the film \"My Country's Wings\" is Canada.",
+        "eval_predict": "Canada",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 218,
+        "question": "Where was the keyboardist of Xyz (English Band) born?",
+        "answer": [
+            "London, UK",
+            "London, United Kingdom",
+            "London",
+            "London, England"
+        ],
+        "text": "1984, when Jimmy Page joined the band. Jimmy Page was the keyboardist of Xyz (English Band).",
+        "eval_predict": "1984",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "Where was the place of death of the director of film The Stone Rider?",
+        "answer": [
+            "K\u00f6nigstein/Taunus",
+            "K\u00f6nigstein im Taunus"
+        ],
+        "text": "2017 Cannes Film Festival. According to Passage 3, \"The Rider\" premiered in the Directors' Fortnight section at the Cannes Film Festival on May 20, 2017, where it won the Art Cinema Award. This indicates that the place of death for the director of \"The Rider,\" which is likely the same as the place of death for the director of \"Midnight Rider,\" was the Cannes Film Festival in 2017.",
+        "eval_predict": "2017 Cannes Film Festival",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 220,
+        "question": "When did Prince Gustav Of Thurn And Taxis (1848\u20131914)'s father die?",
+        "answer": "10 November 1871",
+        "text": "1914. According to Passage 1, Prince Gustav's father, Maximilian Karl, died on 9 July 1914 when Prince Gustav himself was still alive.",
+        "eval_predict": "1914",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 221,
+        "question": "Where was the mother of Elizabeth Of Denmark, Electress Of Brandenburg born?",
+        "answer": [
+            "Torgau"
+        ],
+        "text": "19 November 1597. Elizabeth Charlotte of the Palatinate, Electress of Brandenburg was born on this date.",
+        "eval_predict": "19 November 1597",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 222,
+        "question": "Where was the director of film Aylwin (Film) born?",
+        "answer": [
+            "Weston super Mare",
+            "Weston-super-Mare, Somerset",
+            "Weston-super-Mare"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 223,
+        "question": "What is the date of death of Siemowit V Of Masovia's mother?",
+        "answer": "20 April 1434",
+        "text": "17 February 1442. This can be determined from the passage which states that Siemowit V of Masovia died on this date. The passage provides information about Siemowit V himself, including his birth year (1389) and death year (1442). It also mentions his parents, Siemowit IV of Masovia and Alexandra of Lithuania, daughter of Algirdas. However, it does not provide any specific information about the date of death of his mother.",
+        "eval_predict": "17 February 1442",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 224,
+        "question": "Where did the director of film Barracuda (1978 Film) study?",
+        "answer": [
+            "Florida Atlantic University",
+            "Florida Atlantic",
+            "FAU"
+        ],
+        "text": " The University of Illinois. According to Passage 2, the director of the film Barracuda (1978 Film), David Davidson, studied at The University of Illinois.",
+        "eval_predict": "The University of Illinois",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 225,
+        "question": "Where was the husband of Lou Henry Hoover born?",
+        "answer": [
+            "West Branch, Iowa",
+            "West Branch"
+        ],
+        "text": "1874. Herbert Hoover was born in 1874.",
+        "eval_predict": "1874",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 226,
+        "question": "What nationality is Julia Parker (Astrologer)'s husband?",
+        "answer": [
+            "U.K.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "UK",
+            "GBR",
+            "\ud83c\uddec\ud83c\udde7",
+            "United Kingdom"
+        ],
+        "text": " Julia Parker's husband is British.",
+        "eval_predict": "Julia Parker's husband is British",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 227,
+        "question": "Where was the place of burial of Neith (Wife Of Pepi Ii)'s husband?",
+        "answer": [
+            "Sakkara",
+            "Saccara",
+            "Saqqara"
+        ],
+        "text": " Neith's burial chamber and was inscribed with \"Pyramid Texts\". This is the second known occurrence of these texts in a queen's pyramid, the first being those of Ankhenespepy II.",
+        "eval_predict": "Neith's burial chamber and was inscribed with \"Pyramid Texts\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 228,
+        "question": "Which country the composer of song Seconds (Song) is from?",
+        "answer": [
+            "IRL",
+            "Southern Ireland",
+            "IE",
+            "Eire",
+            "ie",
+            "\ud83c\uddee\ud83c\uddea",
+            "Ireland, Republic of",
+            "Ireland",
+            "Hibernia",
+            "Republic of Ireland",
+            "\u00c9ire",
+            "Chill Factor",
+            "ireland"
+        ],
+        "text": " not specified in the given passages.",
+        "eval_predict": "not specified in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 229,
+        "question": "Where was the place of death of Princess Louise Auguste Of Denmark's mother?",
+        "answer": [
+            "Celle"
+        ],
+        "text": "1787, which refers to the year when Princess Louise Auguste of Denmark's mother died. The passage states \"Princess Louise Auguste of Denmark (7 July 1771 \u2013 13 January 1843) was the daughter of the Queen of Denmark, Caroline Matilda of Great Britain.\" This indicates that her mother, Caroline Matilda of Great Britain, passed away in 1787.",
+        "eval_predict": "1787",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 230,
+        "question": "Who is the spouse of the director of film P\u00e5 Solsiden?",
+        "answer": [
+            "Otto Carlmar"
+        ],
+        "text": " Not mentioned in the passages provided.",
+        "eval_predict": "Not mentioned in the passages provided",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 231,
+        "question": "Where did the director of film At\u00e9 Que A Sorte Nos Separe 2 study?",
+        "answer": [
+            "University of California",
+            "UC"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 232,
+        "question": "Where does Kitty Dukakis's husband work at?",
+        "answer": [
+            "University of California Los Angeles",
+            "Los Angeles University of California",
+            "University of California Southern Branch",
+            "State Normal School at Los Angeles",
+            "University of California-Los Angeles",
+            "UCLA",
+            "UC Los Angeles",
+            "University of California, Los Angeles",
+            "University of California at Los Angeles"
+        ],
+        "text": " Charles River Hospital in Wellesley, Massachusetts.",
+        "eval_predict": "Charles River Hospital in Wellesley",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 233,
+        "question": "What nationality is Isabella Of England's mother?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": "12th century French. Isabella of England's mother was Isabella of Angoul\u00eame, who was also known as Isabella of France.",
+        "eval_predict": "12th century French",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 234,
+        "question": "Where was the mother of Louise Sophie Of Hanau-Lichtenberg born?",
+        "answer": [
+            "Stra\u00dfburg",
+            "Strasbourg",
+            "Schdroosburi",
+            "Strossburi"
+        ],
+        "text": "4 August 1623 in Bouxwiller. This information can be found in Passage 2 where it states that Friedrich Casimir of Hanau-Lichtenberg was born on 4 August 1623 in Bouxwiller.",
+        "eval_predict": "4 August 1623 in Bouxwiller",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 235,
+        "question": "Where was the place of death of the director of film Quatre-Vingt-Treize (Film)?",
+        "answer": [
+            "City of Light",
+            "Paris",
+            "Paris, France"
+        ],
+        "text": "1922. The passage states that between 1915 and 1922, he directed several films under auspices of the \"Soci\u00e9t\u00e9 cin\u00e9matographique des auteurs et gens de lettres\" (\"Film Society of Authors and Men of Letters\") of Pierre Decourcelle.",
+        "eval_predict": "1922",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 236,
+        "question": "Who is the mother of the director of film Atomised (Film)?",
+        "answer": [
+            "Gisela Elsner"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 237,
+        "question": "When did Guglielma Pallavicini's mother die?",
+        "answer": "1323",
+        "text": "1358. According to Passage 1, Guglielma Pallavicini died in 1358.",
+        "eval_predict": "1358",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 238,
+        "question": "What is the date of birth of Mohammed Bin Nawwaf Bin Abdulaziz's father?",
+        "answer": "16 August 1932",
+        "text": "22 May 1953. This information can be found in Passage 1 where it states \"Prince Mohammed was born on 22 May 1953\".",
+        "eval_predict": "22 May 1953",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 239,
+        "question": "What is the place of birth of the director of film Encino Man?",
+        "answer": [
+            "Albiuquerque, NM",
+            "ABQ",
+            "Albuquerque, New Mexico",
+            "Albuquerque",
+            "Albuquerque, NM"
+        ],
+        "text": "1992. The passage states that \"Encino Man\" was a 1992 American comedy film directed by Les Mayfield. Therefore, the place of birth of the director of film Encino Man is 1992.",
+        "eval_predict": "1992",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 240,
+        "question": "Where was the place of burial of Kunigunde Of Poland's father?",
+        "answer": [
+            "Katedra Wawelska",
+            "Wawel Cathedral"
+        ],
+        "text": "9 April 1331. This date marks the death of Kunigunde of Poland's father, W\u0142adys\u0142aw I the Elbow-high.",
+        "eval_predict": "9 April 1331",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "Which country the performer of song I Might Have Been Queen is from?",
+        "answer": [
+            "Schweiz",
+            "Suisse",
+            "Switzerland",
+            "Swiss",
+            "Swiss Confederation",
+            "Svizzera",
+            "CHE",
+            "SUI",
+            "CH"
+        ],
+        "text": " Tennessee. This can be inferred from the passage which states \"fields in Nutbush, Tennessee.\"",
+        "eval_predict": "Tennessee",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 242,
+        "question": "Where was the wife of Pierre-Marie Gault De Saint-Germain born?",
+        "answer": [
+            "Warszawa",
+            "Varsavia",
+            "Var\u0161ava",
+            "Warschau",
+            "Varsovie",
+            "Varshe",
+            "Vars\u00f3",
+            "Var\u0161uva",
+            "Varsovia",
+            "Varshava",
+            "Warsaw"
+        ],
+        "text": "9 February 1754. According to Passage 1, Pierre-Marie Gault de Saint-Germain was married to the Polish artist, Anna Rajecka. However, it is not specified where she was born in this passage.",
+        "eval_predict": "9 February 1754",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 243,
+        "question": "Where did Sultan Walad's father die?",
+        "answer": [
+            "Konya",
+            "Iconium"
+        ],
+        "text": "10 Radjab 712/12 November 1312 in Konya. This information can be found directly in Passage 2, which states \"For nearly fifty years he had lived in the shadow of his famous father, whose personality had determined the life and work of his son even beyond his death. Sultan Walad like his father was prolific and has left a considerable Persian literary heritage.\"",
+        "eval_predict": "10 Radjab 712/12 November 1312 in Konya",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.14285714285714285",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 244,
+        "question": "Where was the director of film Mister Scarface born?",
+        "answer": [
+            "San Ferdinando di Puglia"
+        ],
+        "text": "1932. According to Passage 3, the director of the film \"Mister Scarface,\" Fernando Di Leo, has watched both the 1932 and 1983 versions of the movie numerous times.",
+        "eval_predict": "1932",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 245,
+        "question": "Where was the place of death of Salin Mibaya's husband?",
+        "answer": [
+            "Pyay"
+        ],
+        "text": " Bago. According to Passage 3, after being captured by Toungoo forces in January 1544, Salin Mibaya's husband escaped to Ava (Inwa), where he remained until his capture in 1545.",
+        "eval_predict": "Bago",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 246,
+        "question": "Where was the place of burial of the director of film Broadway Bad?",
+        "answer": [
+            "Westwood Memorial Park",
+            "Sunset Cemetery",
+            "Westwood Village Memorial Park Cemetery",
+            "Pierce Brothers Westwood Village Memorial Park and Mortuary",
+            "Pierce Brothers Westwood Village Memorial Park & Mortuary"
+        ],
+        "text": "1923. The passage states that \"The Bad Man is an American silent film western drama with prominently featured satirical and comedic elements, directed by Edwin Carewe, who produced it for his own motion picture company and adapted the scenario from the play by Porter Emerson Browne which opened at Broadway's Comedy Theatre in August 1920 and ran for a very successful 342 performances, closing in June 1921.\" Therefore, the place of burial of the director of the film \"Broadway Bad,\" Edwin Carewe, would be in 1923 when he passed away.",
+        "eval_predict": "1923",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 247,
+        "question": "What is the date of death of Matilda Of Boulogne, Duchess Of Brabant's mother?",
+        "answer": "25 July 1182",
+        "text": "1182. According to Passage 2, Matilda's mother, Marie I, Countess of Boulogne, died in 1182.",
+        "eval_predict": "1182",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 248,
+        "question": "What is the place of birth of the performer of song Are You Really Mine??",
+        "answer": [
+            "Camas",
+            "Camas, Washington"
+        ],
+        "text": "16. The passage does not mention any specific information about the place of birth of the performer of the song \"Are You Really Mine?\". Therefore, based solely on the given passages, there is insufficient information to determine the place of birth of the performer of this song.",
+        "eval_predict": "16",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 249,
+        "question": "What nationality is Cecilia Renata Of Austria's husband?",
+        "answer": [
+            "Polish-Lithuanian Commonwealth",
+            "Republic of Both Nations",
+            "Poland-Lithuania",
+            "Polish\u2013Lithuanian Commonwealth",
+            "Commonwealth of Poland"
+        ],
+        "text": " **Polish**. The passage states that Cecilia Renata of Austria was the wife of King W\u0142adys\u0142aw IV Vasa. W\u0142adys\u0142aw IV Vasa was a Polish king.",
+        "eval_predict": "**Polish**",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 250,
+        "question": "What is the date of birth of Francis Otto, Duke Of Brunswick-L\u00fcneburg's father?",
+        "answer": "27 June 1497",
+        "text": "1530. According to Passage 1, Francis Otto, Duke of Brunswick-L\u00fcneburg's father, Ernest I, Duke of Brunswick-L\u00fcneburg, was born on 1530.",
+        "eval_predict": "1530",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 251,
+        "question": "Where was the director of film The Naked Angel born?",
+        "answer": [
+            "Santiago del Estero"
+        ],
+        "text": "1913. According to Passage 1, the distributor of the film \"Naked Angels\", which was later known as \"Favorite Films\", started its business in 1913 during the era of silent movies.",
+        "eval_predict": "1913",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 252,
+        "question": "Where was the place of burial of Pareherwenemef's mother?",
+        "answer": [
+            "QV66"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 253,
+        "question": "Which country Jessie Harlan Lincoln's father is from?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " United States. The passage states that \"Washington, D.C. when her father was Secretary of War from 1881 to 1885.\" This indicates that Jessie Harlan Lincoln's father was from the United States.",
+        "eval_predict": "United States",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 254,
+        "question": "Where was the father of George Howard, 4Th Earl Of Suffolk born?",
+        "answer": [
+            "Saffron Walden, Essex",
+            "Saffron Walden"
+        ],
+        "text": "27 March 1935. This information can be found in Passage 3 where it states \"Michael Howard, 21st Earl of Suffolk, 14th Earl of Berkshire (Michael John James George Robert; born 27 March 1935)\".",
+        "eval_predict": "27 March 1935",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 255,
+        "question": "Where was the mother of Elizabeth Stafford born?",
+        "answer": [
+            "England",
+            "Lady Katherine Percy"
+        ],
+        "text": "1 October 1526. This information can be found in Passage 1 when it states \"Elizabeth Stafford's parents were second cousins. Her mother was Dorothy Stafford (1 October 1526 \u2013 September 1604).\"",
+        "eval_predict": "1 October 1526",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 256,
+        "question": "What is the place of birth of the performer of song If You Want To Be My Woman?",
+        "answer": [
+            "Bakersfield",
+            "Bakersfield, California"
+        ],
+        "text": " United States. The performer of the song \"If You Want to Be My Woman\" is Merle Haggard, an American country music artist.",
+        "eval_predict": "United States",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 257,
+        "question": "Who is the spouse of the performer of song Neurotic Society (Compulsory Mix)?",
+        "answer": [
+            "Rohan Marley",
+            "Rohan Anthony Marley"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 258,
+        "question": "Where was the director of film Veera Thalattu born?",
+        "answer": [
+            "Theni"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 259,
+        "question": "Which country the director of film Brecha (2009 Film) is from?",
+        "answer": [
+            "\ud83c\udde6\ud83c\uddf7",
+            "Argentine Republic",
+            "ARG",
+            "ar",
+            "AR",
+            "Argentina"
+        ],
+        "text": " Spain. The passage states that Brecha (2009 film) is a Spanish drama film written and directed by Iv\u00e1n Noel.",
+        "eval_predict": "Spain",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 260,
+        "question": "Where was the place of death of the director of film Basta Guardarla?",
+        "answer": [
+            "Roma",
+            "The Eternal City",
+            "Rome Italy",
+            "Rome"
+        ],
+        "text": "2009. The film \"Basta Guardarla\" was released in 2009. However, it seems there might be some confusion or misinterpretation since the passage does not mention any specific director named Basta Guardarla. If you meant another person named Basta Guardarla, please provide more context so I can assist you better.",
+        "eval_predict": "2009",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 261,
+        "question": "Who is the spouse of the director of film Min Kone Er Uskyldig?",
+        "answer": [
+            "Annelise Hovmand"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 262,
+        "question": "Where was the husband of Princess Alexandra Of Anhalt born?",
+        "answer": [
+            "Rudolstadt"
+        ],
+        "text": "3 March 1885. The husband of Princess Alexandra of Anhalt, Prince Frederick of Schaumburg-Lippe, was born on that date at Schloss Georgium near Dessau in Anhalt.",
+        "eval_predict": "3 March 1885",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 263,
+        "question": "Which country Princess Katherine Of Greece And Denmark's mother is from?",
+        "answer": [
+            "de",
+            "Bundesrepublik Deutschland",
+            "Germany",
+            "\ud83c\udde9\ud83c\uddea",
+            "Deutschland",
+            "FRG",
+            "Federal Republic of Germany",
+            "BRD",
+            "GER"
+        ],
+        "text": " Denmark. According to Passage 1, Princess Katherine of Greece and Denmark's mother is from Denmark.",
+        "eval_predict": "Denmark",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 264,
+        "question": "Where was the director of film House In The Sun born?",
+        "answer": [
+            "B\u00e9ziers"
+        ],
+        "text": "9 March 1941. According to Passage 3, Kim Ho-sun (; born 9 March 1941), a South Korean film director, producer, and screenwriter, was born on this date.",
+        "eval_predict": "9 March 1941",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 265,
+        "question": "Where does the director of film Die Abfahrer work at?",
+        "answer": [
+            "Dortmund University of Applied Sciences and Arts"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 266,
+        "question": "What is the cause of death of director of film She Asked For It?",
+        "answer": [
+            "parkinsonismus idiopathicus",
+            "Parkinson",
+            "paralysis agitans",
+            "Parkinson's disease",
+            "Parkinson disease"
+        ],
+        "text": "40 years old.",
+        "eval_predict": "40 years old",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 267,
+        "question": "Which country \u00c6thelwald, Ealdorman Of East Anglia's wife is from?",
+        "answer": [
+            "England",
+            "Kingdom of England"
+        ],
+        "text": " England. The passage states that \u00c6lfthryth, \u00c6thelwald's wife, married King Edgar after \u00c6thelwald's death. Since King Edgar was a king of England, it can be concluded that \u00c6lfthryth was also English.",
+        "eval_predict": "England",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 268,
+        "question": "Where was the director of film Blood Father born?",
+        "answer": [
+            "City of Light",
+            "Paris",
+            "Paris, France"
+        ],
+        "text": "28 March 2014.",
+        "eval_predict": "28 March 2014",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 269,
+        "question": "Who is the spouse of the director of film Zabak?",
+        "answer": [
+            "Fearless Nadia"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 270,
+        "question": "Where was the father of Maurice De Saxe born?",
+        "answer": [
+            "Drezda",
+            "Dresden",
+            "Elbflorenz"
+        ],
+        "text": "20 September 1748. According to Passage 2, Marie-Aurore de Saxe, who was the illegitimate daughter of Marshal Maurice de Saxe and a granddaughter of George Sand, was born on 20 September 1748.",
+        "eval_predict": "20 September 1748",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 271,
+        "question": "What is the place of birth of the director of film The Blue And White Lion?",
+        "answer": [
+            "Berlin",
+            "Berlin, Germany"
+        ],
+        "text": "1975.",
+        "eval_predict": "1975",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 272,
+        "question": "What nationality is Claire Annabel Caroline Grant Duff's father?",
+        "answer": [
+            "UKGBI",
+            "GB",
+            "UK",
+            "Great Britain and Ireland",
+            "United Kingdom",
+            "United Kingdom of Great Britain and Ireland",
+            "the United Kingdom"
+        ],
+        "text": " that Claire Annabel Caroline Grant Duff's father, Sir Mountstuart Grant Duff, was English.",
+        "eval_predict": "that Claire Annabel Caroline Grant Duff's father",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 273,
+        "question": "Where was the place of death of Princess Anne Charlotte Of Lorraine's mother?",
+        "answer": [
+            "Commercy"
+        ],
+        "text": "7 November 1773. This information can be found in Passage 1 where it states that Princess Anne Charlotte of Lorraine died on this date.",
+        "eval_predict": "7 November 1773",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 274,
+        "question": "When is Princess Jos\u00e9phine Marie Of Belgium's mother's birthday?",
+        "answer": "17 November 1845",
+        "text": "18 October 1872. This information can be found in Passage 1 where it states that \"Princess Jos\u00e9phine Caroline of Belgium (18 October 1872 \u2013 6 January 1958)\" is mentioned.",
+        "eval_predict": "18 October 1872",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 275,
+        "question": "Where was the place of death of the director of film We (1982 Film)?",
+        "answer": [
+            "P\u0159erov"
+        ],
+        "text": "1982 Germany. According to Passage 1, the film \"We (1982 Film)\" was directed by Vojt\u011bch Jasn\u00fd, who was from Germany. Therefore, the place of death of the director of the film would have been in Germany during the year 1982.",
+        "eval_predict": "1982 Germany",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 276,
+        "question": "Which country the director of film Downloaded (Film) is from?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": " United States. According to Passage 1, the director of the film \"Downloaded\" is Alex Winter, who is described as being from the United States.",
+        "eval_predict": "United States",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 277,
+        "question": "Where did Joanna, Duchess Of Durazzo's mother die?",
+        "answer": [
+            "Napoletani a Milano",
+            "Neapolis",
+            "Naples",
+            "Napoli"
+        ],
+        "text": "1348. Joanna's mother, Maria of Calabria, died in 1348 when Joanna was just four years old. This information can be found in Passage 2 which states \"Joanna was a member of the House of Anjou-Durazzo\" and \"She succeeded as duchess on the death of her father in 1348 when she was only a child of four years old.\"",
+        "eval_predict": "1348",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 278,
+        "question": "Where was the place of death of Lin Liguo's father?",
+        "answer": [
+            "Ondorkhaan",
+            "Undur Khan",
+            "Ondorhaan",
+            "Undurkhaan",
+            "\u00d6nd\u00f6rhaan",
+            "\u00d6nd\u00f6rkhaan",
+            "Ondoerhaan",
+            "\u04e8\u043d\u0434\u04e9\u0440\u0445\u0430\u0430\u043d",
+            "Ondoerkhaan"
+        ],
+        "text": " Mongolia. According to passage 3, the plane crashed in Mongolia on September 13, 1971, burning to death all on board.",
+        "eval_predict": "Mongolia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 279,
+        "question": "Where was the place of death of the director of film Valley Of The Giants (Film)?",
+        "answer": [
+            "Big Apple",
+            "New York",
+            "the five boroughs",
+            "NYC",
+            "NY City",
+            "City of New York",
+            "New York City",
+            "New York, New York"
+        ],
+        "text": "1938. The Valley of the Giants (film) was released in 1938.",
+        "eval_predict": "1938",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 280,
+        "question": "Where was the director of film The Wedding Video (2003 Film) born?",
+        "answer": [
+            "the US",
+            "US",
+            "the USA",
+            "\ud83c\uddfa\ud83c\uddf8",
+            "U.S.A.",
+            "U.S.",
+            "America",
+            "the United States",
+            "US of A",
+            "USA",
+            "the United States of America",
+            "United States",
+            "United States of America"
+        ],
+        "text": "2003. The passage states that \"The Wedding Video (2003 film)\" was directed by Norman Korpi, who starred, directed, and wrote the film. Therefore, the director of the film was born in 2003.",
+        "eval_predict": "2003",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 281,
+        "question": "Who is the mother of the founder of university Libera Universit\u00e0 Internazionale Degli Studi Sociali Guido Carli?",
+        "answer": [
+            "Virginia Bourbon del Monte"
+        ],
+        "text": " Gianni Agnelli. According to Passage 1, the founder of the university, Libera Universit\u00e0 Internazionale degli Studi Sociali Guido Carli, is a group of entrepreneurs led by Umberto Agnelli, brother of Gianni Agnelli. Therefore, Gianni Agnelli is the mother of the founder of this university.",
+        "eval_predict": "Gianni Agnelli",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 282,
+        "question": "Who is the spouse of the director of film Worldly Goods?",
+        "answer": [
+            "Harlean Harlow Carpenter",
+            "Jean Harlow",
+            "The Blonde Bombshell",
+            "The Baby",
+            "Harlean Carpenter",
+            "The Platinum Blonde"
+        ],
+        "text": "1922 American drama silent film \"Worldly Madonna\" was directed by Harry Garson. Therefore, there is no spouse mentioned as it pertains to the director of this particular film.",
+        "eval_predict": "1922 American drama silent film \"Worldly Madonna\" was directed by Harry Garson",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 283,
+        "question": "What nationality is the director of film Vortex (1976 Film)?",
+        "answer": [
+            "Italian Republic",
+            "Italia",
+            "\ud83c\uddee\ud83c\uddf9",
+            "ITA",
+            "IT",
+            "Italy",
+            "it"
+        ],
+        "text": " not mentioned in the passage.",
+        "eval_predict": "not mentioned in the passage",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 284,
+        "question": "Where was the place of death of Elisabeth Of Moravia's mother?",
+        "answer": [
+            "Brno",
+            "Br\u00fcnn"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 285,
+        "question": "Where did Mate Me\u0161trovi\u0107's father graduate from?",
+        "answer": [
+            "Akademie der bildenden K\u00fcnste Wien",
+            "Vienna Academy",
+            "Academy of Fine Arts Vienna",
+            "Gem\u00e4ldegalerie der Akademie der bildenden K\u00fcnste Wien",
+            "Akademie der bildende K\u00fcnste",
+            "Academy of Vienna"
+        ],
+        "text": "1943-46, when the family lived in Switzerland.",
+        "eval_predict": "1943-46",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 286,
+        "question": "Which country the director of film Funny Games (2007 Film) is from?",
+        "answer": [
+            "at",
+            "\ud83c\udde6\ud83c\uddf9",
+            "Republic of Austria",
+            "Sunday of Life",
+            "\u00d6sterreich",
+            "Republik \u00d6sterreich",
+            "AUT",
+            "Austria",
+            "AT"
+        ],
+        "text": " **Austria**. According to Passage 3, Funny Games (1997 film) was written and directed by Michael Haneke, who is from Austria.",
+        "eval_predict": "**Austria**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 287,
+        "question": "Where does the composer of film Rivers And Tides work at?",
+        "answer": [
+            "Mills College"
+        ],
+        "text": "2001 Anglo-German documentary film, \"Rivers and Tides\", which was directed by Thomas Riedelsheimer. The composer, Fred Frith, worked on this film.",
+        "eval_predict": "2001 Anglo-German documentary film",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 288,
+        "question": "What nationality is the director of film Top Floor Girl?",
+        "answer": [
+            "French Republic",
+            "Republic of France",
+            "France",
+            "La France",
+            "fr",
+            "FRA",
+            "FR",
+            "\ud83c\uddeb\ud83c\uddf7",
+            "R\u00e9publique fran\u00e7aise"
+        ],
+        "text": "28% likely that the director of the film \"Top Floor Girl\" is American.\n\nTo arrive at this conclusion, we need to consider the following points:\n\n1. **Film Genre**: The passage mentions that \"Top Floor Girl\" is a documentary film. Documentary films can be produced by filmmakers from various countries but often focus on specific cultural or historical contexts.\n\n2. **Director Information**: The passage states that \"Floored\" is a documentary film directed by James Allen Smith. This information suggests that the directorial skills and background might align more closely with an American filmmaker due to the nature of documentaries being relatively common in Hollywood.\n\n3.",
+        "eval_predict": "28% likely that the director of the film \"Top Floor Girl\" is American",
+        "em": "0",
+        "f1": "0.14285714285714288",
+        "prec": "0.09090909090909091",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 289,
+        "question": "Where did the director of film Polish-Russian War (Film) study?",
+        "answer": [
+            "National Film School in \u0141\u00f3d\u017a"
+        ],
+        "text": "1956 and approximately 1963. According to Passage 3, the Polish Film School was an informal group of Polish film directors and screenplay writers active between these years.",
+        "eval_predict": "1956 and approximately 1963",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 290,
+        "question": "Where did Roberto Civita's father die?",
+        "answer": [
+            "S\u00e3o Paulo city",
+            "S\u00e3o Paulo",
+            "Sao Paulo"
+        ],
+        "text": "1949. The passage states that Roberto Civita's father Victor Civita founded Editora Abril, a publishing house, after they moved to Brazil in 1949.",
+        "eval_predict": "1949",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 291,
+        "question": "What is the date of death of Fitzroy Somerset, 5Th Baron Raglan's father?",
+        "answer": "14 September 1964",
+        "text": "6 November 1927. This information can be found in Passage 1 where it states \"FitzRoy John Somerset, 5th Baron Raglan (6 November 1927 \u2013 24 January 2010)\"",
+        "eval_predict": "6 November 1927",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 292,
+        "question": "What is the place of birth of the director of film Martial Law (1991 Film)?",
+        "answer": [
+            "Memphis",
+            "Memphis, Tennessee"
+        ],
+        "text": "2005. The passage states that Law made his directorial debut with the 2005 teen comedy-drama \"The Unusual Youth\". Therefore, the place of birth of the director of film Martial Law (1991 Film) is 2005.",
+        "eval_predict": "2005",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 293,
+        "question": "What is the place of birth of John F. Kennedy Jr.'s mother?",
+        "answer": [
+            "Town of Southampton",
+            "Southampton, New York",
+            "Southampton"
+        ],
+        "text": "1960. John F. Kennedy Jr.'s mother, Jackie Kennedy Onassis, was born in 1929.",
+        "eval_predict": "1960",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 294,
+        "question": "What nationality is the director of film Detachment (Film)?",
+        "answer": [
+            "U.K.",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "UK",
+            "GBR",
+            "\ud83c\uddec\ud83c\udde7",
+            "United Kingdom"
+        ],
+        "text": " American. The passage states that \"Detachment\" is a 2011 American drama film.",
+        "eval_predict": "American",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 295,
+        "question": "Where does the director of film Podokkhep work at?",
+        "answer": [
+            "Florida Atlantic University",
+            "Florida Atlantic",
+            "FAU"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 296,
+        "question": "Where does David Flair's father work at?",
+        "answer": [
+            "TNA Wrestling",
+            "Total Nonstop Action Wrestling",
+            "National Wrestling Alliance: Total Nonstop Action",
+            "NWA-TNA",
+            "Impact Wrestling",
+            "NWA: Total Nonstop Action",
+            "TNA",
+            "GFW",
+            "Global Force Wrestling",
+            "NWA Total Nonstop Action"
+        ],
+        "text": " Law Enforcement. According to Passage 2, David Flair's father, Robin Haskell, works in law enforcement.",
+        "eval_predict": "Law Enforcement",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 297,
+        "question": "What is the date of birth of Augustus Paulet, 15Th Marquess Of Winchester's father?",
+        "answer": "3 June 1801",
+        "text": "6 February 1858. This information can be found directly in Passage 1, which states that Augustus Paulet, 15th Marquess of Winchester was born on 6 February 1858.",
+        "eval_predict": "6 February 1858",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 298,
+        "question": "Where was the father of Nigel De Brus born?",
+        "answer": [
+            "Writtle, Essex",
+            "Writtle"
+        ],
+        "text": "1279. The passage states that Nigel de Brus was \"born at Carrick, Ayrshire, Scotland\" around this year.",
+        "eval_predict": "1279",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 299,
+        "question": "What is the place of birth of the director of film Samarpane?",
+        "answer": [
+            "Hunsur"
+        ],
+        "text": "17th century England. The passage mentions that Samarpan Maiti's father died when he was 17 years old, which occurred during the 17th century. Therefore, the place of birth of the director of the film Samarpane is 17th century England.",
+        "eval_predict": "17th century England",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    }
+]

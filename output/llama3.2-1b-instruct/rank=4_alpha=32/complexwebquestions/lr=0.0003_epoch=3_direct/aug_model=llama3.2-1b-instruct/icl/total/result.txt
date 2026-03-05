@@ -1,0 +1,19 @@
+em	0.25
+f1	0.3726
+prec	0.3833
+recall	0.3979
+
+{
+    "model_name": "llama3.2-1b-instruct",
+    "max_new_tokens": 128,
+    "dataset": "complexwebquestions",
+    "data_type": null,
+    "with_cot": false,
+    "sample": -1,
+    "augment_model": "llama3.2-1b-instruct",
+    "num_train_epochs": 3,
+    "learning_rate": 0.0003,
+    "inference_method": "icl",
+    "lora_rank": 4,
+    "lora_alpha": 32
+}

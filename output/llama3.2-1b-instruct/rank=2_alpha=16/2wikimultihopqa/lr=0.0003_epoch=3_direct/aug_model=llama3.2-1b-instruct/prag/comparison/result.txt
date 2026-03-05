@@ -1,0 +1,19 @@
+em	0.3633
+f1	0.3953
+prec	0.3998
+recall	0.3997
+
+{
+    "model_name": "llama3.2-1b-instruct",
+    "max_new_tokens": 128,
+    "dataset": "2wikimultihopqa",
+    "data_type": null,
+    "with_cot": false,
+    "sample": -1,
+    "augment_model": "llama3.2-1b-instruct",
+    "num_train_epochs": 3,
+    "learning_rate": 0.0003,
+    "inference_method": "prag",
+    "lora_rank": 2,
+    "lora_alpha": 16
+}

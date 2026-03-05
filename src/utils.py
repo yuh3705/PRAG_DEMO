@@ -134,11 +134,12 @@ def get_model(model_name, max_new_tokens=20):
     model_path = get_model_path(model_name)
     model = AutoModelForCausalLM.from_pretrained(
         model_path, 
-        torch_dtype=torch.float32,
+        torch_dtype=torch.float16,
         low_cpu_mem_usage=True,
-        device_map="auto", 
+        device_map=None,
         trust_remote_code=True
-    )
+    ).to("cuda")
+    model.config.use_cache = False
     tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
     generation_config = dict(
         num_beams=1, 

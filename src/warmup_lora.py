@@ -88,7 +88,6 @@ class TrainingDataCollator(DefaultDataCollator):
 
 def main(args):
     model, tokenizer, _generation_config = get_model(args.model_name)
-    # load train data
     if not args.with_cot:
         data_dir = os.path.join(ROOT_DIR, "warmup", "data", "direct")
         dataset = []
@@ -171,12 +170,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--model_name", type=str, required=True)
     parser.add_argument("--with_cot", action="store_true")
-    # Train
     parser.add_argument("--per_device_train_batch_size", type=int, default=1)
     parser.add_argument("--num_train_epochs", type=int, default=1)
     parser.add_argument("--learning_rate", type=float, default=3e-4)
     parser.add_argument("--block_size", type=int, default=3000)
-    # LoRA
     parser.add_argument("--lora_rank", type=int, default=2)
     parser.add_argument("--lora_alpha", type=int, default=32)
 

@@ -32,7 +32,7 @@ def build_elasticsearch(
     # generator
     def generate_actions():
         for beir_corpus_file in beir_corpus_files:
-            with open(beir_corpus_file, 'r') as fin:
+            with open(beir_corpus_file, 'r', encoding='utf-8') as fin:
                 reader = csv.reader(fin, delimiter='\t')
                 header = next(reader)  # skip header
                 for row in reader:
@@ -51,7 +51,7 @@ def build_elasticsearch(
     es.bulk_add_to_index(
         generate_actions=generate_actions(),
         progress=progress)
-
+    print(f'finish indexing {index_name}')
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
